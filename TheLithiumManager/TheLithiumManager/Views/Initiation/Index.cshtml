@@ -1,0 +1,178 @@
+﻿@{
+    ViewBag.Title = "Initiation Protocol | The Lithium Manager";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+
+
+<div class="row">
+    <div class="col-sm-4 col-4">
+        <ul class="breadcrumb">
+            <li class="breadcrumb-item active">Initiation Protocol</li>
+        </ul>
+    </div>
+    <div class="col-md-4">
+        <div class="popover-list">
+            <a id="popover-trigger" class="example-popover" tabindex="0" role="button" data-bs-toggle="popover" data-bs-placement="bottom" data-bs-trigger="manual" title="Popover title" data-bs-content="Initial content"></a>
+        </div>
+    </div>
+
+    <div class="col-sm-4 col-4 m-b-30">
+        <select class="form-control select-patient">
+            <option> Select Patient</option>
+            <option>Cristina Groves</option>
+            <option>Jonathan Doe</option>
+            <option>John Doe</option>
+        </select>
+    </div>
+</div>
+    <div class="card-box profile-header">
+        <div class="row">
+            <div class="col-md-12">
+                <div class="profile-view" style="margin-top:20px; margin-bottom:80px">
+                    <div class="profile-img-wrap">
+                        <div class="profile-img">
+                            <a href="#"><img class="avatar" src="~/img/doctor-03.jpg" alt=""></a>
+                        </div>
+                    </div>
+                    <div class="profile-basic">
+                        <div class="row">
+                            <div class="col-md-5">
+                                <div class="profile-info-left" style="margin-top:40px">
+                                    <h1 class="user-name m-t-0 mb-0">Cristina Groves</h1>
+                                    <h4 class="text-muted">Suicidal Ideation</h4>
+                                </div>
+                            </div>
+                            <div class="col-md-7">
+                                <div class="card wallet-widget">
+                                    <div class="circle-bar circle-bar2">
+                                        <div class="circle-graph2" data-percent="01">
+                                            <b><img src="~/img/icons/timer.svg" width="70" height="70" alt=""></b>
+                                        </div>
+                                    </div>
+                                    <div class="main-limit">
+                                        <p>Next Appointment in</p>
+                                        <h4>-- -- --</h4>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-body">
+                        <form action="/Calendar/">
+                            <div class="row">
+                                <div class="col-12">
+                                    <div class="form-heading">
+                                        <h4>Patinets Details</h4>
+                                    </div>
+                                </div>
+                                <div class="col-12 col-md-6 col-xl-4">
+                                    <div class="input-block local-forms cal-icon">
+                                        <label>Date Of Most Recent Lab Work <span class="login-danger">*</span></label>
+                                        <input class="form-control datetimepicker" type="date" placeholder="">
+                                    </div>
+                                </div>
+                                <div class="col-12 col-md-6 col-xl-4">
+                                    <div class="input-block local-forms">
+                                        <label>Lab Work Done <span class="login-danger">*</span></label>
+                                        <select class="form-control select">
+                                            <option>CBC</option>
+                                            <option>CMP</option>
+                                            <option>Lithium</option>
+                                            <option>Lithium, TSH</option>
+                                            <option>Lithium, GFR</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="col-12 col-md-6 col-xl-4">
+                                    <div class="input-block local-forms">
+                                        <label>Starting Lithium Dose <span class="login-danger">*</span></label>
+                                        <select class="form-control select">
+                                            <option>Lithium Carbonate *150mg</option>
+                                            <option>Lithium Carbonate *300mg</option>
+                                            <option>Lithium Citrate</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <div class="col-12 col-md-6 col-xl-4">
+                                    <div class="input-block local-forms cal-icon">
+                                        <label>Date Started <span class="login-danger">*</span></label>
+                                        <input class="form-control datetimepicker" type="date" placeholder="">
+                                    </div>
+                                </div>
+                                <div class="col-12 col-md-6 col-xl-4">
+                                    <div class="input-block local-forms">
+                                        <label>Dosing <span class="login-danger">*</span></label>
+                                        <select class="form-control select">
+                                            <option>Once daily, at Bedtime( preferred)</option>
+                                            <option>Once daily in the morning</option>
+                                            <option>Twice daily</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="col-12 col-md-6 col-xl-4">
+                                    <div class="input-block local-forms">
+                                        <label>Target Lithium Range <span class="login-danger">*</span></label>
+                                        <select class="form-control select">
+                                            <option>0.4-0.6</option>
+                                            <option>0.6-0.8</option>
+                                            <option>0.8-1.0</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="col-4">
+                                    <div class="input-block local-forms">
+                                        <label>Frequency of blood draws <span class="login-danger">*</span></label>
+                                        <select class="form-control select">
+                                            <option>Weekly</option>
+                                            <option>Every 2 weeks </option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="col-4">
+                                    <div class="input-block local-forms">
+                                        <label>Change Medication To <span class="login-danger">*</span></label>
+                                        <select class="form-control select">
+                                            <option>Lithium</option>
+                                            <option>Lithium, TSH</option>
+                                            <option>Lithium, GFR</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="col-12 col-md-6 col-xl-4">
+                                    <div class="input-block local-forms cal-icon">
+                                        <label>Next lab work date <span class="login-danger">*</span></label>
+                                        <input class="form-control datetimepicker" type="date" placeholder="">
+                                    </div>
+                                </div>
+                                <div class="col-12 col-md-6 col-xl-4">
+                                    <div class="input-block local-forms cal-icon">
+                                        <label>Next follow up appointment <span class="login-danger">*</span></label>
+                                        <input class="form-control datetimepicker" type="date" placeholder="">
+                                    </div>
+                                </div>
+                                <div class="col-12 col-md-6 col-xl-4">
+                                    <div class="input-block local-forms">
+                                        <label>Provider Comments <span class="login-danger">*</span></label>
+                                        <textarea class="form-control"></textarea>
+                                    </div>
+                                </div>
+                                <div class="col-4">
+                                    <div class="doctor-submit text-end">
+                                        <button type="submit"
+                                                class="btn btn-primary btn-block btn-lg submit-form me-2">
+                                            Generate Calendar
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+

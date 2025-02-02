@@ -1,0 +1,76 @@
+﻿@{
+    ViewBag.Title = "Register | The Lithium Manager";
+    Layout = "~/Views/Shared/_Layout_authentication.cshtml";
+}
+
+
+<div class="col-lg-6 login-wrap-bg">
+    <div class="login-wrapper">
+        <div class="loginbox">
+            <div class="login-right">
+                <div class="login-right-wrap">
+                    <div class="account-logo">
+                        <a href="/"><img src="~/img/logo-login.png" alt=""></a>
+                    </div>
+                    <h2 style="text-transform: uppercase;" class="text_center">register</h2>
+                    <p class="account-subtitle text_center bottom-50">
+                        Create an account to start your 21
+                        day trial now
+                    </p>
+                    <!-- Form -->
+                    <form action="~/Authentication/Index">
+                        <div class="input-block">
+                            <label>Provider / Practice Name <span class="login-danger">*</span></label>
+                            <input class="form-control" type="text">
+                            <span class="profile-views feather-user"></span>
+                        </div>
+                        <div class="input-block">
+                            <label>Email <span class="login-danger">*</span></label>
+                            <input class="form-control" type="email">
+                            <span class="profile-views feather-mail"></span>
+                        </div>
+                        <div class="input-block">
+                            <label>Phone Number <span class="login-danger">*</span></label>
+                            <input class="form-control" type="text">
+                            <span class="profile-views feather-phone"></span>
+                        </div>
+                        <div class="input-block">
+                            <label>Password <span class="login-danger">*</span></label>
+                            <input class="form-control pass-input" type="password">
+                            <span class="profile-views feather-eye-off toggle-password"></span>
+                        </div>
+                        <div class="input-block">
+                            <label>Confirm Password <span class="login-danger">*</span></label>
+                            <input class="form-control pass-input-confirm" type="password">
+                            <span class="profile-views feather-eye-off confirm-password"></span>
+                        </div>
+                        <div class="forgotpass">
+                            <div class="remember-me">
+                                <label class="custom_check mr-2 mb-0 d-inline-flex remember-me">
+                                    I agree
+                                    to the <a href="javascript:;">&nbsp terms of service </a>&nbsp and
+                                    <a href="javascript:;">&nbsp privacy policy </a>
+                                    <input type="checkbox" name="radio">
+                                    <span class="checkmark"></span>
+                                </label>
+                            </div>
+                        </div>
+                        <div class="input-block login-btn">
+                            <button class="btn btn-primary btn-block" type="submit">Register</button>
+                        </div>
+                    </form>
+                    <!-- /Form -->
+
+                    <div>
+                        <p class="account-subtitle text_center">
+                            Existing Client? <a href="~/Authentication/Index">
+                                Click link to sign in
+                            </a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
