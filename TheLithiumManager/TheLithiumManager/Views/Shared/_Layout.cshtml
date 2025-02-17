@@ -135,6 +135,14 @@
                                 <span> Maintenance Protocol </span>
                             </a>
                         </li>
+                        <li class="@(Context.Request.Path == "/ProtocolHistory/"? "active":"")">
+                            <a href="/ProtocolHistory/">
+                                <span class="menu-side">
+                                    <img src="~/img/icons/bar-icon.svg" alt="">
+                                </span>
+                                <span> Protocol History </span>
+                            </a>
+                        </li>
                         <li class="@(Context.Request.Path == "/Providers/"? "active":"")">
                             <a href="/ProvidersResource/">
                                 <span class="menu-side">
