@@ -13,6 +13,5 @@ namespace TheLithiumManager.Controllers
         {
             return View();
         }
-        
     }
 }

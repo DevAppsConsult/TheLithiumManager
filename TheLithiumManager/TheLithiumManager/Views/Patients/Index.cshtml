@@ -1,8 +1,9 @@
-﻿@{
-    ViewBag.Title = "Patients | The Lithium Manager";
+﻿@model TheLithiumManager.Models.Patients[]
+@{
+    ViewBag.Title = "Register | The Lithium Manager";
     Layout = "~/Views/Shared/_Layout.cshtml";
+    var list = TempData["PatientRecords"];
 }
-
 
 <!-- Page Header -->
 <div class="page-header">
@@ -11,7 +12,11 @@
             <div style="float: left;">
                 <h2><i class="feather-users"></i> Patients </a></h2>
             </div>
-
+            <div style="float: right;">
+                <a class="btn btn-primary btn-lg add-pluss ms-2" id="sync">
+                    Sync Tebra Patients
+                </a>
+            </div>
             <div style="float: right;">
                 <a href="#" class="btn btn-primary btn-lg add-pluss ms-2" data-bs-toggle="modal"
                    data-bs-target="#add-patient-modal">
@@ -73,157 +78,28 @@
                             </tr>
                         </thead>
                         <tbody class="tb-body-txt">
-                            <tr>
-                                <td>Brielle</td>
-                                <td>Williamson</td>
-                                <td>bw@domainname.com</td>
-                                <td>+1-000-000-0000</td>
-                                <td>1995/12/02</td>
-                                <td>Suicidal ideation</td>
-                                <td>Adult 22-65</td>
-                                <td>
-                                    <a href="#" class="btn" data-bs-toggle="modal" data-bs-target="#edit-patient-modal">
-                                        <i class="feather-edit"></i><a />
-                                    <a href="#" class="btn" data-bs-toggle="modal" data-bs-target="#patient-calendar-modal">
-                                            <i class="feather-calendar"></i><a />
-                                    <a href="#" class="btn" id="confirm-text"><i class="feather-trash"></i><a />
-</td>
-                            </tr>
+                            @foreach (var data in Model)
+                            {
+                                <tr>
+                                    <td>@data.FirstName</td>
+                                    <td>@data.LastName</td>
+                                    <td>@data.Email</td>
+                                    <td>@data.Phone</td>
+                                    <td>@data.DOB</td>
+                                    <td>Suicidal ideation</td>
+                                    <td>Adult 22-65</td>
+                                    <td>
+                                        <a href="#" class="btn" data-bs-toggle="modal" data-bs-target="#edit-patient-modal" onclick="editModal('@data.FirstName','@data.LastName','@data.Email','@data.Phone','@data.DOB','@data.Address','@data.Gender','@data.PatientID')">
+                                            <i class="feather-edit"></i><a />
+                                            <a href="#" class="btn" data-bs-toggle="modal" data-bs-target="#patient-calendar-modal">
+                                                <i class="feather-calendar"></i><a />
+                                                <a href="#" class="btn" id="confirm-text"><i class="feather-trash"></i><a />
+                                    </td>
+                                </tr>
+                            }
 
-                            <tr>
-                                <td>Brielle</td>
-                                <td>Williamson</td>
-                                <td>bw@domainname.com</td>
-                                <td>+1-000-000-0000</td>
-                                <td>1995/12/02</td>
-                                <td>Suicidal ideation</td>
-                                <td>Adult 22-65</td>
-                                <td>
-                                    <a href="#" class="btn">
-                                        <i class="feather-edit"></i><a />
-                                        <a href="#" class="btn"><i class="feather-trash"></i><a />
-                                </td>
-                            </tr>
 
-                            <tr>
-                                <td>Brielle</td>
-                                <td>Williamson</td>
-                                <td>bw@domainname.com</td>
-                                <td>+1-000-000-0000</td>
-                                <td>1995/12/02</td>
-                                <td>Suicidal ideation</td>
-                                <td>Adult 22-65</td>
-                                <td>
-                                    <a href="#" class="btn">
-                                        <i class="feather-edit"></i><a />
-                                        <a href="#" class="btn"><i class="feather-trash"></i><a />
-                                </td>
-                            </tr>
 
-                            <tr>
-                                <td>Brielle</td>
-                                <td>Williamson</td>
-                                <td>bw@domainname.com</td>
-                                <td>+1-000-000-0000</td>
-                                <td>1995/12/02</td>
-                                <td>Suicidal ideation</td>
-                                <td>Adult 22-65</td>
-                                <td>
-                                    <a href="#" class="btn">
-                                        <i class="feather-edit"></i><a />
-                                        <a href="#" class="btn"><i class="feather-trash"></i><a />
-                                </td>
-                            </tr>
-
-                            <tr>
-                                <td>Brielle</td>
-                                <td>Williamson</td>
-                                <td>bw@domainname.com</td>
-                                <td>+1-000-000-0000</td>
-                                <td>1995/12/02</td>
-                                <td>Suicidal ideation</td>
-                                <td>Adult 22-65</td>
-                                <td>
-                                    <a href="#" class="btn">
-                                        <i class="feather-edit"></i><a />
-                                        <a href="#" class="btn"><i class="feather-trash"></i><a />
-                                </td>
-                            </tr>
-
-                            <tr>
-                                <td>Brielle</td>
-                                <td>Williamson</td>
-                                <td>bw@domainname.com</td>
-                                <td>+1-000-000-0000</td>
-                                <td>1995/12/02</td>
-                                <td>Suicidal ideation</td>
-                                <td>Adult 22-65</td>
-                                <td>
-                                    <a href="#" class="btn">
-                                        <i class="feather-edit"></i><a />
-                                        <a href="#" class="btn"><i class="feather-trash"></i><a />
-                                </td>
-                            </tr>
-
-                            <tr>
-                                <td>Brielle</td>
-                                <td>Williamson</td>
-                                <td>bw@domainname.com</td>
-                                <td>+1-000-000-0000</td>
-                                <td>1995/12/02</td>
-                                <td>Suicidal ideation</td>
-                                <td>Adult 22-65</td>
-                                <td>
-                                    <a href="#" class="btn">
-                                        <i class="feather-edit"></i><a />
-                                        <a href="#" class="btn"><i class="feather-trash"></i><a />
-                                </td>
-                            </tr>
-
-                            <tr>
-                                <td>Brielle</td>
-                                <td>Williamson</td>
-                                <td>bw@domainname.com</td>
-                                <td>+1-000-000-0000</td>
-                                <td>1995/12/02</td>
-                                <td>Suicidal ideation</td>
-                                <td>Adult 22-65</td>
-                                <td>
-                                    <a href="#" class="btn">
-                                        <i class="feather-edit"></i><a />
-                                        <a href="#" class="btn"><i class="feather-trash"></i><a />
-                                </td>
-                            </tr>
-
-                            <tr>
-                                <td>Brielle</td>
-                                <td>Williamson</td>
-                                <td>bw@domainname.com</td>
-                                <td>+1-000-000-0000</td>
-                                <td>1995/12/02</td>
-                                <td>Suicidal ideation</td>
-                                <td>Adult 22-65</td>
-                                <td>
-                                    <a href="#" class="btn">
-                                        <i class="feather-edit"></i><a />
-                                        <a href="#" class="btn"><i class="feather-trash"></i><a />
-                                </td>
-                            </tr>
-
-                            <tr>
-                                <td>Brielle</td>
-                                <td>Williamson</td>
-                                <td>bw@domainname.com</td>
-                                <td>+1-000-000-0000</td>
-                                <td>1995/12/02</td>
-                                <td>Suicidal ideation</td>
-                                <td>Adult 22-65</td>
-                                <td>
-                                    <a href="#" class="btn">
-                                        <i class="feather-edit"></i><a />
-                                        <a href="#" class="btn"><i class="feather-trash"></i><a />
-                                </td>
-                            </tr>
                         </tbody>
                     </table>
                 </div>
@@ -258,15 +134,22 @@
                                         <div class="col-12 col-md-6 col-xl-6">
                                             <div class="input-block local-forms">
                                                 <label>First Name <span class="login-danger">*</span></label>
-                                                <input class="form-control" type="text" placeholder="" />
+                                                <input class="form-control" type="text" placeholder="" id="Add_FirstName" />
                                                 <span class="profile-views feather-user"></span>
                                             </div>
                                         </div>
                                         <div class="col-12 col-md-6 col-xl-6">
                                             <div class="input-block local-forms">
                                                 <label>Last Name <span class="login-danger">*</span></label>
-                                                <input class="form-control" type="text" placeholder="" />
+                                                <input class="form-control" type="text" placeholder="" id="Add_LastName" />
                                                 <span class="profile-views feather-user"></span>
+                                            </div>
+                                        </div>
+                                        <div class="col-12 col-md-6 col-xl-6">
+                                            <div class="input-block local-forms">
+                                                <label>User Name <span class="login-danger">*</span></label>
+                                                <input class="form-control" type="text" placeholder="" />
+                                                <span class="profile-views feather-user-plus"></span>
                                             </div>
                                         </div>
                                         <div class="col-12 col-md-6 col-xl-6">
@@ -274,7 +157,7 @@
                                                 <label>
                                                     Applicable Clinical Indication <span class="login-danger">*</span>
                                                 </label>
-                                                <select class="form-control add-patient">
+                                                <select class="form-control add-patient" id="Add_Clinical">
                                                     <option>Bipolar Disorder Type 1- Mania</option>
                                                     <option>Bipolar disorder - Unspecified</option>
                                                     <option>Treatment resistant depression</option>
@@ -286,21 +169,21 @@
                                         <div class="col-12 col-md-6 col-xl-6">
                                             <div class="input-block local-forms">
                                                 <label>Phone Number <span class="login-danger">*</span></label>
-                                                <input class="form-control" type="text" placeholder="" />
+                                                <input class="form-control" type="text" placeholder="" id="Add_Phone" />
                                                 <span class="profile-views feather-phone"></span>
                                             </div>
                                         </div>
                                         <div class="col-12 col-md-6 col-xl-6">
                                             <div class="input-block local-forms">
                                                 <label>Email <span class="login-danger">*</span></label>
-                                                <input class="form-control" type="email" placeholder="" />
+                                                <input class="form-control" type="email" placeholder="" id="Add_Email"/>
                                                 <span class="profile-views feather-mail"></span>
                                             </div>
                                         </div>
                                         <div class="col-12 col-md-6 col-xl-6">
                                             <div class="input-block local-forms">
                                                 <label>Date Of Birth <span class="login-danger">*</span></label>
-                                                <input class=" form-control date-of-birth" type="date" placeholder="" />
+                                                <input class="form-control date-of-birth" type="date" placeholder="" id="Add_DoB"/>
                                             </div>
                                         </div>
                                         <div class="col-12 col-md-6 col-xl-6">
@@ -311,18 +194,18 @@
                                                 <div class="form-check-inline">
                                                     <label class="form-check-label">
                                                         <input type="radio" name="gender"
-                                                               class="form-check-input">Male
+                                                               class="form-check-input" value="M">Male
                                                     </label>
                                                 </div>
                                                 <div class="form-check-inline">
                                                     <label class="form-check-label">
                                                         <input type="radio" name="gender"
-                                                               class="form-check-input">Female
+                                                               class="form-check-input" value="F">Female
                                                     </label>
                                                 </div>
                                             </div>
                                         </div>
-                                        <div class="col-12 col-md-6 col-xl-6">
+                                        <div class="col-12 col-md-6 col-xl-12">
                                             <div class="input-block select-gender">
                                                 <label class="gen-label">
                                                     Age range<span class="login-danger">*</span>
@@ -350,7 +233,7 @@
                                         <div class="col-12 col-sm-12">
                                             <div class="input-block local-forms">
                                                 <label>Address <span class="login-danger">*</span></label>
-                                                <textarea class="form-control" rows="3" cols="30"></textarea>
+                                                <textarea class="form-control" rows="3" cols="30"  id="Add_Address"></textarea>
                                             </div>
                                         </div>
                                         <div class="col-6">
@@ -369,7 +252,7 @@
                                         </div>
                                         <div class="col-6">
                                             <div class="doctor-submit text-end">
-                                                <button type="submit"
+                                                <button onclick="addData()"
                                                         class="btn btn-primary submit-form me-2">
                                                     Submit
                                                 </button>
@@ -407,7 +290,8 @@
                     <div class="col-sm-12">
                         <div class="card">
                             <div class="card-body">
-                                <form>
+                                <form id="patientModal">
+                                    <input type="hidden" id="PId" name="PatientID" />
                                     <div class="row">
                                         <div class="col-12">
                                             <div class="form-heading">
@@ -417,15 +301,22 @@
                                         <div class="col-12 col-md-6 col-xl-6">
                                             <div class="input-block local-forms">
                                                 <label>First Name <span class="login-danger">*</span></label>
-                                                <input class="form-control" type="text" placeholder="" />
+                                                <input class="form-control" type="text" placeholder="" name="FirsName" id="FName" />
                                                 <span class="profile-views feather-user"></span>
                                             </div>
                                         </div>
                                         <div class="col-12 col-md-6 col-xl-6">
                                             <div class="input-block local-forms">
                                                 <label>Last Name <span class="login-danger">*</span></label>
-                                                <input class="form-control" type="text" placeholder="" />
+                                                <input class="form-control" type="text" placeholder="" name="LastName" id="LastName" />
                                                 <span class="profile-views feather-user"></span>
+                                            </div>
+                                        </div>
+                                        <div class="col-12 col-md-6 col-xl-6">
+                                            <div class="input-block local-forms">
+                                                <label>User Name <span class="login-danger">*</span></label>
+                                                <input class="form-control" type="text" placeholder="" />
+                                                <span class="profile-views feather-user-plus"></span>
                                             </div>
                                         </div>
                                         <div class="col-12 col-md-6 col-xl-6">
@@ -433,7 +324,7 @@
                                                 <label>
                                                     Applicable Clinical Indication <span class="login-danger">*</span>
                                                 </label>
-                                                <select class="form-control edit-patient">
+                                                <select class="form-control edit-patient" name="Clinical">
                                                     <option>Bipolar Disorder Type 1- Mania</option>
                                                     <option>Bipolar disorder - Unspecified</option>
                                                     <option>Treatment resistant depression</option>
@@ -445,21 +336,21 @@
                                         <div class="col-12 col-md-6 col-xl-6">
                                             <div class="input-block local-forms">
                                                 <label>Phone Number <span class="login-danger">*</span></label>
-                                                <input class="form-control" type="text" placeholder="" />
+                                                <input class="form-control" type="text" placeholder="" name="Phone" id="PhoneNo" />
                                                 <span class="profile-views feather-phone"></span>
                                             </div>
                                         </div>
                                         <div class="col-12 col-md-6 col-xl-6">
                                             <div class="input-block local-forms">
                                                 <label>Email <span class="login-danger">*</span></label>
-                                                <input class="form-control" type="email" placeholder="" />
+                                                <input class="form-control" type="email" placeholder="" name="Email" id="Email" />
                                                 <span class="profile-views feather-mail"></span>
                                             </div>
                                         </div>
                                         <div class="col-12 col-md-6 col-xl-6">
-                                            <div class="input-block local-forms">
+                                            <div class="input-block local-forms cal-icon">
                                                 <label>Date Of Birth <span class="login-danger">*</span></label>
-                                                <input class="form-control" type="date" placeholder="" />
+                                                <input class="form-control" type="date" placeholder="" name="DOB" id="DoB" />
                                             </div>
                                         </div>
                                         <div class="col-12 col-md-6 col-xl-6">
@@ -469,39 +360,39 @@
                                                 </label>
                                                 <div class="form-check-inline">
                                                     <label class="form-check-label">
-                                                        <input type="radio" name="gender"
-                                                               class="form-check-input">Male
+                                                        <input type="radio" name="Gender"
+                                                               class="form-check-input" value="M">Male
                                                     </label>
                                                 </div>
                                                 <div class="form-check-inline">
                                                     <label class="form-check-label">
-                                                        <input type="radio" name="gender"
-                                                               class="form-check-input">Female
+                                                        <input type="radio" name="Gender"
+                                                               class="form-check-input" value="F">Female
                                                     </label>
                                                 </div>
                                             </div>
                                         </div>
-                                        <div class="col-12 col-md-6 col-xl-6">
+                                        <div class="col-12 col-md-6 col-xl-12">
                                             <div class="input-block select-gender">
                                                 <label class="gen-label">
                                                     Age range<span class="login-danger">*</span>
                                                 </label>
                                                 <div class="form-check-inline">
                                                     <label class="form-check-label">
-                                                        <input type="radio" name="gender"
-                                                               class="form-check-input">Pediatric 0-21
+                                                        <input type="radio" name="AgeRange"
+                                                               class="form-check-input" id="AgeRange">Pediatric 0-21
                                                     </label>
                                                 </div>
                                                 <div class="form-check-inline">
                                                     <label class="form-check-label">
-                                                        <input type="radio" name="gender"
-                                                               class="form-check-input">Adult 22- 65
+                                                        <input type="radio" name="AgeRange"
+                                                               class="form-check-input" id="AgeRange">Adult 22- 65
                                                     </label>
                                                 </div>
                                                 <div class="form-check-inline">
                                                     <label class="form-check-label">
-                                                        <input type="radio" name="gender"
-                                                               class="form-check-input">Geriatric 66- 100
+                                                        <input type="radio" name="AgeRange"
+                                                               class="form-check-input" id="AgeRange">Geriatric 66- 100
                                                     </label>
                                                 </div>
                                             </div>
@@ -509,7 +400,7 @@
                                         <div class="col-12 col-sm-12">
                                             <div class="input-block local-forms">
                                                 <label>Address <span class="login-danger">*</span></label>
-                                                <textarea class="form-control" rows="3" cols="30"></textarea>
+                                                <textarea class="form-control" rows="3" cols="30" name="Address" id="Address"></textarea>
                                             </div>
                                         </div>
                                         <div class="col-6">
@@ -528,8 +419,8 @@
                                         </div>
                                         <div class="col-6">
                                             <div class="doctor-submit text-end">
-                                                <button type="submit"
-                                                        class="btn btn-primary submit-form me-2">
+                                                <button
+                                                        class="btn btn-primary submit-form me-2" onclick="editData()">
                                                     Submit
                                                 </button>
                                                 <button type="submit"
@@ -540,6 +431,7 @@
                                         </div>
                                     </div>
                                 </form>
+
                             </div>
                         </div>
                     </div>
@@ -594,3 +486,87 @@
         </div><!-- /.modal-content -->
     </div><!-- /.modal-dialog -->
 </div><!-- /.modal -->
+<script>
+    function editModal(fName, lName, email, phone, dob, address, gender,pID) {
+
+        $("#FName").val(fName);
+        $("#LastName").val(lName);
+        $("#Email").val(email);
+        $("#PhoneNo").val(phone);
+        $("#DoB").val(new Date(dob).toLocaleDateString("en-CA"));
+        $("#Address").val(address);
+        $("#PId").val(pID);
+        $("input[name=gender][value=" + gender + "]").prop('checked', true);
+    }
+
+
+    function editData() {
+        event.preventDefault(); // Prevent default form submission
+
+        var formData = {
+            PatientID: $("#PId").val(),
+            FirstName: $("#FName").val(),
+            LastName: $("#LastName").val(),
+            Phone:$("#PhoneNo").val(),
+            DoB: $("#DoB").val(),
+            Address: $("#Address").val(),
+            Gender: $("input[name=gender]").val(),
+            Email: $("#Email").val()
+        };
+
+        $.ajax({
+            type: "POST",
+            url: "/Patients/EditPatient", // Make sure this matches your controller route
+            data: JSON.stringify(formData),
+            contentType: "application/json; charset=utf-8",
+            dataType: "json",
+            success: function (response) {
+                if (response.success) {
+                    $("#patientModal").modal("hide"); // Close modal after success
+                    location.reload(); // Refresh the table (or update dynamically)
+                } else {
+                    alert("Error: " + response.message);
+                }
+            },
+            error: function (xhr) {
+                console.log(xhr.responseText); // Log error for debugging
+            }
+        });
+    }
+
+
+    function addData() {
+        event.preventDefault(); // Prevent default form submission
+
+        var formData = {
+            FirstName: $("#Add_FirstName").val(),
+            LastName: $("#Add_LastName").val(),
+            Phone: $("#Add_Phone").val(),
+            DoB: $("#Add_DoB").val(),
+            Address: $("#Add_Address").val(),
+            Gender: $("input[name=gender]").val(),
+            Email: $("#Add_Email").val()
+        };
+
+        $.ajax({
+            type: "POST",
+            url: "/Patients/AddPatient", // Make sure this matches your controller route
+            data: JSON.stringify(formData),
+            contentType: "application/json; charset=utf-8",
+            dataType: "json",
+            success: function (response) {
+                if (response.success) {
+                    $("#patientModal").modal("hide"); // Close modal after success
+                    location.reload(); // Refresh the table (or update dynamically)
+                } else {
+                    alert("Error: " + response.message);
+                }
+            },
+            error: function (xhr) {
+                console.log(xhr.responseText); // Log error for debugging
+            }
+        });
+    }
+ 
+
+</script>
