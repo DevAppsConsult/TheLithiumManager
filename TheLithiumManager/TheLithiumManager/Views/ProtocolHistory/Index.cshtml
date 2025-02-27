@@ -7,12 +7,24 @@
 <!-- Page Header -->
 <div class="page-header">
     <div class="row">
-        <div class="col-sm-12">
-            <div style="float: left;">
-                <h2><i class="feather-list"></i> Protocol History </a></h2>
-            </div>
+        <div class="col-sm-8 col-4">
+            <ul class="breadcrumb">
+                <li class="breadcrumb-item active">Protocol History</li>
+            </ul>
+        </div>
+        <div class="col-sm-4 col-8 text-end m-b-30">
+            <input type="hidden" value="@Model.PatientID" id="pIDs" />
+            <select class="form-control select-patient">
+                <option> Select Patient</option>
+                @foreach (var data in Model.Patients)
+                {
+                    <option value="@($"{data.PatientID + "," +data.FirstName + " " +data.LastName+","+data.Email}")">@($"{data.FirstName} {data.LastName}")</option>
+
+                }
+            </select>
         </div>
     </div>
+
 </div>
 <!-- /Page Header -->
 <!-- /Page Header -->
@@ -55,9 +67,14 @@
                     <table class="datatable table table-stripped ">
                         <thead class="tb-header-txt">
                             <tr>
-                                <th>Patient</th>
                                 <th>Provider</th>
-                                <th>Update Description</th>
+                                <th>Patient</th>
+                                <th>Lab Work Done</th>
+                                <th>Starting Lithium Dose</th>
+                                <th>Dosing</th>
+                                <th>Target Lithium Range</th>
+                                <th>Frequency of blood draws</th>
+                                <th>Change Medication To</th>
                                 <th>Date</th>
                             </tr>
                         </thead>
@@ -65,70 +82,112 @@
                             <tr>
                                 <td>Brielle</td>
                                 <td>Williamson</td>
-                                <td>drug change</td>
+                                <td>Yes</td>
+                                <td>No</td>
+                                <td>Yes</td>
+                                <td>Yes</td>
+                                <td>No</td>
+                                <td>Yes</td>
                                 <td>12/12/12</td>
                             </tr>
 
                             <tr>
                                 <td>Brielle</td>
                                 <td>Williamson</td>
-                                <td>drug change</td>
+                                <td>Yes</td>
+                                <td>No</td>
+                                <td>Yes</td>
+                                <td>Yes</td>
+                                <td>No</td>
+                                <td>Yes</td>
                                 <td>12/12/12</td>
                             </tr>
-
                             <tr>
                                 <td>Brielle</td>
                                 <td>Williamson</td>
-                                <td>drug change</td>
+                                <td>Yes</td>
+                                <td>No</td>
+                                <td>Yes</td>
+                                <td>Yes</td>
+                                <td>No</td>
+                                <td>Yes</td>
                                 <td>12/12/12</td>
                             </tr>
-
                             <tr>
                                 <td>Brielle</td>
                                 <td>Williamson</td>
-                                <td>drug change</td>
+                                <td>Yes</td>
+                                <td>No</td>
+                                <td>Yes</td>
+                                <td>Yes</td>
+                                <td>No</td>
+                                <td>Yes</td>
                                 <td>12/12/12</td>
                             </tr>
-
                             <tr>
                                 <td>Brielle</td>
                                 <td>Williamson</td>
-                                <td>drug change</td>
+                                <td>Yes</td>
+                                <td>No</td>
+                                <td>Yes</td>
+                                <td>Yes</td>
+                                <td>No</td>
+                                <td>Yes</td>
                                 <td>12/12/12</td>
                             </tr>
-
                             <tr>
                                 <td>Brielle</td>
                                 <td>Williamson</td>
-                                <td>drug change</td>
+                                <td>Yes</td>
+                                <td>No</td>
+                                <td>Yes</td>
+                                <td>Yes</td>
+                                <td>No</td>
+                                <td>Yes</td>
                                 <td>12/12/12</td>
                             </tr>
-
                             <tr>
                                 <td>Brielle</td>
                                 <td>Williamson</td>
-                                <td>drug change</td>
+                                <td>Yes</td>
+                                <td>No</td>
+                                <td>Yes</td>
+                                <td>Yes</td>
+                                <td>No</td>
+                                <td>Yes</td>
                                 <td>12/12/12</td>
                             </tr>
-
                             <tr>
                                 <td>Brielle</td>
                                 <td>Williamson</td>
-                                <td>drug change</td>
+                                <td>Yes</td>
+                                <td>No</td>
+                                <td>Yes</td>
+                                <td>Yes</td>
+                                <td>No</td>
+                                <td>Yes</td>
                                 <td>12/12/12</td>
                             </tr>
-
                             <tr>
                                 <td>Brielle</td>
                                 <td>Williamson</td>
-                                <td>drug change</td>
+                                <td>Yes</td>
+                                <td>No</td>
+                                <td>Yes</td>
+                                <td>Yes</td>
+                                <td>No</td>
+                                <td>Yes</td>
                                 <td>12/12/12</td>
                             </tr>
-
                             <tr>
                                 <td>Brielle</td>
                                 <td>Williamson</td>
-                                <td>drug change</td>
+                                <td>Yes</td>
+                                <td>No</td>
+                                <td>Yes</td>
+                                <td>Yes</td>
+                                <td>No</td>
+                                <td>Yes</td>
                                 <td>12/12/12</td>
                             </tr>
                         </tbody>

@@ -107,8 +107,7 @@
             </div>
         </div>
     </div>
-</div>
-<!--  Modal content for adding patients -->
+</div><!--  Modal content for adding patients -->
 <div class="modal fade" id="add-patient-modal" tabindex="-1" role="dialog" aria-labelledby="myLargeModalLabel"
      aria-hidden="true">
     <div class="modal-dialog modal-lg">
@@ -134,22 +133,15 @@
                                         <div class="col-12 col-md-6 col-xl-6">
                                             <div class="input-block local-forms">
                                                 <label>First Name <span class="login-danger">*</span></label>
-                                                <input class="form-control" type="text" placeholder="" id="Add_FirstName" />
+                                                <input class="form-control" type="text" placeholder="" />
                                                 <span class="profile-views feather-user"></span>
                                             </div>
                                         </div>
                                         <div class="col-12 col-md-6 col-xl-6">
                                             <div class="input-block local-forms">
                                                 <label>Last Name <span class="login-danger">*</span></label>
-                                                <input class="form-control" type="text" placeholder="" id="Add_LastName" />
-                                                <span class="profile-views feather-user"></span>
-                                            </div>
-                                        </div>
-                                        <div class="col-12 col-md-6 col-xl-6">
-                                            <div class="input-block local-forms">
-                                                <label>User Name <span class="login-danger">*</span></label>
                                                 <input class="form-control" type="text" placeholder="" />
-                                                <span class="profile-views feather-user-plus"></span>
+                                                <span class="profile-views feather-user"></span>
                                             </div>
                                         </div>
                                         <div class="col-12 col-md-6 col-xl-6">
@@ -157,7 +149,7 @@
                                                 <label>
                                                     Applicable Clinical Indication <span class="login-danger">*</span>
                                                 </label>
-                                                <select class="form-control add-patient" id="Add_Clinical">
+                                                <select class="form-control add-patient">
                                                     <option>Bipolar Disorder Type 1- Mania</option>
                                                     <option>Bipolar disorder - Unspecified</option>
                                                     <option>Treatment resistant depression</option>
@@ -169,21 +161,21 @@
                                         <div class="col-12 col-md-6 col-xl-6">
                                             <div class="input-block local-forms">
                                                 <label>Phone Number <span class="login-danger">*</span></label>
-                                                <input class="form-control" type="text" placeholder="" id="Add_Phone" />
+                                                <input class="form-control" type="text" placeholder="" />
                                                 <span class="profile-views feather-phone"></span>
                                             </div>
                                         </div>
                                         <div class="col-12 col-md-6 col-xl-6">
                                             <div class="input-block local-forms">
                                                 <label>Email <span class="login-danger">*</span></label>
-                                                <input class="form-control" type="email" placeholder="" id="Add_Email"/>
+                                                <input class="form-control" type="email" placeholder="" />
                                                 <span class="profile-views feather-mail"></span>
                                             </div>
                                         </div>
                                         <div class="col-12 col-md-6 col-xl-6">
                                             <div class="input-block local-forms">
                                                 <label>Date Of Birth <span class="login-danger">*</span></label>
-                                                <input class="form-control date-of-birth" type="date" placeholder="" id="Add_DoB"/>
+                                                <input class=" form-control date-of-birth" type="date" placeholder="" />
                                             </div>
                                         </div>
                                         <div class="col-12 col-md-6 col-xl-6">
@@ -194,18 +186,18 @@
                                                 <div class="form-check-inline">
                                                     <label class="form-check-label">
                                                         <input type="radio" name="gender"
-                                                               class="form-check-input" value="M">Male
+                                                               class="form-check-input">Male
                                                     </label>
                                                 </div>
                                                 <div class="form-check-inline">
                                                     <label class="form-check-label">
                                                         <input type="radio" name="gender"
-                                                               class="form-check-input" value="F">Female
+                                                               class="form-check-input">Female
                                                     </label>
                                                 </div>
                                             </div>
                                         </div>
-                                        <div class="col-12 col-md-6 col-xl-12">
+                                        <div class="col-12 col-md-6 col-xl-6">
                                             <div class="input-block select-gender">
                                                 <label class="gen-label">
                                                     Age range<span class="login-danger">*</span>
@@ -233,7 +225,7 @@
                                         <div class="col-12 col-sm-12">
                                             <div class="input-block local-forms">
                                                 <label>Address <span class="login-danger">*</span></label>
-                                                <textarea class="form-control" rows="3" cols="30"  id="Add_Address"></textarea>
+                                                <textarea class="form-control" rows="3" cols="30"></textarea>
                                             </div>
                                         </div>
                                         <div class="col-6">
@@ -252,7 +244,7 @@
                                         </div>
                                         <div class="col-6">
                                             <div class="doctor-submit text-end">
-                                                <button onclick="addData()"
+                                                <button type="submit"
                                                         class="btn btn-primary submit-form me-2">
                                                     Submit
                                                 </button>
@@ -290,8 +282,7 @@
                     <div class="col-sm-12">
                         <div class="card">
                             <div class="card-body">
-                                <form id="patientModal">
-                                    <input type="hidden" id="PId" name="PatientID" />
+                                <form>
                                     <div class="row">
                                         <div class="col-12">
                                             <div class="form-heading">
@@ -301,22 +292,15 @@
                                         <div class="col-12 col-md-6 col-xl-6">
                                             <div class="input-block local-forms">
                                                 <label>First Name <span class="login-danger">*</span></label>
-                                                <input class="form-control" type="text" placeholder="" name="FirsName" id="FName" />
+                                                <input class="form-control" type="text" placeholder="" />
                                                 <span class="profile-views feather-user"></span>
                                             </div>
                                         </div>
                                         <div class="col-12 col-md-6 col-xl-6">
                                             <div class="input-block local-forms">
                                                 <label>Last Name <span class="login-danger">*</span></label>
-                                                <input class="form-control" type="text" placeholder="" name="LastName" id="LastName" />
-                                                <span class="profile-views feather-user"></span>
-                                            </div>
-                                        </div>
-                                        <div class="col-12 col-md-6 col-xl-6">
-                                            <div class="input-block local-forms">
-                                                <label>User Name <span class="login-danger">*</span></label>
                                                 <input class="form-control" type="text" placeholder="" />
-                                                <span class="profile-views feather-user-plus"></span>
+                                                <span class="profile-views feather-user"></span>
                                             </div>
                                         </div>
                                         <div class="col-12 col-md-6 col-xl-6">
@@ -324,7 +308,7 @@
                                                 <label>
                                                     Applicable Clinical Indication <span class="login-danger">*</span>
                                                 </label>
-                                                <select class="form-control edit-patient" name="Clinical">
+                                                <select class="form-control edit-patient">
                                                     <option>Bipolar Disorder Type 1- Mania</option>
                                                     <option>Bipolar disorder - Unspecified</option>
                                                     <option>Treatment resistant depression</option>
@@ -336,21 +320,21 @@
                                         <div class="col-12 col-md-6 col-xl-6">
                                             <div class="input-block local-forms">
                                                 <label>Phone Number <span class="login-danger">*</span></label>
-                                                <input class="form-control" type="text" placeholder="" name="Phone" id="PhoneNo" />
+                                                <input class="form-control" type="text" placeholder="" />
                                                 <span class="profile-views feather-phone"></span>
                                             </div>
                                         </div>
                                         <div class="col-12 col-md-6 col-xl-6">
                                             <div class="input-block local-forms">
                                                 <label>Email <span class="login-danger">*</span></label>
-                                                <input class="form-control" type="email" placeholder="" name="Email" id="Email" />
+                                                <input class="form-control" type="email" placeholder="" />
                                                 <span class="profile-views feather-mail"></span>
                                             </div>
                                         </div>
                                         <div class="col-12 col-md-6 col-xl-6">
-                                            <div class="input-block local-forms cal-icon">
+                                            <div class="input-block local-forms">
                                                 <label>Date Of Birth <span class="login-danger">*</span></label>
-                                                <input class="form-control" type="date" placeholder="" name="DOB" id="DoB" />
+                                                <input class="form-control" type="date" placeholder="" />
                                             </div>
                                         </div>
                                         <div class="col-12 col-md-6 col-xl-6">
@@ -360,39 +344,39 @@
                                                 </label>
                                                 <div class="form-check-inline">
                                                     <label class="form-check-label">
-                                                        <input type="radio" name="Gender"
-                                                               class="form-check-input" value="M">Male
+                                                        <input type="radio" name="gender"
+                                                               class="form-check-input">Male
                                                     </label>
                                                 </div>
                                                 <div class="form-check-inline">
                                                     <label class="form-check-label">
-                                                        <input type="radio" name="Gender"
-                                                               class="form-check-input" value="F">Female
+                                                        <input type="radio" name="gender"
+                                                               class="form-check-input">Female
                                                     </label>
                                                 </div>
                                             </div>
                                         </div>
-                                        <div class="col-12 col-md-6 col-xl-12">
+                                        <div class="col-12 col-md-6 col-xl-6">
                                             <div class="input-block select-gender">
                                                 <label class="gen-label">
                                                     Age range<span class="login-danger">*</span>
                                                 </label>
                                                 <div class="form-check-inline">
                                                     <label class="form-check-label">
-                                                        <input type="radio" name="AgeRange"
-                                                               class="form-check-input" id="AgeRange">Pediatric 0-21
+                                                        <input type="radio" name="gender"
+                                                               class="form-check-input">Pediatric 0-21
                                                     </label>
                                                 </div>
                                                 <div class="form-check-inline">
                                                     <label class="form-check-label">
-                                                        <input type="radio" name="AgeRange"
-                                                               class="form-check-input" id="AgeRange">Adult 22- 65
+                                                        <input type="radio" name="gender"
+                                                               class="form-check-input">Adult 22- 65
                                                     </label>
                                                 </div>
                                                 <div class="form-check-inline">
                                                     <label class="form-check-label">
-                                                        <input type="radio" name="AgeRange"
-                                                               class="form-check-input" id="AgeRange">Geriatric 66- 100
+                                                        <input type="radio" name="gender"
+                                                               class="form-check-input">Geriatric 66- 100
                                                     </label>
                                                 </div>
                                             </div>
@@ -400,7 +384,7 @@
                                         <div class="col-12 col-sm-12">
                                             <div class="input-block local-forms">
                                                 <label>Address <span class="login-danger">*</span></label>
-                                                <textarea class="form-control" rows="3" cols="30" name="Address" id="Address"></textarea>
+                                                <textarea class="form-control" rows="3" cols="30"></textarea>
                                             </div>
                                         </div>
                                         <div class="col-6">
@@ -419,8 +403,8 @@
                                         </div>
                                         <div class="col-6">
                                             <div class="doctor-submit text-end">
-                                                <button
-                                                        class="btn btn-primary submit-form me-2" onclick="editData()">
+                                                <button type="submit"
+                                                        class="btn btn-primary submit-form me-2">
                                                     Submit
                                                 </button>
                                                 <button type="submit"
@@ -431,7 +415,6 @@
                                         </div>
                                     </div>
                                 </form>
-
                             </div>
                         </div>
                     </div>
@@ -487,7 +470,7 @@
     </div><!-- /.modal-dialog -->
 </div><!-- /.modal -->
 <script>
-    function editModal(fName, lName, email, phone, dob, address, gender,pID) {
+    function editModal(fName, lName, email, phone, dob, address, gender, pID) {
 
         $("#FName").val(fName);
         $("#LastName").val(lName);
@@ -507,7 +490,7 @@
             PatientID: $("#PId").val(),
             FirstName: $("#FName").val(),
             LastName: $("#LastName").val(),
-            Phone:$("#PhoneNo").val(),
+            Phone: $("#PhoneNo").val(),
             DoB: $("#DoB").val(),
             Address: $("#Address").val(),
             Gender: $("input[name=gender]").val(),
@@ -567,6 +550,6 @@
             }
         });
     }
- 
+
 
 </script>
