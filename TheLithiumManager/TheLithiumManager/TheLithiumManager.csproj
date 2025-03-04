@@ -15,7 +15,7 @@
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <RootNamespace>TheLithiumManager</RootNamespace>
     <AssemblyName>TheLithiumManager</AssemblyName>
-    <TargetFrameworkVersion>v4.6.1</TargetFrameworkVersion>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
     <MvcBuildViews>false</MvcBuildViews>
     <UseIISExpress>true</UseIISExpress>
     <Use64BitIISExpress />
@@ -26,6 +26,7 @@
     <UseGlobalApplicationHostFile />
     <NuGetPackageImportStamp>
     </NuGetPackageImportStamp>
+    <TargetFrameworkProfile />
   </PropertyGroup>
   <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
     <DebugSymbols>true</DebugSymbols>
@@ -136,6 +137,7 @@
       <DesignTime>True</DesignTime>
       <DependentUpon>Reference.svcmap</DependentUpon>
     </Compile>
+    <Compile Include="Controllers\ApiConnectController.cs" />
     <Compile Include="Controllers\AuthenticationController.cs" />
     <Compile Include="Controllers\BaseController .cs" />
     <Compile Include="Controllers\CalendarController.cs" />
@@ -152,10 +154,13 @@
     <Compile Include="Global.asax.cs">
       <DependentUpon>Global.asax</DependentUpon>
     </Compile>
+    <Compile Include="Models\Home.cs" />
     <Compile Include="Models\LoginData.cs" />
     <Compile Include="Models\Patient.cs" />
     <Compile Include="Models\Patients.cs" />
     <Compile Include="Models\Protocol.cs" />
+    <Compile Include="Models\ProtocolsHistory.cs" />
+    <Compile Include="Models\Providers.cs" />
     <Compile Include="Models\ReqHeaders.cs" />
     <Compile Include="Models\UsersDBContext.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
@@ -868,6 +873,7 @@
     <Content Include="Views\Shared\_Layout_authentication.cshtml" />
     <Content Include="Views\ProtocolHistory\Index.cshtml" />
     <Content Include="Views\Providers\Index.cshtml" />
+    <Content Include="Views\ApiConnect\Index.cshtml" />
   </ItemGroup>
   <ItemGroup>
     <Folder Include="App_Data\" />

@@ -1,4 +1,8 @@
-﻿<!DOCTYPE html>
+﻿@{ 
+    var providerName = TempData["Name"]?.ToString();
+}
+
+<!DOCTYPE html>
 <html translate="no">
 <head>
     <meta charset="utf-8">
@@ -75,8 +79,8 @@
                             <img src="~/img/user-06.jpg" alt="Admin">
                         </span>
                         <div class="user-names">
-                            <h5>Dr. Smith Wayne </h5>
-                            <span>Administrator</span>
+                            <h5>@providerName </h5>
+                            <span>Provider</span>
                         </div>
                     </a>
                     <div class="dropdown-menu">
@@ -153,7 +157,7 @@
                         </li>
                     </ul>
                     <div class="logout-btn">
-                        <a href="~/Authentication/">
+                        <a href="~/Authentication/Logout">
                             <span class="menu-side">
                                 <img src="~/img/icons/logout.svg"
                                      alt="">

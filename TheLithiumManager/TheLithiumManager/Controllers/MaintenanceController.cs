@@ -14,6 +14,17 @@ namespace TheLithiumManager.Controllers
         // GET: Initiation
         public ActionResult Index()
         {
+            if (Session["login_st"] == null)
+            {
+                Session["login_st"] = false;
+            }
+            var loginState = Session["login_st"].ToString();
+            if (loginState == "False")
+            {
+                return RedirectToAction("Index", "Authentication");
+            }
+            TempData["Name"] = Session["loggedInUser"];
+
             var patientsList = usersDBContext.AllPatients.ToList();
             Protocol protocol = new Protocol
             {
@@ -52,6 +63,23 @@ namespace TheLithiumManager.Controllers
                     userProtocol.NextLabWorkDate = protocol.NextLabWorkDate;
                     userProtocol.NextFollowUpApointment = protocol.NextFollowUpApointment;
                     userProtocol.ProviderComments = protocol.ProviderComments;
+
+                    // add entry to protocol history list
+                    ProtocolsHistory protocolsHistory = new ProtocolsHistory
+                    {
+                        Provider = "Test Provider",//replace with username in session
+                        PatientID = userProtocol.PatientID,
+                        PatientName = userProtocol.PatientName,
+                        StartingLithiumDose = protocol.StartingLithiumDose,
+                        Dosing = protocol.Dosing,
+                        TargetLithiumRange = protocol.TargetLithiumRange,
+                        FrequencyBloodDraw = protocol.FrequencyBloodDraws,
+                        ChangeMedication = protocol.ChangeMedication,
+                        LabWorkDone=protocol.LabWorkDone,
+                        Date = DateTime.Now.ToString()
+                    };
+                    
+                    usersDBContext.ProtocolsHistory.Add(protocolsHistory);
                     usersDBContext.SaveChanges();
                 }
 

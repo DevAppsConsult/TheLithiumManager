@@ -15,6 +15,7 @@ namespace TheLithiumManager.Controllers
         // GET: login
         public ActionResult Index()
         {
+            Session.RemoveAll();
             return View();
         }
 
@@ -30,7 +31,8 @@ namespace TheLithiumManager.Controllers
         {
             // check if email already in DB
             var uName = lgd.userEmail;
-            lgd.password = Hash(lgd.password); ;
+            lgd.password = Hash(lgd.password);
+            lgd.PracticeID = 0;
             if (lgd.policy_agreed) { lgd.status = "Active"; }
          
             LoginData loginData = (LoginData)usersDBContext.UserLogins.Where(data => data.userEmail == uName).FirstOrDefault();
@@ -59,9 +61,10 @@ namespace TheLithiumManager.Controllers
             return View();
         }
 
-        public ActionResult Logout() { 
-        
-            return View();
+        public ActionResult Logout() {
+
+            Session.Clear();
+            return RedirectToAction("Index", "Authentication");
         }
         [HttpPost]
         public ActionResult Login(LoginData lgd) {
@@ -71,7 +74,7 @@ namespace TheLithiumManager.Controllers
             var loginSuccessful = false;
 
             LoginData loginData = (LoginData)usersDBContext.UserLogins.Where(data => data.userEmail == uName).FirstOrDefault();
-            Console.WriteLine(loginData.provider_name);
+           
             // check password Harsh
             if (loginData != null && loginData.userEmail == uName)
             {
@@ -79,9 +82,21 @@ namespace TheLithiumManager.Controllers
             }
             if (loginSuccessful)
             {
+                Session["loggedInUser"] = loginData.provider_name;
+                Session["login_st"] = true;
+                Session["PraticeID"] = loginData.PracticeID;
                 return RedirectToAction("Index", "Home");
             }
-            return RedirectToAction("Index", "Authentication", new { resp = "user not found" });
+            if(loginData == null)
+            {
+                TempData["errorMessage"] = "user not found";
+            }else if(loginSuccessful == false)
+            {
+                TempData["errorMessage"] = "wrong password";
+            }
+
+
+                return RedirectToAction("Index", "Authentication");
 
         }
 
@@ -117,7 +132,6 @@ namespace TheLithiumManager.Controllers
 
             return Convert.ToBase64String(getHash) == Convert.ToBase64String(hash);
         }
-
 
 
     }

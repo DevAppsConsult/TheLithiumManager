@@ -17,6 +17,17 @@ namespace TheLithiumManager.Controllers
         // GET: Patients
         public ActionResult Index()
         {
+            if (Session["login_st"] == null)
+            {
+                Session["login_st"] = false;
+            }
+            var loginState = Session["login_st"].ToString();
+            if (loginState == "False")
+            {
+                return RedirectToAction("Index", "Authentication");
+            }
+            TempData["Name"] = Session["loggedInUser"];
+
             // get data from DB 
             var patientRecords = usersDBContext.AllPatients.ToArray();
             Console.WriteLine(patientRecords.Length);
@@ -111,6 +122,7 @@ namespace TheLithiumManager.Controllers
                     getPatient.DOB = patients.DOB;
                     getPatient.Email = patients.Email.ToString();
                     getPatient.Gender = getPatient.Gender;
+                    getPatient.ClinicalIndication = patients.ClinicalIndication;
                     usersDBContext.SaveChanges();
                     return Json(new { success = true });
                 }
@@ -128,7 +140,6 @@ namespace TheLithiumManager.Controllers
             {
                 // first get last id
                 var lastPatientID = usersDBContext.AllPatients.ToArray();
-                Console.WriteLine(lastPatientID[lastPatientID.Length-1].PatientID);
                 int pID = int.Parse(lastPatientID[lastPatientID.Length - 1].PatientID) + 1;
                 patient.PatientID = pID.ToString();
                 usersDBContext.AllPatients.Add(patient);
@@ -137,6 +148,18 @@ namespace TheLithiumManager.Controllers
             }
             return Json(new {success = false});
 
+        }
+
+        public ActionResult Del(int ID)
+        {
+            Patients patientDetails = usersDBContext.AllPatients.Where(x => x.ID == ID).FirstOrDefault();
+            if (patientDetails!=null)
+            {
+                usersDBContext.AllPatients.Remove(patientDetails);
+                usersDBContext.SaveChanges();
+                return Json(new { operation = true, data = "record deleted!" });
+            }
+           return Json(new { operation = false, data = "Error!" });
         }
     }
        

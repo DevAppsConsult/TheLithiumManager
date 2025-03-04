@@ -1,6 +1,8 @@
-﻿@{
+﻿@model TheLithiumManager.Models.Home
+@{
     ViewBag.Title = "Dashboard | The Lithium Manager";
     Layout = "~/Views/Shared/_Layout.cshtml";
+    var providerName = TempData["Name"]?.ToString();
 }
 
 <div class="page-header">
@@ -18,7 +20,7 @@
         <div class="row">
             <div class="col-md-6">
                 <div class="morning-user">
-                    <h2>Welcome, <span>Provider / Practice</span></h2>
+                    <h2>Welcome, <span>@providerName</span></h2>
                     <p>Have a nice day at work</p>
                 </div>
             </div>
@@ -43,7 +45,7 @@
                                                 <div style="float: left;">
                                                     <h1 class="counter"
                                                         style="color: white; margin-top: 15px;">
-                                                        3,000
+                                                        @Model.NumberPatients
                                                     </h1>
                                                     <h5 style="font-size: 1em; color: white;">
                                                         Total Patients
@@ -66,7 +68,7 @@
                                     <div class="card-body card-buttons">
                                         <div style="float: left;">
                                             <h1 class="counter" style="color: white; margin-top: 15px;">
-                                                30
+                                                @Model.overDue
                                             </h1>
                                             <h5 style="font-size: 1em; color: white;">
                                                 Pending / Overdue Labs
@@ -88,7 +90,7 @@
                                     <div class="card-body card-buttons">
                                         <div style="float: left;">
                                             <h1 class="counter" style="color: white;">
-                                                50
+                                                @Model.totalProvider
                                             </h1>
                                             <h5 style="font-size: 1em; color: white;">Total Providers</h5>
                                         </div>

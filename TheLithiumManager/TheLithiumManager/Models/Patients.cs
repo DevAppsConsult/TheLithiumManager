@@ -23,5 +23,6 @@ namespace TheLithiumManager.Models
         public string Avatar { get; set; }
         public string Address { get; set; }
         public string PatientID { get; set; }
+        public string ClinicalIndication { get; set; }
     }
 }

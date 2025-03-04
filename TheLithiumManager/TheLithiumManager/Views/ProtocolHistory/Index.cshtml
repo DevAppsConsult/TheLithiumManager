@@ -14,7 +14,7 @@
         </div>
         <div class="col-sm-4 col-8 text-end m-b-30">
             <input type="hidden" value="@Model.PatientID" id="pIDs" />
-            <select class="form-control select-patient">
+            <select class="form-control select-patient" id="patientLists">
                 <option> Select Patient</option>
                 @foreach (var data in Model.Patients)
                 {
@@ -64,7 +64,7 @@
                 </div>
                 <!-- /Table Header -->
                 <div class="table-responsive">
-                    <table class="datatable table table-stripped ">
+                    <table class="datatable table table-stripped " id="mainTable">
                         <thead class="tb-header-txt">
                             <tr>
                                 <th>Provider</th>
@@ -78,118 +78,9 @@
                                 <th>Date</th>
                             </tr>
                         </thead>
-                        <tbody class="tb-body-txt">
-                            <tr>
-                                <td>Brielle</td>
-                                <td>Williamson</td>
-                                <td>Yes</td>
-                                <td>No</td>
-                                <td>Yes</td>
-                                <td>Yes</td>
-                                <td>No</td>
-                                <td>Yes</td>
-                                <td>12/12/12</td>
-                            </tr>
-
-                            <tr>
-                                <td>Brielle</td>
-                                <td>Williamson</td>
-                                <td>Yes</td>
-                                <td>No</td>
-                                <td>Yes</td>
-                                <td>Yes</td>
-                                <td>No</td>
-                                <td>Yes</td>
-                                <td>12/12/12</td>
-                            </tr>
-                            <tr>
-                                <td>Brielle</td>
-                                <td>Williamson</td>
-                                <td>Yes</td>
-                                <td>No</td>
-                                <td>Yes</td>
-                                <td>Yes</td>
-                                <td>No</td>
-                                <td>Yes</td>
-                                <td>12/12/12</td>
-                            </tr>
-                            <tr>
-                                <td>Brielle</td>
-                                <td>Williamson</td>
-                                <td>Yes</td>
-                                <td>No</td>
-                                <td>Yes</td>
-                                <td>Yes</td>
-                                <td>No</td>
-                                <td>Yes</td>
-                                <td>12/12/12</td>
-                            </tr>
-                            <tr>
-                                <td>Brielle</td>
-                                <td>Williamson</td>
-                                <td>Yes</td>
-                                <td>No</td>
-                                <td>Yes</td>
-                                <td>Yes</td>
-                                <td>No</td>
-                                <td>Yes</td>
-                                <td>12/12/12</td>
-                            </tr>
-                            <tr>
-                                <td>Brielle</td>
-                                <td>Williamson</td>
-                                <td>Yes</td>
-                                <td>No</td>
-                                <td>Yes</td>
-                                <td>Yes</td>
-                                <td>No</td>
-                                <td>Yes</td>
-                                <td>12/12/12</td>
-                            </tr>
-                            <tr>
-                                <td>Brielle</td>
-                                <td>Williamson</td>
-                                <td>Yes</td>
-                                <td>No</td>
-                                <td>Yes</td>
-                                <td>Yes</td>
-                                <td>No</td>
-                                <td>Yes</td>
-                                <td>12/12/12</td>
-                            </tr>
-                            <tr>
-                                <td>Brielle</td>
-                                <td>Williamson</td>
-                                <td>Yes</td>
-                                <td>No</td>
-                                <td>Yes</td>
-                                <td>Yes</td>
-                                <td>No</td>
-                                <td>Yes</td>
-                                <td>12/12/12</td>
-                            </tr>
-                            <tr>
-                                <td>Brielle</td>
-                                <td>Williamson</td>
-                                <td>Yes</td>
-                                <td>No</td>
-                                <td>Yes</td>
-                                <td>Yes</td>
-                                <td>No</td>
-                                <td>Yes</td>
-                                <td>12/12/12</td>
-                            </tr>
-                            <tr>
-                                <td>Brielle</td>
-                                <td>Williamson</td>
-                                <td>Yes</td>
-                                <td>No</td>
-                                <td>Yes</td>
-                                <td>Yes</td>
-                                <td>No</td>
-                                <td>Yes</td>
-                                <td>12/12/12</td>
-                            </tr>
+                        <tbody class="tb-body-txt" id="tBody">
+                          
+                            
                         </tbody>
                     </table>
                 </div>
@@ -199,224 +90,45 @@
     </div>
 </div>
 <!--  Modal content for adding providers -->
-<div class="modal fade" id="add-patient-modal" tabindex="-1" role="dialog" aria-labelledby="myLargeModalLabel"
-     aria-hidden="true">
-    <div class="modal-dialog modal-lg">
-        <div class="modal-content" style="background-color:#B3C5F3">
-            <div class="modal-header">
-                <h4 class="modal-title" id="myLargeModalLabel">
-                    <i class="feather-user-plus"></i> Add New Provider
-                </h4>
-                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-            </div>
-            <div class="modal-body">
-                <div class="row">
-                    <div class="col-sm-12">
-                        <div class="card">
-                            <div class="card-body">
-                                <form>
-                                    <div class="row">
-                                        <div class="col-12">
-                                            <div class="form-heading">
-                                                <h4>Provider Details</h4>
-                                            </div>
-                                        </div>
-                                        <div class="col-12 col-md-6 col-xl-6">
-                                            <div class="input-block local-forms">
-                                                <label>First Name <span class="login-danger">*</span></label>
-                                                <input class="form-control" type="text" placeholder="" />
-                                                <span class="profile-views feather-user"></span>
-                                            </div>
-                                        </div>
-                                        <div class="col-12 col-md-6 col-xl-6">
-                                            <div class="input-block local-forms">
-                                                <label>Last Name <span class="login-danger">*</span></label>
-                                                <input class="form-control" type="text" placeholder="" />
-                                                <span class="profile-views feather-user"></span>
-                                            </div>
-                                        </div>
-                                        <div class="col-12 col-md-6 col-xl-6">
-                                            <div class="input-block local-forms">
-                                                <label>
-                                                    Specialty <span class="login-danger">*</span>
-                                                </label>
-                                                <select class="form-control add-patient">
-                                                    <option>Bipolar Disorder Type 1- Mania</option>
-                                                    <option>Bipolar disorder - Unspecified</option>
-                                                    <option>Treatment resistant depression</option>
-                                                    <option>Depression with Mixed States</option>
-                                                    <option>Suicidal ideation</option>
-                                                </select>
-                                            </div>
-                                        </div>
-                                        <div class="col-12 col-md-6 col-xl-6">
-                                            <div class="input-block local-forms">
-                                                <label>Phone Number <span class="login-danger">*</span></label>
-                                                <input class="form-control" type="text" placeholder="" />
-                                                <span class="profile-views feather-phone"></span>
-                                            </div>
-                                        </div>
-                                        <div class="col-12 col-md-6 col-xl-6">
-                                            <div class="input-block local-forms">
-                                                <label>Email <span class="login-danger">*</span></label>
-                                                <input class="form-control" type="email" placeholder="" />
-                                                <span class="profile-views feather-mail"></span>
-                                            </div>
-                                        </div>
-                                        <div class="col-6">
-                                            <div class="doctor-submit text-end">
-                                                <button type="submit"
-                                                        class="btn btn-primary submit-form me-2">
-                                                    Submit
-                                                </button>
-                                                <button type="submit"
-                                                        class="btn btn-primary cancel-form">
-                                                    Cancel
-                                                </button>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </form>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div><!-- /.modal-content -->
-    </div><!-- /.modal-dialog -->
-</div><!-- /.modal -->
-<!--  Modal content for editing patients -->
-<div class="modal fade" id="edit-patient-modal" tabindex="-1" role="dialog" aria-labelledby="myLargeModalLabel"
-     aria-hidden="true">
-    <div class="modal-dialog modal-lg">
-        <div class="modal-content" style="background-color:#B3C5F3">
-            <div class="modal-header">
-                <h4 class="modal-title" id="myLargeModalLabel">
-                    <i class="feather-user-plus"></i> Edit Provider
-                    Details
-                </h4>
-                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-            </div>
+<script>
+    $('#patientLists').change(function () {
+        var val = $(this).val();
+        var pData = val.split(",")
+        $("#mainTable > tbody").empty();
+        $.ajax({
+            type: "POST",
+            url: "/ProtocolHistory/GetProtocols",
+            data: JSON.stringify({ id: pData[0] }),
+            contentType: "application/json; charset=utf-8",
+            dataType: "json",
+            success: function (response) {
+                if (response.success == false) {
+                    alert(response.errorMsg)
+                   
+                    return;
+                }
+                if (response.data.length == 0) {
+                    alert("No record found for selected patient!")
+                }
+                var tableRow = '';
+                for (var i = 0; i < response.data.length;i++) {
+                    tableRow = tableRow + "<tr>" + `
+                                 <td>${response.data[i].Provider}</td>
+                                 <td>${response.data[i].PatientName}</td>
+                                 <td>${response.data[i].LabWorkDone}</td>
+                                 <td>${response.data[i].StartingLithiumDose}</td>
+                                 <td>${response.data[i].Dosing}</td>
+                                 <td>${response.data[i].TargetLithiumRange}</td>
+                                 <td>${response.data[i].FrequencyBloodDraw}</td>
+                                 <td>${response.data[i].ChangeMedication}</td>
+                                 <td>${response.data[i].Date}</td>` +"</tr>"
+                }
+                $('#tBody').append(tableRow)
 
-            <div class="modal-body">
-                <div class="row">
-                    <div class="col-sm-12">
-                        <div class="card">
-                            <div class="card-body">
-                                <form>
-                                    <div class="row">
-                                        <div class="col-12">
-                                            <div class="form-heading">
-                                                <h4>Provider Details</h4>
-                                            </div>
-                                        </div>
-                                        <div class="col-12 col-md-6 col-xl-6">
-                                            <div class="input-block local-forms">
-                                                <label>First Name <span class="login-danger">*</span></label>
-                                                <input class="form-control" type="text" placeholder="" />
-                                                <span class="profile-views feather-user"></span>
-                                            </div>
-                                        </div>
-                                        <div class="col-12 col-md-6 col-xl-6">
-                                            <div class="input-block local-forms">
-                                                <label>Last Name <span class="login-danger">*</span></label>
-                                                <input class="form-control" type="text" placeholder="" />
-                                                <span class="profile-views feather-user"></span>
-                                            </div>
-                                        </div>
-                                        <div class="col-12 col-md-6 col-xl-6">
-                                            <div class="input-block local-forms">
-                                                <label>
-                                                    Specialty <span class="login-danger">*</span>
-                                                </label>
-                                                <select class="form-control edit-patient">
-                                                    <option>Bipolar Disorder Type 1- Mania</option>
-                                                    <option>Bipolar disorder - Unspecified</option>
-                                                    <option>Treatment resistant depression</option>
-                                                    <option>Depression with Mixed States</option>
-                                                    <option>Suicidal ideation</option>
-                                                </select>
-                                            </div>
-                                        </div>
-                                        <div class="col-12 col-md-6 col-xl-6">
-                                            <div class="input-block local-forms">
-                                                <label>Phone Number <span class="login-danger">*</span></label>
-                                                <input class="form-control" type="text" placeholder="" />
-                                                <span class="profile-views feather-phone"></span>
-                                            </div>
-                                        </div>
-                                        <div class="col-12 col-md-6 col-xl-6">
-                                            <div class="input-block local-forms">
-                                                <label>Email <span class="login-danger">*</span></label>
-                                                <input class="form-control" type="email" placeholder="" />
-                                                <span class="profile-views feather-mail"></span>
-                                            </div>
-                                        </div>
-                                        <div class="col-6">
-                                            <div class="doctor-submit text-end">
-                                                <button type="submit"
-                                                        class="btn btn-primary submit-form me-2">
-                                                    Submit
-                                                </button>
-                                                <button type="submit"
-                                                        class="btn btn-primary cancel-form">
-                                                    Cancel
-                                                </button>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </form>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div><!-- /.modal-content -->
-    </div><!-- /.modal-dialog -->
-</div><!-- /.modal -->
-<div class="modal fade" id="patient-calendar-modal" tabindex="-1" role="dialog" aria-labelledby="myLargeModalLabel"
-     aria-hidden="true">
-    <div class="modal-dialog modal-sm">
-        <div class="modal-content" style="background-color:#B3C5F3">
-            <div class="modal-header">
-                <h4 class="modal-title" id="modalTitle">
-                    <i class="feather-calendar"></i> Next Appointment
-                </h4>
-                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-            </div>
-
-            <div id="modalBody" class="modal-body">
-                <div class="row">
-                    <div class="col-sm-12">
-                        <div class="card">
-                            <div class="card-body">
-                                <form>
-                                    <div class="row">
-                                        <div class="col-12">
-                                            <div class="form-heading">
-                                                <h4>Patient Appointment</h4>
-                                            </div>
-                                        </div>
-                                        <div class="col-12 col-sm-12">
-                                            <div class="card wallet-widget">
-                                                <div class="circle-bar circle-bar2">
-                                                    <div class="circle-graph2" data-percent="66">
-                                                        <b><img src="~/img/icons/timer.svg" alt=""></b>
-                                                    </div>
-                                                </div>
-                                                <div class="main-limit">
-                                                    <p>Next Appointment in</p>
-                                                    <h5>12 May 2025</h5>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </form>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div><!-- /.modal-content -->
-    </div><!-- /.modal-dialog -->
-</div><!-- /.modal -->
+            },
+            error: function (xhr) {
+                console.log(xhr.responseText);
+            }
+        });
+    })
+</script>

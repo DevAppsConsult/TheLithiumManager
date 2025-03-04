@@ -186,7 +186,7 @@
                                     <div class="col-4">
                                         <div class="doctor-submit text-end">
                                             <button type="submit"
-                                                    class="btn btn-primary btn-block btn-lg submit-form me-2">
+                                                    class="btn btn-primary btn-block btn-lg submit-form me-2" id="submitBTN">
                                                 Generate Calendar
                                             </button>
                                         </div>
@@ -209,6 +209,29 @@
         $("#PName").val(pData[1])
         $("#P_Name").html(pData[1])
         $("#emails").val(pData[2])
-        
+        $("#submitBTN").prop("disabled", false);
+        $.ajax({
+            type: "POST",
+            url: "/Maintenance/GetProtocol",
+            data: JSON.stringify({ id: pData[0] }),
+            contentType: "application/json; charset=utf-8",
+            dataType: "json",
+            success: function (response) {
+                if (response.success == true) {
+                   
+                    if (response.data.ID > 0) {
+                        alert("Patient's protocol already initiated\nKindly select patient from the Maintenance protocol")
+                        $("#submitBTN").prop("disabled", true);
+                        return;
+                    }
+                   
+                }
+                
+
+            },
+            error: function (xhr) {
+                console.log(xhr.responseText);
+            }
+        });
     })
 </script>

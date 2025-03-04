@@ -18,5 +18,8 @@ namespace TheLithiumManager.Models
         public string provider_name { get; set; }
         public string status { get; set; } 
         public bool policy_agreed { get; set; }
+        public string Role { get; set; }
+        public int ProviderID { get; set; }
+        public int PracticeID { get; set; }
     }
 }
