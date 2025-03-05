@@ -85,6 +85,7 @@
                     </a>
                     <div class="dropdown-menu">
                         <a class="dropdown-item" href="/Profile/">My Profile</a>
+                        <a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#reset-password-modal">Reset password</a>
                         <a class="dropdown-item" href="/Contact/">Contact</a>
                         <a class="dropdown-item" href="~/Authentication/">Logout</a>
                     </div>
@@ -145,6 +146,14 @@
                                     <img src="~/img/icons/bar-icon.svg" alt="">
                                 </span>
                                 <span> Protocol History </span>
+                            </a>
+                        </li>
+                        <li class="@(Context.Request.Path == "/Providers/"? "active":"")">
+                            <a href="/Providers/">
+                                <span class="menu-side">
+                                    <img src="~/img/icons/users-2-svgrepo-com.svg"
+                                         alt="">
+                                </span> <span> Providers</span>
                             </a>
                         </li>
                         <li class="@(Context.Request.Path == "/ProvidersResource/"? "active":"")">
@@ -426,6 +435,58 @@
     </div>
     <div class="sidebar-overlay" data-reff=""></div>
 
+    <div class="modal fade" id="reset-password-modal" tabindex="-1" role="dialog" aria-labelledby="myLargeModalLabel"
+         aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content" style="background-color:#B3C5F3">
+                <div class="modal-header">
+                    <h4 class="modal-title" id="modalTitle">
+                        <i class="feather-calendar"></i> Reset Password
+                    </h4>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+
+                <div id="modalBody" class="modal-body">
+                    <div class="row">
+                        <div class="col-sm-12">
+                            <div class="card">
+                                <div class="card-body">
+                                    <form>
+                                        <div class="row">
+                                            <div class="col-12">
+                                                <div class="form-heading">
+                                                    <h4>Reset Password</h4>
+                                                </div>
+                                            </div>
+                                            <div class="col-12 col-sm-12">
+                                                <div class="input-block local-forms">
+                                                    <label>New Password <span class="login-danger">*</span></label>
+                                                    <input class="form-control" type="text" placeholder="" />
+                                                </div>
+                                                <div class="input-block local-forms">
+                                                    <label>Repeat Password <span class="login-danger">*</span></label>
+                                                    <input class="form-control" type="text" placeholder="" />
+                                                </div>
+
+                                                <div class="doctor-submit text-end">
+                                                    <button class="btn btn-primary submit-form me-2">
+                                                        Reset
+                                                    </button>
+                                                    <button class="btn btn-primary cancel-form">
+                                                        Cancel
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div><!-- /.modal-content -->
+        </div><!-- /.modal-dialog -->
+    </div><!-- /.modal -->
     <!-- jQuery -->
     <script src="~/Scripts/jquery-3.7.1.min.js" type="47a48c74214ca0ca93f4afaf-text/javascript"></script>
 
@@ -469,8 +530,8 @@
     <!-- Custom JS -->
     <script src="~/Scripts/app.js" type="47a48c74214ca0ca93f4afaf-text/javascript"></script>
 
-    <script src="~/Scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js"
-            data-cf-settings="47a48c74214ca0ca93f4afaf-|49" defer></script>
+    <!--<script src="~/Scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js"
+            data-cf-settings="47a48c74214ca0ca93f4afaf-|49" defer></script>-->
 
     <script>
         $(document).ready(function () {
@@ -540,14 +601,14 @@
             // Function to generate popover content with a Next button
             function getPopoverContent(tip) {
                 return `
-                                <div>
-                                    <p>${tip.content}</p>
-                                    <div class="text-end mt-2">
-                                        <a href="javascript:void(0);" id="close-popover" class="btn btn-sm btn-secondary">Close</a>
-                                        <a href="javascript:void(0);" id="next-btn" class="btn btn-sm btn-primary">Next</a>
-                                    </div>
-                                </div>
-                            `;
+                                                <div>
+                                                    <p>${tip.content}</p>
+                                                    <div class="text-end mt-2">
+                                                        <a href="javascript:void(0);" id="close-popover" class="btn btn-sm btn-secondary">Close</a>
+                                                        <a href="javascript:void(0);" id="next-btn" class="btn btn-sm btn-primary">Next</a>
+                                                    </div>
+                                                </div>
+                                            `;
             }
 
             // Add close functionality
@@ -604,7 +665,7 @@
         });
     });
     </script>
-   
+
 </body>
 </html>
 
