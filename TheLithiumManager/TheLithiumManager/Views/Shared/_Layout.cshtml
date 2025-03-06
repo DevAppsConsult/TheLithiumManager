@@ -33,6 +33,7 @@
 
     <!-- Datatables CSS -->
     <link rel="stylesheet" href="~/plugins/datatables/datatables.min.css">
+    <link rel="stylesheet" href="https://cdn.datatables.net/2.2.2/css/dataTables.dataTables.css" />
 
     <!-- Feathericon CSS -->
     <link rel="stylesheet" href="~/Content/feather.css">
@@ -513,6 +514,7 @@
     <script src="~/Scripts/bootstrap-datetimepicker.min.js" type="85133b3146cdf9dab46c1f89-text/javascript"></script>
 
     <!-- Datatables JS -->
+    <script src="https://cdn.datatables.net/2.2.2/js/dataTables.js"></script>
     <script src="~/plugins/datatables/jquery.dataTables.min.js" type="47a48c74214ca0ca93f4afaf-text/javascript"></script>
     <script src="~/plugins/datatables/datatables.min.js" type="47a48c74214ca0ca93f4afaf-text/javascript"></script>
 
@@ -601,14 +603,14 @@
             // Function to generate popover content with a Next button
             function getPopoverContent(tip) {
                 return `
-                                                <div>
-                                                    <p>${tip.content}</p>
-                                                    <div class="text-end mt-2">
-                                                        <a href="javascript:void(0);" id="close-popover" class="btn btn-sm btn-secondary">Close</a>
-                                                        <a href="javascript:void(0);" id="next-btn" class="btn btn-sm btn-primary">Next</a>
+                                                    <div>
+                                                        <p>${tip.content}</p>
+                                                        <div class="text-end mt-2">
+                                                            <a href="javascript:void(0);" id="close-popover" class="btn btn-sm btn-secondary">Close</a>
+                                                            <a href="javascript:void(0);" id="next-btn" class="btn btn-sm btn-primary">Next</a>
+                                                        </div>
                                                     </div>
-                                                </div>
-                                            `;
+                                                `;
             }
 
             // Add close functionality
@@ -647,8 +649,25 @@
         });
     </script>
     <script>
+        $(document).ready(function () {
+            $('#myTable').DataTable({
+                processing: true,
+                serverSide: true,
+                type: "GET",
+                ajax: '/Patients/SyncPatients',
+                columns: [
+                    { data: 'FirstName' },
+                    { data: 'LastName' },
+                    { data: 'EmailAddress' },
+                    { data: 'DOB' },
+                    { data: 'ClinicalIndications' },
+                    { data: 'Age' },
+                ]
+            });
+        });
+
     $("#sync").click(function () {
-        alert("ok");
+        //alert("ok");
         $.ajax({
             url: "@Url.Action("SyncPatients", "Patients")",
             type: "GET",
