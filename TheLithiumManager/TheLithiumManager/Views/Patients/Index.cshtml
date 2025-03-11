@@ -79,42 +79,7 @@
                 <!-- /Table Header -->
                 <div class="table-responsive">
 
-                    <table class="datatable table table-stripped ">
-                        <thead class="tb-header-txt">
-                            <tr>
-                                <th>First Name</th>
-                                <th>Last Name</th>
-                                <th>Email Address</th>
-                                <th>Date of Birth</th>
-                                <th>Clinical Indications</th>
-                                <th>Age Range</th>
-                                <th>Actions</th>
-                            </tr>
-                        </thead>
-                        <tbody class="tb-body-txt">
-                            @foreach (var data in Model)
-                            {
-                                <tr>
-                                    <td>@data.FirstName</td>
-                                    <td>@data.LastName</td>
-                                    <td>@data.Email</td>
-                                    <td>@data.DOB</td>
-                                    <td>@data.ClinicalIndication</td>
-                                    <td>@(data.Age != null ? int.Parse(data.Age) > 0 && int.Parse(data.Age) < 22 ? "0-21" : int.Parse(data.Age) > 22 && int.Parse(data.Age) < 66 ? "22-65" : "66-10" : "")</td>
-                                    <td>
-                                        <a href="#" class="btn" data-bs-toggle="modal" data-bs-target="#edit-patient-modal" onclick="editModal('@data.FirstName','@data.LastName','@data.Email','@data.Phone','@data.DOB','@data.Address','@data.Gender','@data.PatientID','@data.Age','@data.ClinicalIndication')">
-                                            <i class="feather-edit"></i><a />
-                                            <a href="#" class="btn" data-bs-toggle="modal" data-bs-target="#patient-calendar-modal" onclick="getAppointments('@data.PatientID')">
-                                                <i class="feather-calendar"></i><a />
-                                                <a href="#" class="btn" id="confirm-text"><i class="feather-trash" onclick="deleteItem(@data.ID)"></i><a />
-                                    </td>
-                                </tr>
-                            }
-
-
-
-                        </tbody>
-                    </table>
+                   
                 </div>
 
             </div>

@@ -29,14 +29,20 @@ namespace TheLithiumManager.Controllers
             TempData["Name"] = Session["loggedInUser"];
 
             // get data from DB 
-            var patientRecords = usersDBContext.AllPatients.ToArray();
+         /*   var patientRecords = usersDBContext.AllPatients.ToArray();
             Console.WriteLine(patientRecords.Length);
 
-            TempData["PatientRecords"] = patientRecords;
+           TempData["PatientRecords"] = patientRecords; */
 
-            return View(patientRecords);
+            return View();
         }
-
+        
+        public JsonResult getPatients()
+        {
+            var patientRecords = usersDBContext.AllPatients.ToArray();
+            return Json(new {data = patientRecords }, JsonRequestBehavior.AllowGet);
+        }
+       
         public JsonResult SyncPatients() {
             KareoServicesClient kareoServicesClient = new KareoServicesClient();
           
