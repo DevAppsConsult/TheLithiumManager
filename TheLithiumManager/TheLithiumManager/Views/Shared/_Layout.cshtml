@@ -650,22 +650,32 @@
     </script>
     <script>
         $(document).ready(function () {
-           
-            $('#myTable').DataTable({
+
+            var table =  $('#myTable').DataTable({
                 processing: true,
                 serverSide: true,
+                "processing": false,
+                "serverSide": false,
                 ajax: '/Patients/getPatients',
                 columns: [
+                    { data:'PatientID'},
                     { data: 'FirstName' },
                     { data: 'LastName' },
                     { data: 'Email' },
                     { data: 'DOB' },
-                    { data: 'ClinicalIndication' },
                     { data: 'Age' },
+                    {
+                        "data": null,
+                        "sortable": false,
+                        "render": function (data, type, row) {
+                            return '<a href="#" class="btn"  data-bs-toggle="modal" data-bs-target="#edit-patient-modal" onclick="editModal(' + row.PatientID + ')" ><i class="feather-edit"></i><a /><a href="#" class="btn" data-bs-toggle="modal" data-bs-target="#patient-calendar-modal" onclick="getAppointments(' + row.PatientID + ')"><i class="feather-calendar"></i><a/><a href="#" class="btn" id="confirm-text"><i class="feather-trash" onclick="deleteItem(' + row.PatientID +')"></i><a />';
+                        }
+                    },
                 ]
             });
-        });
 
+        });
+   
     $("#sync").click(function () {
         //alert("ok");
         $.ajax({
@@ -683,6 +693,7 @@
             }
         });
     });
+        
     </script>
 
 </body>

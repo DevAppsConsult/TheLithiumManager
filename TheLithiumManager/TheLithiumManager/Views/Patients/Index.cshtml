@@ -66,12 +66,13 @@
                 <table id="myTable" class="display">
                     <thead>
                         <tr>
+                            <th>PatientID</th>
                             <th>First Name</th>
                             <th>Last Name</th>
                             <th>Email Address</th>
                             <th>Date of Birth</th>
-                            <th>Clinical Indications</th>
-                            <th>Age Range</th>
+                            <th>Age</th>
+                            <th>Action</th>
                         </tr>
                     </thead>
                 </table>
@@ -433,25 +434,39 @@
     </div><!-- /.modal-dialog -->
 </div><!-- /.modal -->
 <script>
-    function editModal(fName, lName, email, phone, dob, address, gender, pID,Age,clinicals) {
-        var ageRange = Age >= 0 && Age < 22 ? 'Pediatric' : Age >= 22 && Age < 66 ? 'Adult' : Age >= 66 && Age < 101 ?'Geriatric':''
-        $("#FName").val(fName);
-        $("#LastName").val(lName);
-        $("#Email").val(email);
-        $("#PhoneNo").val(phone);
-        $("#DoB").val(new Date(dob).toLocaleDateString("en-CA"));
-        $("#Address").val(address);
-        $("#PId").val(pID);
-        $("#Age").val(Age);
-        $("input[name=gender][value=" + gender + "]").prop('checked', true);
-        $("input[name=AgeRange][value=" + ageRange + "]").prop('checked', true);
-        $("#clinicals").val(clinicals)
+    function editModal(data) {
+        
+        $.ajax({
+            type: "POST",
+            url: "/Patients/getPatient",
+            data: JSON.stringify({ "PID": data }),
+            contentType: "application/json; charset=utf-8",
+            dataType: "json",
+            success: function (response) {
+                
+                var ageRange = response.Age >= 0 && response.Age < 22 ? 'Pediatric' : response.Age >= 22 && response.Age < 66 ? 'Adult' : response.Age >= 66 && response.Age < 101 ? 'Geriatric' : ''
+                $("#FName").val(response.FirstName);
+                $("#LastName").val(response.LastName);
+                $("#Email").val(response.Email);
+                $("#PhoneNo").val(response.Phone);
+                $("#DoB").val(new Date(response.DOB).toLocaleDateString("en-CA"));
+                $("#Address").val(response.Address);
+                $("#PId").val(response.PatientID);
+                $("#Age").val(response.Age);
+                $("input[name=gender][value=" + response.Gender + "]").prop('checked', true);
+                $("input[name=AgeRange][value=" + ageRange + "]").prop('checked', true);
+                $("#clinicals").val(response.ClinicalIndication).trigger('change');
+            },
+            error: function (xhr) {
+                console.log(xhr.responseText); // Log error for debugging
+            }
+        })
     }
 
 
-    function editData() {
+    function editData(data) {
         event.preventDefault(); // Prevent default form submission
-
+       
         var formData = {
             PatientID: $("#PId").val(),
             FirstName: $("#FName").val(),
@@ -558,6 +573,7 @@
                 } else {
                     alert(response.data); 
                 }
+                location.reload(); // Refresh the table (or update dynamically)
             },
             error: function (xhr) {
                 console.log(xhr.responseText); // Log error for debugging

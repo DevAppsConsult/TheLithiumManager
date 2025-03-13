@@ -42,7 +42,13 @@ namespace TheLithiumManager.Controllers
             var patientRecords = usersDBContext.AllPatients.ToArray();
             return Json(new {data = patientRecords }, JsonRequestBehavior.AllowGet);
         }
-       
+
+        public JsonResult getPatient(string PID)
+        {
+            var patientRecords = usersDBContext.AllPatients.Where(data => data.PatientID == PID).FirstOrDefault();
+            return Json(patientRecords, JsonRequestBehavior.AllowGet);
+        }
+
         public JsonResult SyncPatients() {
             KareoServicesClient kareoServicesClient = new KareoServicesClient();
           
@@ -156,9 +162,9 @@ namespace TheLithiumManager.Controllers
 
         }
 
-        public ActionResult Del(int ID)
+        public ActionResult Del(string ID)
         {
-            Patients patientDetails = usersDBContext.AllPatients.Where(x => x.ID == ID).FirstOrDefault();
+            Patients patientDetails = usersDBContext.AllPatients.Where(x => x.PatientID == ID).FirstOrDefault();
             if (patientDetails!=null)
             {
                 usersDBContext.AllPatients.Remove(patientDetails);
