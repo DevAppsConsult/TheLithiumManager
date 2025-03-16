@@ -173,6 +173,13 @@ namespace TheLithiumManager.Controllers
             }
            return Json(new { operation = false, data = "Error!" });
         }
+        public ActionResult Del_All()
+        {
+            List<Patients> patientDetails = usersDBContext.AllPatients.ToList();
+            usersDBContext.AllPatients.RemoveRange(patientDetails);
+            usersDBContext.SaveChanges();
+            return Json(new { operation = "success", data = "Deletion completed" });
+        }
     }
        
 }

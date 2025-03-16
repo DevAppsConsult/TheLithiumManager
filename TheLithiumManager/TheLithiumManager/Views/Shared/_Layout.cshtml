@@ -675,9 +675,9 @@
             });
 
         });
-   
+
     $("#sync").click(function () {
-        //alert("ok");
+        alert("Data syncing started");
         $.ajax({
             url: "@Url.Action("SyncPatients", "Patients")",
             type: "GET",
@@ -689,11 +689,33 @@
             },
             success: function(data){
                 //Do nothing
-                alert("Success" + JSON.stringify(data))
+                alert("Success" + "Syncing completed");
+                location.reload()
             }
         });
     });
-        
+
+     $("#deleteAll").click(function () {
+         //alert("ok");
+         if (confirm("Use this with caution!\nAll saved records will be deleted.")){
+             $.ajax({
+                 url: "/Patients/Del_All",
+                 type: "POST",
+                 dataType: 'json',
+                 cache: false,
+                 error: function (XMLHttpRequest, textStatus, errorThrown) {
+                     alert("Error" + errorThrown)
+                 },
+                 success: function (data) {
+                     //Do nothing
+                     alert("Success" + JSON.stringify(data))
+                     location.reload()
+                 }
+             });
+         }
+     
+ });
+
     </script>
 
 </body>
