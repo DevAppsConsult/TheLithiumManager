@@ -49,7 +49,25 @@
     <!-- Datatables CSS -->
     <link rel="stylesheet" href="~/plugins/datatables/datatables.min.css">
     <link rel="stylesheet" href="https://cdn.datatables.net/2.2.2/css/dataTables.dataTables.css" />
+    <link rel="stylesheet" href="https://cdn.datatables.net/buttons/3.2.2/css/buttons.dataTables.css" />
+    <style>
+        .dataTables_wrapper .dataTables_length,
+        .dataTables_wrapper .dataTables_filter {
+            display: inline-block;
+            width: auto;
+            margin-bottom: 10px;
+        }
 
+        .dataTables_wrapper .dt-buttons {
+            display: inline-block;
+            margin-right: 10px;
+        }
+
+        .dataTables_wrapper .dataTables_filter {
+            float: right;
+        }
+
+    </style>
 
 
 </head>
@@ -514,7 +532,15 @@
     <script src="~/Scripts/bootstrap-datetimepicker.min.js" type="85133b3146cdf9dab46c1f89-text/javascript"></script>
 
     <!-- Datatables JS -->
+    <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
     <script src="https://cdn.datatables.net/2.2.2/js/dataTables.js"></script>
+    <script src="https://cdn.datatables.net/buttons/3.2.2/js/dataTables.buttons.js"></script>
+    <script src="https://cdn.datatables.net/buttons/3.2.2/js/buttons.dataTables.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.7/pdfmake.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.7/vfs_fonts.js"></script>
+    <script src="https://cdn.datatables.net/buttons/3.2.2/js/buttons.html5.min.js"></script>
+    <script src="https://cdn.datatables.net/buttons/3.2.2/js/buttons.print.min.js"></script>
     <script src="~/plugins/datatables/jquery.dataTables.min.js" type="47a48c74214ca0ca93f4afaf-text/javascript"></script>
     <script src="~/plugins/datatables/datatables.min.js" type="47a48c74214ca0ca93f4afaf-text/javascript"></script>
 
@@ -603,14 +629,14 @@
             // Function to generate popover content with a Next button
             function getPopoverContent(tip) {
                 return `
-                                                    <div>
-                                                        <p>${tip.content}</p>
-                                                        <div class="text-end mt-2">
-                                                            <a href="javascript:void(0);" id="close-popover" class="btn btn-sm btn-secondary">Close</a>
-                                                            <a href="javascript:void(0);" id="next-btn" class="btn btn-sm btn-primary">Next</a>
+                                                        <div>
+                                                            <p>${tip.content}</p>
+                                                            <div class="text-end mt-2">
+                                                                <a href="javascript:void(0);" id="close-popover" class="btn btn-sm btn-secondary">Close</a>
+                                                                <a href="javascript:void(0);" id="next-btn" class="btn btn-sm btn-primary">Next</a>
+                                                            </div>
                                                         </div>
-                                                    </div>
-                                                `;
+                                                    `;
             }
 
             // Add close functionality
@@ -651,14 +677,18 @@
     <script>
         $(document).ready(function () {
 
-            var table =  $('#myTable').DataTable({
-                processing: true,
-                serverSide: true,
-                "processing": false,
-                "serverSide": false,
+            var table = $('#myTable').DataTable({
                 ajax: '/Patients/getPatients',
+                dom: "<'row'<'col-sm-6'l><'col-sm-6'f>>" +
+                    "<'row'<'col-sm-12'B>>"+
+                    "<'row'<'col-sm-12'tr>>" +
+                    "<'row'<'col-sm-4'i><'col-sm-4'p>>",
+                buttons: ['copy', 'csv', 'excel', 'pdf', 'print'],
+                pageLength: 10,
+                lengthMenu: [5, 10, 25, 50, 100],
+                responsive: true,
                 columns: [
-                    { data:'PatientID'},
+                    { data:'PatientID', visible:false},
                     { data: 'FirstName' },
                     { data: 'LastName' },
                     { data: 'Email' },
@@ -671,7 +701,8 @@
                             return '<a href="#" class="btn"  data-bs-toggle="modal" data-bs-target="#edit-patient-modal" onclick="editModal(' + row.PatientID + ')" ><i class="feather-edit"></i><a /><a href="#" class="btn" data-bs-toggle="modal" data-bs-target="#patient-calendar-modal" onclick="getAppointments(' + row.PatientID + ')"><i class="feather-calendar"></i><a/><a href="#" class="btn" id="confirm-text"><i class="feather-trash" onclick="deleteItem(' + row.PatientID +')"></i><a />';
                         }
                     },
-                ]
+                ],
+                
             });
 
         });
@@ -713,7 +744,7 @@
                  }
              });
          }
-     
+
  });
 
     </script>
