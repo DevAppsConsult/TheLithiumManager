@@ -64,7 +64,7 @@
                 </div>
                 <!-- /Table Header -->
                 <div class="table-responsive">
-                    <table class="datatable table table-stripped " id="mainTable">
+                    <table class="display nowrap" id="mainTable">
                         <thead class="tb-header-txt">
                             <tr>
                                 <th>Provider</th>
@@ -91,44 +91,53 @@
 </div>
 <!--  Modal content for adding providers -->
 <script>
-    $('#patientLists').change(function () {
-        var val = $(this).val();
-        var pData = val.split(",")
-        $("#mainTable > tbody").empty();
-        $.ajax({
-            type: "POST",
-            url: "/ProtocolHistory/GetProtocols",
-            data: JSON.stringify({ id: pData[0] }),
-            contentType: "application/json; charset=utf-8",
-            dataType: "json",
-            success: function (response) {
-                if (response.success == false) {
-                    alert(response.errorMsg)
-                   
-                    return;
-                }
-                if (response.data.length == 0) {
-                    alert("No record found for selected patient!")
-                }
-                var tableRow = '';
-                for (var i = 0; i < response.data.length;i++) {
-                    tableRow = tableRow + "<tr>" + `
-                                 <td>${response.data[i].Provider}</td>
-                                 <td>${response.data[i].PatientName}</td>
-                                 <td>${response.data[i].LabWorkDone}</td>
-                                 <td>${response.data[i].StartingLithiumDose}</td>
-                                 <td>${response.data[i].Dosing}</td>
-                                 <td>${response.data[i].TargetLithiumRange}</td>
-                                 <td>${response.data[i].FrequencyBloodDraw}</td>
-                                 <td>${response.data[i].ChangeMedication}</td>
-                                 <td>${response.data[i].Date}</td>` +"</tr>"
-                }
-                $('#tBody').append(tableRow)
-
-            },
-            error: function (xhr) {
-                console.log(xhr.responseText);
-            }
+    $(document).ready(function () {
+        var table = $('#mainTable').DataTable({
+            columns: [
+                { data: "Provider" },
+                { data: "PatientName" },
+                { data: "LabWorkDone" },
+                { data: "StartingLithiumDose" },
+                { data: "Dosing" },
+                { data: "TargetLithiumRange" },
+                { data: "FrequencyBloodDraw" },
+                { data: "ChangeMedication" },
+                { data: "Date" }
+            ]
         });
-    })
+        $('#patientLists').change(function () {
+            var val = $(this).val();
+            var pData = val.split(",")
+            
+            $.ajax({
+                type: "POST",
+                url: "/ProtocolHistory/GetProtocols",
+                data: JSON.stringify({ id: pData[0] }),
+                contentType: "application/json; charset=utf-8",
+                dataType: "json",
+                success: function (response) {
+                    let tempData = [];
+                    for (var i = 0; i < response.data.length; i++) {
+                        tempData.push({
+                            "Provider": response.data[i].Provider,
+                            "PatientName": response.data[i].PatientName,
+                            "LabWorkDone": response.data[i].LabWorkDone,
+                            "StartingLithiumDose": response.data[i].StartingLithiumDose,
+                            "Dosing": response.data[i].Dosing,
+                            "TargetLithiumRange": response.data[i].TargetLithiumRange,
+                            "FrequencyBloodDraw": response.data[i].FrequencyBloodDraw,
+                            "ChangeMedication": response.data[i].ChangeMedication,
+                            "Date": response.data[i].Date
+                        })
+                    }
+                    table.clear().rows.add(tempData).draw();
+
+                },
+                error: function (xhr) {
+                    console.log(xhr.responseText);
+                }
+            });
+        })
+    });
+    
 </script>
