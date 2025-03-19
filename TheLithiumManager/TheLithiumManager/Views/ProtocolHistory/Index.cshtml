@@ -44,22 +44,6 @@
                                 </div>
                             </div>
                         </div>
-                        <div class="col-auto text-end float-end ms-auto download-grp">
-                            <a href="javascript:;" class=" me-2">
-                                <img src="~/img/icons/pdf-icon-01.svg" alt="">
-                            </a>
-                            <a href="javascript:;" class=" me-2">
-                                <img src="~/img/icons/pdf-icon-02.svg" alt="">
-                            </a>
-                            <a href="javascript:;" class=" me-2">
-                                <img src="~/img/icons/pdf-icon-03.svg" alt="">
-                            </a>
-                            <a href="javascript:;">
-                                <img src="~/img/icons/pdf-icon-04.svg"
-                                     alt="">
-                            </a>
-
-                        </div>
                     </div>
                 </div>
                 <!-- /Table Header -->
@@ -93,6 +77,14 @@
 <script>
     $(document).ready(function () {
         var table = $('#mainTable').DataTable({
+            dom: "<'row'<'col-sm-10'l><'col-sm-2'f>>" +
+                "<'row'<'col-sm-12'B>>" +
+                "<'row'<'col-sm-12'tr>>" +
+                "<'row'<'col-sm-4'i><'col-sm-4'p>>",
+            buttons: ['copy', 'csv', 'excel', 'pdf', 'print'],
+            pageLength: 10,
+            lengthMenu: [5, 10, 25, 50, 100],
+            responsive: true,
             columns: [
                 { data: "Provider" },
                 { data: "PatientName" },
