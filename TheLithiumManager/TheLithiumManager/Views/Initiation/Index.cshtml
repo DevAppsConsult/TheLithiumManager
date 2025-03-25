@@ -83,19 +83,22 @@
                                         <div class="input-block local-forms">
                                             <label>Patient Diagnosis <span class="login-danger">*</span></label>
 
-                                            <select class="form-control select">
-                                                <option value="Bipolar Disorder 1">Bipolar Disorder 1</option>
-                                                <option value="Bipolar Mania">Bipolar Mania</option>
-                                                <option value="Treatment resistant depression">Treatment resistant depression</option>
-                                                <option value="MDD with suicidal ideations">MDD with suicidal ideations</option>
-                                            </select>
+         
+                                            @Html.DropDownListFor(model => model.PatientDiagnosis, new List<SelectListItem>
+                                            {
+                                               new SelectListItem { Text = "Bipolar Disorder 1", Value = "Bipolar Disorder 1" },
+                                               new SelectListItem { Text = "Bipolar Mania", Value = "Bipolar Mania" },
+                                               new SelectListItem { Text = "Treatment resistant depression", Value = "Treatment resistant depression" },
+                                               new SelectListItem { Text = "MDD with suicidal ideations", Value = "MDD with suicidal ideations" }
+
+                                            }, "Select Patient Diagnosis", new { @class = "form-control select" })
                                         </div>
                                     </div>
                                     <div class="col-4">
                                         <div class="input-block local-forms">
                                             <label>Starting Lithium Drug <span class="login-danger">*</span></label>
 
-                                            @Html.DropDownListFor(model => model.ChangeMedication, new List<SelectListItem>
+                                            @Html.DropDownListFor(model => model.LithiumDrug, new List<SelectListItem>
                                             {
                                                new SelectListItem { Text = "Lithium Carbonate", Value = "Lithium Carbonate" },
                                                new SelectListItem { Text = "Lithium Carbonate Extended Release", Value = "Lithium Carbonate Extended Release" },
@@ -111,7 +114,7 @@
                                         <div class="input-block local-forms">
                                             <label>Starting Lithium Dose <span class="login-danger">*</span></label>
 
-                                            @Html.DropDownListFor(model => model.StartingLithiumDose, new List<SelectListItem>
+                                            @Html.DropDownListFor(model => model.LithiumDose, new List<SelectListItem>
                                             {
                                                new SelectListItem { Text = "150mg", Value = "150mg" },
                                                new SelectListItem { Text = "300mg", Value = "300mg" },
@@ -127,7 +130,7 @@
                                         <div class="input-block local-forms">
                                             <label>Dosing Frequency<span class="login-danger">*</span></label>
 
-                                            @Html.DropDownListFor(model => model.Dosing, new List<SelectListItem>
+                                            @Html.DropDownListFor(model => model.DosingFreq, new List<SelectListItem>
                                             {
                                                new SelectListItem { Text = "Once daily at bedtime (recommended dosing for ER formulation) ", Value = "Once daily at bedtime (recommended dosing for ER formulation) " },
                                                new SelectListItem { Text = "Twice daily", Value = "Twice daily" },
@@ -139,7 +142,7 @@
                                     <div class="col-12 col-md-6 col-xl-4">
                                         <div class="input-block local-forms">
                                             <label>Most recent Lithium Level  <span class="login-danger">*</span></label>
-                                            <input class="form-control" type="text" />
+                                            @Html.TextBoxFor(model => model.LithiumLevel, new { @class = "form-control", type = "text", id = "lithiumLevel" })
                                             <span class="profile-views">X.Xmmol/L</span>
                                         </div>
                                     </div>
@@ -147,14 +150,16 @@
                                     <div class="col-12 col-md-6 col-xl-4">
                                         <div class="input-block local-forms">
                                             <label>Date of Most recent Lithium Level  <span class="login-danger">*</span></label>
-                                            <input class="form-control" type="date" />
+                                            @Html.TextBoxFor(model => model.LithiumLevelDate, new { @class = "form-control", type = "date", id = "LithiumLevelDate" })
+
                                         </div>
                                     </div>
 
                                     <div class="col-12 col-md-6 col-xl-4">
                                         <div class="input-block local-forms">
                                             <label>Most recent GFR Level <span class="login-danger">*</span></label>
-                                            <input class="form-control" type="text" />
+                                            @Html.TextBoxFor(model => model.GFRLevel, new { @class = "form-control", type = "text", id = "GFRLevel" })
+
                                             <span class="profile-views">XX ml/min</span>
                                         </div>
                                     </div>
@@ -175,7 +180,8 @@
                                     <div class="col-12 col-md-6 col-xl-4">
                                         <div class="input-block local-forms">
                                             <label>GFR Date <span class="login-danger">*</span></label>
-                                            <input class="form-control" type="date" />
+                                            @Html.TextBoxFor(model => model.GFRDate, new { @class = "form-control", type = "date", id = "GFRDate" })
+
                                         </div>
                                     </div>
 
@@ -195,7 +201,7 @@
                                     <div class="col-12 col-md-6 col-xl-4">
                                         <div class="input-block local-forms">
                                             <label>Most recent TSH level <span class="login-danger">*</span></label>
-                                            <input class="form-control" type="number" />
+                                            @Html.TextBoxFor(model => model.TSHLevel, new { @class = "form-control", type = "number", id = "TSHLevel" })
                                             <span class="profile-views">X.Xx mU/L</span>
                                         </div>
                                     </div>
@@ -203,14 +209,17 @@
                                     <div class="col-12 col-md-6 col-xl-4">
                                         <div class="input-block local-forms">
                                             <label>TSH Date <span class="login-danger">*</span></label>
-                                            <input class="form-control" type="date" />
+                                            @Html.TextBoxFor(model => model.TSHDate, new { @class = "form-control", type = "date", id = "TSHDate" })
+
                                         </div>
                                     </div>
 
                                     <div class="col-12 col-md-6 col-xl-4">
                                         <div class="input-block local-forms">
                                             <label>TSH Target Range (0.4- 4.50) <span class="login-danger">*</span></label>
-                                            <input class="form-control" type="number" min="0.4" max="4.50" />
+                                            
+                                            @Html.TextBoxFor(model => model.TSHTargetRange, new { @class = "form-control", type = "number", id = "TSHDate", min = "0.4",max = "4.50" })
+
                                             <span class="profile-views">mU/L</span>
                                         </div>
                                     </div>

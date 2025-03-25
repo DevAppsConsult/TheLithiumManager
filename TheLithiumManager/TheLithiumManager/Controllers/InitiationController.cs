@@ -36,23 +36,63 @@ namespace TheLithiumManager.Controllers
         public ActionResult AddProtocol(Protocol protocol)
         {
             UpdateModel(protocol, null, null, new string[] { "Patients" });
+           
             if (ModelState.IsValid)
             {
+                // generate next appointments on calendar 
+                DateTime dates = DateTime.Now;
+
+                List<Appointments> dateArr = new List<Appointments>();
+                if (protocol.FrequencyBloodDraws !=null)
+                {
+                    switch (protocol.FrequencyBloodDraws)
+                    {
+                        case "Weekly":
+                            dateArr.Add(new Appointments
+                            {
+                                Email = protocol.PatientMail,
+                                stickerName = "Frequency Blood Draws (Lithium)",
+                                AppointmentDates = dates.AddDays(7 * 1).ToString("yyyy-MM-dd")
+                            });
+                            break;
+                        case "Every 2 Weeks":
+                            dateArr.Add(new Appointments
+                            {
+                                Email = protocol.PatientMail,
+                                stickerName = "Frequency Blood Draws (Lithium)",
+                                AppointmentDates = dates.AddDays(7 * 2).ToString("yyyy-MM-dd")
+                            });
+                            break;
+                    }
+                   
+                }
+
                 // add entry to protocol history list
                 ProtocolsHistory protocolsHistory = new ProtocolsHistory
                 {
-                    Provider = "Test Provider",//replace with username in session
+                    Provider = Session["loggedInUser"].ToString(),//replace with username in session
                     PatientID = protocol.PatientID,
                     PatientName = protocol.PatientName,
-                    StartingLithiumDose = protocol.StartingLithiumDose,
-                    Dosing = protocol.Dosing,
-                    TargetLithiumRange = protocol.TargetLithiumRange,
-                    FrequencyBloodDraw = protocol.FrequencyBloodDraws,
-                    ChangeMedication = protocol.ChangeMedication,
-                    LabWorkDone = protocol.LabWorkDone,
-                    Date = DateTime.Now.ToString()
+                    LithiumDose = protocol.LithiumDose,
+                    DosingFreq = protocol.DosingFreq,
+                    LithiumLevel = protocol.LithiumLevel,
+                    LithiumLevelDate = protocol.LithiumLevelDate,
+                    LithiumDrug = protocol.LithiumDrug,
+                    GFRLevel = protocol.GFRLevel,
+                    GFRDate = protocol.GFRDate,
+                    TSHLevel = protocol.TSHLevel,
+                    TSHDate = protocol.TSHDate,
+                    TSHTargetRange = protocol.TSHTargetRange,
+                    ProviderComments = protocol.ProviderComments,
+                    FrequencyBloodDraws = protocol.FrequencyBloodDraws,
+                    FrequencyBloodDraws_TSH = protocol.FrequencyBloodDraws_TSH,
+                    FrequencyBloodDraws_GFR = protocol.FrequencyBloodDraws_GFR
+
+
                 };
+                
                 usersDBContext.Protocols.Add(protocol);
+                usersDBContext.Appointments.AddRange(dateArr);
                 usersDBContext.ProtocolsHistory.Add(protocolsHistory);
                 usersDBContext.SaveChanges();
             }

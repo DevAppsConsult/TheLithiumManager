@@ -184,6 +184,14 @@
                                 </span> <span> Providers</span>
                             </a>
                         </li>
+                        <li class="@(Context.Request.Path == "/Calendar/"? "active":"")">
+                            <a href="/Calendar/Index?PID=0">
+                                <span class="menu-side">
+                                    <img src="~/img/icons/users-2-svgrepo-com.svg"
+                                         alt="">
+                                </span> <span> Calendar</span>
+                            </a>
+                        </li>
                         <li class="@(Context.Request.Path == "/ProvidersResource/"? "active":"")">
                             <a href="/ProvidersResource/">
                                 <span class="menu-side">

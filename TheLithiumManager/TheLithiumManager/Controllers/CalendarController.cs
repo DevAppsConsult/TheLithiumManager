@@ -1,10 +1,11 @@
-﻿using System;
+﻿using Newtonsoft.Json;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Web;
 using System.Web.Mvc;
 using TheLithiumManager.Models;
-
+using System.Text.Json;
 namespace TheLithiumManager.Controllers
 {
     public class CalendarController : Controller
@@ -37,22 +38,24 @@ namespace TheLithiumManager.Controllers
         public ActionResult GetEventsAll(int PID)
         {
             var pID = PID.ToString();
-            var events = usersDBContext.Protocols.Where(x=>x.PatientID == pID).ToArray();
+            var events = usersDBContext.Protocols.Where(x=>x.PatientID == pID).FirstOrDefault();
+            // convert string array to json array
             List<Schedules> schedules = new List<Schedules>();
-            foreach (var schedule in events)
+            if (PID == 0)
+            {
+                return Json(schedules, JsonRequestBehavior.AllowGet);
+            }
+            List<Appointments> appointments = usersDBContext.Appointments.Where(x=>x.Email == events.PatientMail).ToList();
+            
+            foreach (var schedule in appointments)
             {
                 schedules.Add(new Schedules
                 {
-                    title = "Next Lab Work Date:\n" + schedule.PatientName + "(" + schedule.PatientID + ")",
-                    start = schedule.NextLabWorkDate,
+                    title = schedule.stickerName,
+                    start = schedule.AppointmentDates,
 
                 });
-                schedules.Add(new Schedules
-                {
-                    title = "Next follow up Appoint:\n" + schedule.PatientName + "(" + schedule.PatientID + ")",
-                    start = schedule.NextFollowUpApointment,
-
-                });
+                
             }
             return Json(schedules, JsonRequestBehavior.AllowGet);
         }

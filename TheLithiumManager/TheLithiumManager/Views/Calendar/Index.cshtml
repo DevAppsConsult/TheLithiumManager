@@ -15,11 +15,11 @@
         </div>
         <div class="col-sm-4 col-8 text-end m-b-30">
             <input type="hidden" value="@Model.PatientID" id="pIDs" />
-            <select class="form-control select-patient">
+            <select class="form-control select-patient" id="patientLists">
                 <option> Select Patient</option>
                 @foreach (var data in Model.Patients)
                 {
-                    <option value="@($"{data.PatientID + "," +data.FirstName + " " +data.LastName+","+data.Email}")">@($"{data.FirstName} {data.LastName}")</option>
+                    <option value="@($"{data.PatientID}")">@($"{data.FirstName} {data.LastName}")</option>
 
                 }
             </select>
@@ -101,7 +101,33 @@
             eventTextColor: "black",
             eventTextAlign: "left"
         });
+        $('#patientLists').change(function () {
+            var val = $(this).val();
+            $('#calendar').fullCalendar('removeEvents');
 
+            $.ajax({
+                type: "POST",
+                url: "/Calendar/GetEventsAll",
+                data: JSON.stringify({ PID: val }),
+                contentType: "application/json; charset=utf-8",
+                dataType: "json",
+                success: function (response) {
+                    let tempData = [];
+                    for (var i = 0; i < response.length; i++) {
+                        tempData.push({ id: i, title: response[i].title, start: response[i].start })
+                    }
+                    console.log(calendar);
+                    
+                    $.each(tempData, function (index, event) {
+                        $('#calendar').fullCalendar('renderEvent', event, true);
+                    });
+                   
+                },
+                error: function (xhr) {
+                    console.log(xhr.responseText);
+                }
+            });
+        })
     });
 
 </script>

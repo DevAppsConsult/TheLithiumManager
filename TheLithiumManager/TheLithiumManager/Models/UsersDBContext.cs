@@ -19,5 +19,7 @@ namespace TheLithiumManager.Models
         public DbSet<ProtocolsHistory> ProtocolsHistory { get; set; }
 
         public DbSet<Providers> Providers { get; set; }
+
+        public DbSet<Appointments> Appointments { get; set; }
     }
 }

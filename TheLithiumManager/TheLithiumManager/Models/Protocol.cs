@@ -17,26 +17,35 @@ namespace TheLithiumManager.Models
        
        public string PatientMail { get; set; }
 
-       public string MostRecentLabWork { get; set;}
+       public string LithiumDrug { get; set; }
 
-       public string LabWorkDone { get; set; }
+       public string LithiumDose { get; set; }
 
-       public string StartingLithiumDose { get; set; }
+       public string DosingFreq { get; set; }
 
-       public string DateStarted { get; set; }
+       public string LithiumLevel { get; set; }
 
-       public string Dosing { get; set; }
+       public string LithiumLevelDate { get; set; }
 
-       public string TargetLithiumRange { get; set; }
+       public string GFRLevel { get; set; }
 
-       public string FrequencyBloodDraws { get; set; }
+       public string GFRDate {  get; set; }
 
-       public string ChangeMedication {  get; set; }
+      public string TSHLevel { get; set; }
 
-      public string NextLabWorkDate { get; set; }
+      public string TSHDate { get; set; }
 
-      public string NextFollowUpApointment { get; set; }
-
+      public string TSHTargetRange { get; set; }
+      
+      public String[] NextFollowUpApointment { get; set; }
+      public string ProviderName { get; set; }
       public string ProviderComments { get; set; }
+      public string TargetLithiumRange { get; set; }
+      public string FrequencyBloodDraws { get; set; }
+      
+      public string FrequencyBloodDraws_TSH { get; set; }
+
+      public string FrequencyBloodDraws_GFR { get; set; }
+      public string PatientDiagnosis { get; set; }
     }
 }

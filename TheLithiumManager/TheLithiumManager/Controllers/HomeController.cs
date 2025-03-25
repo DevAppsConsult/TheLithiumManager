@@ -1,10 +1,12 @@
-﻿using System;
+﻿using Newtonsoft.Json;
+using System;
 using System.Collections.Generic;
 using System.Globalization;
 using System.Linq;
 using System.Web;
 using System.Web.Mvc;
 using TheLithiumManager.Models;
+using NewtonsoftJson = Newtonsoft.Json;
 
 namespace TheLithiumManager.Controllers
 {
@@ -27,15 +29,26 @@ namespace TheLithiumManager.Controllers
             var totalPatients = usersDBContext.AllPatients.ToArray();
             var totalProviders = usersDBContext.Providers.ToArray();
             var protocols = usersDBContext.Protocols.ToArray();
-            List<Protocol> list = new List<Protocol>();
+            List<string> list = new List<string>();
             DateTime now = DateTime.Now;
             foreach (var item in protocols)
             {
-                DateTime enteredDate = DateTime.Parse(item.NextLabWorkDate, new CultureInfo("en-US", true));
-                if (enteredDate>now)
+                var appointments = usersDBContext.Appointments.Where(x=>x.Email == item.PatientMail).ToArray();
+                if (appointments!= null)
                 {
-                    list.Add(new Protocol { NextLabWorkDate = item.NextLabWorkDate });
+                    for (int i = 0; i < appointments.Length; i++)
+                    {
+                        DateTime enteredDate = DateTime.Parse(appointments[i].AppointmentDates, new CultureInfo("en-US", true));
+                        if (enteredDate > now)
+                        {
+                            list.Add(enteredDate.ToLongDateString());
+                        }
+                    }
+                    
                 }
+               
+
+
             }
             Home homeData = new Home
             {
