@@ -21,5 +21,10 @@ namespace TheLithiumManager.Models
         public string Role { get; set; }
         public int ProviderID { get; set; }
         public int PracticeID { get; set; }
+
+        public string DoB { get; set; }
+        public string Address { get; set; }
+
+        public string Specialization { get; set; }
     }
 }

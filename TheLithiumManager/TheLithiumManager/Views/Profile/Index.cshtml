@@ -1,145 +1,158 @@
-﻿@{
+﻿@model TheLithiumManager.Models.LoginData
+@{
     ViewBag.Title = "Profile | The Lithium Manager";
     Layout = "~/Views/Shared/_Layout.cshtml";
 }
 
 
 
- <!-- Page Header -->
-    <div class="page-header">
-        <div class="row">
-            <div class="col-sm-12">
-                <ul class="breadcrumb">
-                    <li class="breadcrumb-item active">My Profile</li>
-                </ul>
-            </div>
-        </div>
-    </div>
-    <!-- /Page Header -->
+<!-- Page Header -->
+<div class="page-header">
     <div class="row">
         <div class="col-sm-12">
-            <div class="row">
-                <div class="col-lg-5">
-                    <div class="doctor-personals-grp">
-                        <div class="card">
-                            <div class="card-body">
-                                    <div class="profile-user-box" style="margin-left:120px">
-                                        <div class="profile-user-img">
-                                            <img src="~/img/profile-user-01.jpg" alt="Profile">
-                                            <div class="input-block doctor-up-files profile-edit-icon mb-0">
-                                                <div class="uplod d-flex">
-                                                    <label class="file-upload profile-upbtn mb-0">
-                                                        <img src="~/img/icons/camera-icon.svg" alt="Profile"></i><input type="file">
-                                                    </label>
-                                                </div>
-                                            </div>
-                                        </div>
+            <ul class="breadcrumb">
+                <li class="breadcrumb-item active">My Profile</li>
+            </ul>
+        </div>
+    </div>
+</div>
+<!-- /Page Header -->
+<div class="row">
+    <div class="col-sm-12">
+        <div class="row">
+            <div class="col-lg-5">
+                <div class="doctor-personals-grp">
+                    <div class="card">
+                        <div class="profile-user-box" style="margin-left:120px">
+                            <div class="profile-user-img">
+                                <img src="~/img/profile-user-01.jpg" alt="Profile">
+                                <div class="input-block doctor-up-files profile-edit-icon mb-0">
+                                    <div class="uplod d-flex">
+                                        <label class="file-upload profile-upbtn mb-0">
+                                            <img src="~/img/icons/camera-icon.svg" alt="Profile"></i><input type="file">
+                                        </label>
                                     </div>
-                                <div class="about-me-list">
-                                    <ul class="">
-                                        <li>
-                                            <i class="feather-user" style="font-size:30px; color:#5858F9; margin-left:50px"></i>
-                                            <span style="margin-left:50px">
-                                                Provider / Practice Name<br />
-                                                <span style="font-size:14px; color:black">Jonathan Doe LLC</span>
-                                            </span>
-
-                                        </li>
-                                        <li>
-                                            <i class="feather-mail" style="font-size:30px; color:#5858F9; margin-left:50px"></i>
-                                            <span style="margin-left:50px">
-                                                Email Address<br />
-                                                <span style="font-size:14px; color:black">jun@gmail.com</span>
-                                            </span>
-
-                                        </li>
-                                        <li>
-                                            <i class="feather-phone" style="font-size:30px; color:#5858F9; margin-left:50px"></i>
-                                            <span style="margin-left:50px">
-                                                Phone Number<br />
-                                                <span style="font-size:14px; color:black">+1 000 000 0000</span>
-                                            </span>
-
-                                        </li>
-                                        <li>
-                                            <i class="feather-calendar" style="font-size:30px; color:#5858F9; margin-left:50px"></i>
-                                            <span style="margin-left:50px">
-                                                Date of Birth<br />
-                                                <span style="font-size:14px; color:black">20 March 1985</span>
-                                            </span>
-
-                                        </li>
-                                        <li>
-                                            <i class="feather-map-pin" style="font-size:30px; color:#5858F9; margin-left:50px"></i>
-                                            <span style="margin-left:50px">
-                                                Address<br />
-                                                <span style="font-size:14px; color:black">Unknown</span>
-                                            </span>
-
-                                        </li>
-                                        <li>
-                                            <i class="feather-activity" style="font-size:30px; color:#5858F9; margin-left:50px"></i>
-                                            <span style="margin-left:50px">
-                                                Specialization<br />
-                                                <span style="font-size:14px; color:black">Unknown</span>
-                                            </span>
-
-                                        </li>
-                                    </ul>
                                 </div>
                             </div>
                         </div>
+                        <div class="about-me-list">
+                            <ul class="">
+                                <li>
+                                    <i class="feather-user" style="font-size:30px; color:#5858F9; margin-left:50px"></i>
+                                    <span style="margin-left:50px">
+                                        Provider / Practice Name<br />
+                                        <span style="font-size:14px; color:black">@Model.provider_name</span>
+                                    </span>
+
+                                </li>
+                                <li>
+                                    <i class="feather-mail" style="font-size:30px; color:#5858F9; margin-left:50px"></i>
+                                    <span style="margin-left:50px">
+                                        Email Address<br />
+                                        <span style="font-size:14px; color:black">@Model.userEmail</span>
+                                    </span>
+
+                                </li>
+                                <li>
+                                    <i class="feather-phone" style="font-size:30px; color:#5858F9; margin-left:50px"></i>
+                                    <span style="margin-left:50px">
+                                        Phone Number<br />
+                                        <span style="font-size:14px; color:black">@Model.phone_num</span>
+                                    </span>
+
+                                </li>
+                                <li>
+                                    <i class="feather-calendar" style="font-size:30px; color:#5858F9; margin-left:50px"></i>
+                                    <span style="margin-left:50px">
+                                        Date of Birth<br />
+                                        <span style="font-size:14px; color:black">20 March 1985</span>
+                                    </span>
+
+                                </li>
+                                <li>
+                                    <i class="feather-map-pin" style="font-size:30px; color:#5858F9; margin-left:50px"></i>
+                                    <span style="margin-left:50px">
+                                        Address<br />
+                                        <span style="font-size:14px; color:black">@Model.Address</span>
+                                    </span>
+
+                                </li>
+                                <li>
+                                    <i class="feather-activity" style="font-size:30px; color:#5858F9; margin-left:50px"></i>
+                                    <span style="margin-left:50px">
+                                        Specialization<br />
+                                        <span style="font-size:14px; color:black">@Model.Specialization</span>
+                                    </span>
+
+                                </li>
+                            </ul>
+                        </div>
                     </div>
                 </div>
-                <div class="col-lg-7">
-                    <div class="doctor-personals-grp">
-                        <div class="card">
-                            <div class="card-body">
-                                <div class="tab-content-set">
-                                    <h3 style="margin:15px">Update / Complete Profile</h3>
-                                </div>
+            </div>
+        </div>
+        <div class="col-lg-7">
+            <div class="doctor-personals-grp">
+                <div class="card">
+                    <div class="card-body">
+                        <div class="tab-content-set">
+                            <h3 style="margin:15px">Update / Complete Profile</h3>
+                        </div>
+                        @using (Html.BeginForm("Update", "Profile", FormMethod.Post, new { @class = "loginForm" }))
+                        {
+                            <form>
                                 <div class="personal-list-out">
                                     <div class="row">
                                         <div class="col-md-6">
-                                            <div class="input-block local-forms">
+                                            <div class="input-block">
                                                 <label class="focus-label">Provider / Practice Name</label>
-                                                <input type="text" class="form-control floating" value="John">
+                                           
+                                                @Html.EditorFor(model => model.provider_name, new { htmlAttributes = new { @class = "form-control", type = "text", style = "width:100%;background-color:white;font-weight:normal;font-size:12px" } })
                                                 <span class="profile-views feather-user"></span>
                                             </div>
                                         </div>
                                         <div class="col-md-6">
-                                            <div class="input-block local-forms">
+                                            <div class="input-block">
                                                 <label class="focus-label">Email Address</label>
-                                                <input type="text" class="form-control floating" value="Doe">
+
+                                                @Html.EditorFor(model => model.userEmail, new { htmlAttributes = new { @class = "form-control", type = "email", style = "width:100%;background-color:white;font-weight:normal;font-size:12px" } })
+
                                                 <span class="profile-views feather-mail"></span>
                                             </div>
                                         </div>
                                         <div class="col-md-6">
-                                            <div class="input-block local-forms ">
+                                            <div class="input-block">
                                                 <label class="focus-label">Birth Date</label>
                                                 <div class="cal-icon">
-                                                    <input class="form-control floating datetimepicker" type="text" value="05/06/1985">
+                                                    
+                                                    @Html.EditorFor(model => model.DoB, new { htmlAttributes = new { @class = "form-control  date-of-birth", type = "date", style = "width:100%;background-color:white;font-weight:normal;font-size:12px" } })
+
                                                 </div>
                                             </div>
                                         </div>
                                         <div class="col-md-6">
-                                            <div class="input-block local-forms">
+                                            <div class="input-block">
                                                 <label class="focus-label">Phone Number</label>
-                                                <input type="text" class="form-control floating" value="+1 000-000-0000">
+                                                @Html.EditorFor(model => model.phone_num, new { htmlAttributes = new { @class = "form-control", type = "text", style = "width:100%;background-color:white;font-weight:normal;font-size:12px" } })
+
                                                 <span class="profile-views feather-phone"></span>
                                             </div>
                                         </div>
                                         <div class="col-md-6">
-                                            <div class="input-block local-forms">
+                                            <div class="input-block">
                                                 <label class="focus-label">Address</label>
-                                                <input type="text" class="form-control floating" value="">
+
+                                                @Html.TextAreaFor(model => model.Address, new { htmlAttributes = new { @class = "form-control", style = "width:100%;background-color:white;font-weight:normal;font-size:12px" } })
+
                                                 <span class="profile-views feather-map-pin"></span>
                                             </div>
                                         </div>
                                         <div class="col-md-6">
-                                            <div class="input-block local-forms">
+                                            <div class="input-block">
                                                 <label class="focus-label">Specialization</label>
-                                                <input type="text" class="form-control floating" value="">
+                                                @Html.EditorFor(model => model.Specialization, new { htmlAttributes = new { @class = "form-control ", type = "text", style = "width:100%;background-color:white;font-weight:normal;font-size:12px" } })
+
+
                                                 <span class="profile-views feather-activity"></span>
                                             </div>
                                         </div>
@@ -148,11 +161,14 @@
                                             <button class="btn btn-primary btn-block btn-lg" type="submit">Update</button>
                                         </div>
                                     </div>
-                            </div>
+                                </div>
+                            </form>
+                           
+                        }
                         </div>
-                    </div>
                 </div>
             </div>
         </div>
     </div>
+</div>
 

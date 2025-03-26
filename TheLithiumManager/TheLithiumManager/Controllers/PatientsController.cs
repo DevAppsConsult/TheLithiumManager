@@ -71,10 +71,15 @@ namespace TheLithiumManager.Controllers
                     {
                         RequestHeader = request,
                         Filter = new PatientBatchGetFilter { PracticeID = 1 },
-                        Fields = new PatientBatchFieldsToReturn { Age = true, FirstName = true, LastName = true, DOB = true, Gender = true, ID = true }
+                        Fields = new PatientBatchFieldsToReturn { Age = true, FirstName = true, LastName = true, DOB = true, Gender = true }
 
                     };
 
+                    if (kareoServicesClient == null)
+                    {
+                        Console.WriteLine("SOAP Client is null!");
+                        return Json(null);
+                    }
                     //
                     var response = kareoServicesClient.GetAllPatients(reqBody).Patients.ToList();
                     Console.WriteLine(response);
@@ -85,14 +90,10 @@ namespace TheLithiumManager.Controllers
                     {
                         RequestHeader = request,
                         Filter = new PatientBatchGetFilter { PracticeID = 1 },
-                        Fields = new PatientBatchFieldsToReturn {EmailAddress = true,AddressLine1 = true }
+                        Fields = new PatientBatchFieldsToReturn {EmailAddress = true,AddressLine1 = true,ID=true }
 
                     };
-                    if (kareoServicesClient == null)
-                    {
-                        Console.WriteLine("SOAP Client is null!");
-                        return Json(null);
-                    }
+                    
                     var resp = kareoServicesClient.GetAllPatients(reqBody2).Patients.ToList();
                     Console.WriteLine(resp);
                     List<Patients> responseLists = new List<Patients>();

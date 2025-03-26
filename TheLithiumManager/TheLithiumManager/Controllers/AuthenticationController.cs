@@ -85,6 +85,7 @@ namespace TheLithiumManager.Controllers
                 Session["loggedInUser"] = loginData.provider_name;
                 Session["login_st"] = true;
                 Session["PraticeID"] = loginData.PracticeID;
+                Session["userEmail"] = loginData.userEmail;
                 return RedirectToAction("Index", "Home");
             }
             if(loginData == null)
