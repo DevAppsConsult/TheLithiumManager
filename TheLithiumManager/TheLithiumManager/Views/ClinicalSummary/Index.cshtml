@@ -1,4 +1,5 @@
-﻿@{
+﻿@model TheLithiumManager.Models.ClinicalSummary
+@{
     ViewBag.Title = "Clinical Summary | The Lithium Manager";
     Layout = "~/Views/Shared/_Layout.cshtml";
 }
@@ -14,7 +15,12 @@
         </div>
         <div class="col-sm-4 col-8 m-b-30">
             <select class="form-control select-patient" id="patientLists">
-                <option> Select Patient</option>               
+                <option> Select Patient</option>
+                @foreach (var data in Model.getPatient)
+                {
+                    <option value="@($"{data.Email}")">@($"{data.FirstName} {data.LastName}")</option>
+
+                }
             </select>
         </div>
     </div>
@@ -41,19 +47,19 @@
                                 <ul class="list-space">
                                     <li>
                                         <h4>Patient Name</h4>
-                                        <span>John Doe</span>
+                                        <span id="patientName">--</span>
                                     </li>
                                     <li>
                                         <h4>Age</h4>
-                                        <span>30</span>
+                                        <span id="Age">--</span>
                                     </li>
                                     <li>
                                         <h4>Diagnosis</h4>
-                                        <span> Bipolar Disorder</span>
+                                        <span id="Diagnosis"> --</span>
                                     </li>
                                     <li>
                                         <h4>Allergies</h4>
-                                        <span> None</span>
+                                        <span id="Allergies">--</span>
                                     </li>
                                 </ul>
                             </div>
@@ -79,19 +85,19 @@
                                 <ul class="list-space">
                                     <li>
                                         <h4>Current Lithium Dose</h4>
-                                        <span>900 mg/day</span>
+                                        <span id="LithiumDose">--</span>
                                     </li>
                                     <li>
                                         <h4>Current Lithium Level</h4>
-                                        <span>1.1 mmol/L</span>
+                                        <span id="LithiumLevel">--</span>
                                     </li>
                                     <li>
                                         <h4>Last Drawn</h4>
-                                        <span>02/15/2025</span>
+                                        <span id="LastDrawn">--</span>
                                     </li>
                                     <li>
                                         <h4>Target Lithium Range</h4>
-                                        <span>0.6 - 1.2 mmol/L</span>
+                                        <span id="TargetLithiumRange">--</span>
                                     </li>
                                 </ul>
                             </div>
@@ -117,19 +123,19 @@
                                 <ul class="list-space">
                                     <li>
                                         <h4>Current TSH Level</h4>
-                                        <span>3.2 mIU/L</span>
+                                        <span id="TSHLevel">--</span>
                                     </li>
                                     <li>
                                         <h4>Last Drawn TSH</h4>
-                                        <span>02/15/2025</span>
+                                        <span id="TSHDate">--</span>
                                     </li>
                                     <li>
                                         <h4>Current GFR</h4>
-                                        <span>50 ml/min</span>
+                                        <span id="GFR">--</span>
                                     </li>
                                     <li>
                                         <h4>Last Draw GFR</h4>
-                                        <span>02/12/2025</span>
+                                        <span id="DrawGFR">--</span>
                                     </li>
                                 </ul>
                             </div>
@@ -149,8 +155,8 @@
                                 </ul>
                             </div>
                             <div class="hello-park">
-                                <p>
-                                    Patient's lithium levels are within the target range. Continue monitoring renal function closely. Consider re-evaluating TSH levels in the next follow-up.
+                                <p id="providersComments">
+                                   
                                 </p>
                             </div>
                         </div>
@@ -160,3 +166,54 @@
         </div>
     </div>
 </div>
+<script>
+    $('#patientLists').change(function () {
+        var val = $(this).val();
+       
+
+        $.ajax({
+            type: "POST",
+            url: "/ClinicalSummary/getPatientProtocol",
+            data: JSON.stringify({ email: val }),
+            contentType: "application/json; charset=utf-8",
+            dataType: "json",
+            success: function (response) {
+                if (response.operations == "success") {
+                    var patientData = response.patient_Data;
+                    var protocol = response.protocol_Data;
+                    $("#patientName").html(patientData.FirstName + " " + patientData.LastName);
+                    $("#Age").html(patientData.Age);
+                    $("#Diagnosis").html(protocol.PatientDiagnosis); 
+                    $("#Allergies").html(protocol.Allergies); 
+                    $("#LithiumDose").html(protocol.LithiumDose); 
+                    $("#LithiumLevel").html(protocol.LithiumLevel); 
+                    $("#LastDrawn").html(protocol.TSHDate);
+                    $("#TargetLithiumRange").html(protocol.TargetLithiumRange);
+                    $("#TSHLevel").html(protocol.TSHLevel); 
+                    $("#TSHDate").html(protocol.TSHDate);
+                    $("#GFR").html(protocol.GFRLevel); 
+                    $("#DrawGFR").html(protocol.GFRDate);
+                    $("#providersComments").html(protocol.ProviderComments);
+                } else {
+                    alert(response.data)
+                    $("#patientName").html("--");
+                    $("#Age").html("--");
+                    $("#Diagnosis").html("--");
+                    $("#Allergies").html("--");
+                    $("#LithiumDose").html("--");
+                    $("#LithiumLevel").html("--");
+                    $("#LastDrawn").html("--");
+                    $("#TargetLithiumRange").html("--");
+                    $("#TSHLevel").html("--");
+                    $("#TSHDate").html("--");
+                    $("#GFR").html("--");
+                    $("#DrawGFR").html("--");
+                    $("#providersComments").html("--");
+                }
+            },
+            error: function (xhr) {
+                console.log(xhr.responseText);
+            }
+        });
+    })
+</script>

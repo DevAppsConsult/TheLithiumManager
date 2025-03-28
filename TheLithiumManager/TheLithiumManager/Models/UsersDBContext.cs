@@ -21,5 +21,7 @@ namespace TheLithiumManager.Models
         public DbSet<Providers> Providers { get; set; }
 
         public DbSet<Appointments> Appointments { get; set; }
+
+
     }
 }

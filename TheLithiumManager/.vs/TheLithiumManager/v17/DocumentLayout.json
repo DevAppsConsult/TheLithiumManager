@@ -3,6 +3,94 @@
   "WorkspaceRootPath": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\thelithiummanager\\views\\clinicalsummary\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|solutionrelative:thelithiummanager\\views\\clinicalsummary\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\thelithiummanager\\models\\protocol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|solutionrelative:thelithiummanager\\models\\protocol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\thelithiummanager\\controllers\\clinicalsummarycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|solutionrelative:thelithiummanager\\controllers\\clinicalsummarycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\thelithiummanager\\models\\usersdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|solutionrelative:thelithiummanager\\models\\usersdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\thelithiummanager\\models\\clinicalsummary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|solutionrelative:thelithiummanager\\models\\clinicalsummary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\thelithiummanager\\controllers\\protocolhistorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|solutionrelative:thelithiummanager\\controllers\\protocolhistorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\thelithiummanager\\views\\protocolhistory\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|solutionrelative:thelithiummanager\\views\\protocolhistory\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\thelithiummanager\\models\\protocolshistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|solutionrelative:thelithiummanager\\models\\protocolshistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\thelithiummanager\\controllers\\calendarcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|solutionrelative:thelithiummanager\\controllers\\calendarcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\thelithiummanager\\controllers\\authenticationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|solutionrelative:thelithiummanager\\controllers\\authenticationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\thelithiummanager\\models\\patients.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|solutionrelative:thelithiummanager\\models\\patients.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\thelithiummanager\\views\\initiation\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|solutionrelative:thelithiummanager\\views\\initiation\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\thelithiummanager\\views\\patients\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|solutionrelative:thelithiummanager\\views\\patients\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\thelithiummanager\\controllers\\maintenancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|solutionrelative:thelithiummanager\\controllers\\maintenancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\thelithiummanager\\views\\providers\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|solutionrelative:thelithiummanager\\views\\providers\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\thelithiummanager\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|solutionrelative:thelithiummanager\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|c:\\users\\robee\\documents\\github\\thelithiummanager\\thelithiummanager\\thelithiummanager\\controllers\\patientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|solutionrelative:thelithiummanager\\controllers\\patientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\thelithiummanager\\controllers\\profilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|solutionrelative:thelithiummanager\\controllers\\profilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\thelithiummanager\\controllers\\providersresourcecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|solutionrelative:thelithiummanager\\controllers\\providersresourcecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\thelithiummanager\\models\\labs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|solutionrelative:thelithiummanager\\models\\labs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\thelithiummanager\\models\\medication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|solutionrelative:thelithiummanager\\models\\medication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\thelithiummanager\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|solutionrelative:thelithiummanager\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\thelithiummanager\\views\\profile\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|solutionrelative:thelithiummanager\\views\\profile\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
@@ -11,20 +99,8 @@
       "RelativeMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|solutionrelative:thelithiummanager\\views\\authentication\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\thelithiummanager\\controllers\\profilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|solutionrelative:thelithiummanager\\controllers\\profilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|c:\\users\\robee\\documents\\github\\thelithiummanager\\thelithiummanager\\thelithiummanager\\views\\authentication\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\thelithiummanager\\views\\authentication\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|solutionrelative:thelithiummanager\\views\\authentication\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\thelithiummanager\\views\\patients\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|solutionrelative:thelithiummanager\\views\\patients\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\thelithiummanager\\controllers\\authenticationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|solutionrelative:thelithiummanager\\controllers\\authenticationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\thelithiummanager\\views\\maintenance\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -35,68 +111,20 @@
       "RelativeMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|solutionrelative:thelithiummanager\\models\\logindata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\thelithiummanager\\controllers\\calendarcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|solutionrelative:thelithiummanager\\controllers\\calendarcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\thelithiummanager\\models\\usersdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|solutionrelative:thelithiummanager\\models\\usersdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|c:\\users\\robee\\documents\\github\\thelithiummanager\\thelithiummanager\\thelithiummanager\\controllers\\patientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|solutionrelative:thelithiummanager\\controllers\\patientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\thelithiummanager\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|solutionrelative:thelithiummanager\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\thelithiummanager\\controllers\\maintenancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|solutionrelative:thelithiummanager\\controllers\\maintenancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\thelithiummanager\\views\\calendar\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|solutionrelative:thelithiummanager\\views\\calendar\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\thelithiummanager\\views\\protocolhistory\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|solutionrelative:thelithiummanager\\views\\protocolhistory\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\thelithiummanager\\views\\providers\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|solutionrelative:thelithiummanager\\views\\providers\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\thelithiummanager\\controllers\\initiationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|solutionrelative:thelithiummanager\\controllers\\initiationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\thelithiummanager\\models\\protocol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|solutionrelative:thelithiummanager\\models\\protocol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\thelithiummanager\\models\\protocolshistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|solutionrelative:thelithiummanager\\models\\protocolshistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\thelithiummanager\\controllers\\protocolhistorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|solutionrelative:thelithiummanager\\controllers\\protocolhistorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\thelithiummanager\\models\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|solutionrelative:thelithiummanager\\models\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\thelithiummanager\\views\\initiation\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|solutionrelative:thelithiummanager\\views\\initiation\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\thelithiummanager\\models\\appointments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|solutionrelative:thelithiummanager\\models\\appointments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\thelithiummanager\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|solutionrelative:thelithiummanager\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\thelithiummanager\\models\\providers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -121,10 +149,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\thelithiummanager\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|solutionrelative:thelithiummanager\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\thelithiummanager\\models\\patients.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|solutionrelative:thelithiummanager\\models\\patients.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\thelithiummanager\\controllers\\contactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -167,10 +191,6 @@
       "RelativeMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|solutionrelative:thelithiummanager\\views\\providersresource\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\thelithiummanager\\controllers\\providersresourcecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|solutionrelative:thelithiummanager\\controllers\\providersresourcecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\thelithiummanager\\views\\apiconnect\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{D1E2F767-EA6B-48DF-814E-0DCA460775E1}|TheLithiumManager\\TheLithiumManager.csproj|solutionrelative:thelithiummanager\\views\\apiconnect\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
@@ -186,58 +206,58 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Register.cshtml",
-              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\Authentication\\Register.cshtml",
-              "RelativeDocumentMoniker": "TheLithiumManager\\Views\\Authentication\\Register.cshtml",
-              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\Authentication\\Register.cshtml",
-              "RelativeToolTip": "TheLithiumManager\\Views\\Authentication\\Register.cshtml",
-              "ViewState": "AgIAACEAAAAAAAAAAAAAACYAAADhAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-03-26T21:37:37.857Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "ProfileController.cs",
-              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Controllers\\ProfileController.cs",
-              "RelativeDocumentMoniker": "TheLithiumManager\\Controllers\\ProfileController.cs",
-              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Controllers\\ProfileController.cs",
-              "RelativeToolTip": "TheLithiumManager\\Controllers\\ProfileController.cs",
-              "ViewState": "AgIAAB0AAAAAAAAAAAAuwC4AAAAAAAAAAAAAAA==",
+              "Title": "ClinicalSummaryController.cs",
+              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Controllers\\ClinicalSummaryController.cs",
+              "RelativeDocumentMoniker": "TheLithiumManager\\Controllers\\ClinicalSummaryController.cs",
+              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Controllers\\ClinicalSummaryController.cs",
+              "RelativeToolTip": "TheLithiumManager\\Controllers\\ClinicalSummaryController.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAADgvykAAAA3AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-01T19:54:13.353Z",
+              "WhenOpened": "2025-03-27T21:00:49.906Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "AuthenticationController.cs",
-              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Controllers\\AuthenticationController.cs",
-              "RelativeDocumentMoniker": "TheLithiumManager\\Controllers\\AuthenticationController.cs",
-              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Controllers\\AuthenticationController.cs",
-              "RelativeToolTip": "TheLithiumManager\\Controllers\\AuthenticationController.cs",
-              "ViewState": "AgIAAEcAAAAAAAAAAAAswFcAAAAiAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-02-02T14:08:56.98Z",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\ProtocolHistory\\Index.cshtml",
+              "RelativeDocumentMoniker": "TheLithiumManager\\Views\\ProtocolHistory\\Index.cshtml",
+              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\ProtocolHistory\\Index.cshtml",
+              "RelativeToolTip": "TheLithiumManager\\Views\\ProtocolHistory\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-19T22:19:21.89Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "LoginData.cs",
-              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Models\\LoginData.cs",
-              "RelativeDocumentMoniker": "TheLithiumManager\\Models\\LoginData.cs",
-              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Models\\LoginData.cs",
-              "RelativeToolTip": "TheLithiumManager\\Models\\LoginData.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAkwBsAAAAwAAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "ClinicalSummary.cs",
+              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Models\\ClinicalSummary.cs",
+              "RelativeDocumentMoniker": "TheLithiumManager\\Models\\ClinicalSummary.cs",
+              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Models\\ClinicalSummary.cs",
+              "RelativeToolTip": "TheLithiumManager\\Models\\ClinicalSummary.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-01T14:11:26.633Z",
+              "WhenOpened": "2025-03-27T21:13:05.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\ClinicalSummary\\Index.cshtml",
+              "RelativeDocumentMoniker": "TheLithiumManager\\Views\\ClinicalSummary\\Index.cshtml",
+              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\ClinicalSummary\\Index.cshtml",
+              "RelativeToolTip": "TheLithiumManager\\Views\\ClinicalSummary\\Index.cshtml",
+              "ViewState": "AgIAAL4AAAAAAAAAAADwv9IAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-27T21:48:07.437Z",
               "EditorCaption": ""
             },
             {
@@ -248,452 +268,182 @@
               "RelativeDocumentMoniker": "TheLithiumManager\\Controllers\\CalendarController.cs",
               "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Controllers\\CalendarController.cs",
               "RelativeToolTip": "TheLithiumManager\\Controllers\\CalendarController.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAABkAAAA3AAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABAAAAALAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-02-02T09:00:21.842Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\Profile\\Index.cshtml",
-              "RelativeDocumentMoniker": "TheLithiumManager\\Views\\Profile\\Index.cshtml",
-              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\Profile\\Index.cshtml",
-              "RelativeToolTip": "TheLithiumManager\\Views\\Profile\\Index.cshtml",
-              "ViewState": "AgIAAFUAAAAAAAAAAAAYwI0AAABDAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-03-01T19:54:20.093Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\Patients\\Index.cshtml",
-              "RelativeDocumentMoniker": "TheLithiumManager\\Views\\Patients\\Index.cshtml",
-              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\Patients\\Index.cshtml",
-              "RelativeToolTip": "TheLithiumManager\\Views\\Patients\\Index.cshtml",
-              "ViewState": "AgIAAHYAAAAAAAAAAAAYwJIAAABZAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-02-19T22:42:30.833Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\Authentication\\Index.cshtml",
-              "RelativeDocumentMoniker": "TheLithiumManager\\Views\\Authentication\\Index.cshtml",
-              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\Authentication\\Index.cshtml",
-              "RelativeToolTip": "TheLithiumManager\\Views\\Authentication\\Index.cshtml",
-              "ViewState": "AgIAABIAAAAAAAAAAAAAACYAAAAfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-02-02T14:12:32.581Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\Maintenance\\Index.cshtml",
-              "RelativeDocumentMoniker": "TheLithiumManager\\Views\\Maintenance\\Index.cshtml",
-              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\Maintenance\\Index.cshtml",
-              "RelativeToolTip": "TheLithiumManager\\Views\\Maintenance\\Index.cshtml",
-              "ViewState": "AgIAAKwAAAAAAAAAAAAYwOEAAABlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-02-22T22:34:24.928Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 9,
+              "Title": "AuthenticationController.cs",
+              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Controllers\\AuthenticationController.cs",
+              "RelativeDocumentMoniker": "TheLithiumManager\\Controllers\\AuthenticationController.cs",
+              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Controllers\\AuthenticationController.cs",
+              "RelativeToolTip": "TheLithiumManager\\Controllers\\AuthenticationController.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAswFcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-02T14:08:56.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "UsersDBContext.cs",
               "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Models\\UsersDBContext.cs",
               "RelativeDocumentMoniker": "TheLithiumManager\\Models\\UsersDBContext.cs",
               "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Models\\UsersDBContext.cs",
               "RelativeToolTip": "TheLithiumManager\\Models\\UsersDBContext.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAgAAAARAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-02-02T21:20:22.351Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 5,
+              "Title": "ProtocolHistoryController.cs",
+              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Controllers\\ProtocolHistoryController.cs",
+              "RelativeDocumentMoniker": "TheLithiumManager\\Controllers\\ProtocolHistoryController.cs",
+              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Controllers\\ProtocolHistoryController.cs",
+              "RelativeToolTip": "TheLithiumManager\\Controllers\\ProtocolHistoryController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAzwBsAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-28T21:30:37.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Protocol.cs",
+              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Models\\Protocol.cs",
+              "RelativeDocumentMoniker": "TheLithiumManager\\Models\\Protocol.cs",
+              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Models\\Protocol.cs",
+              "RelativeToolTip": "TheLithiumManager\\Models\\Protocol.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwBkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-16T14:19:11.551Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProtocolsHistory.cs",
+              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Models\\ProtocolsHistory.cs",
+              "RelativeDocumentMoniker": "TheLithiumManager\\Models\\ProtocolsHistory.cs",
+              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Models\\ProtocolsHistory.cs",
+              "RelativeToolTip": "TheLithiumManager\\Models\\ProtocolsHistory.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwCcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-28T22:25:36.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\Initiation\\Index.cshtml",
+              "RelativeDocumentMoniker": "TheLithiumManager\\Views\\Initiation\\Index.cshtml",
+              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\Initiation\\Index.cshtml",
+              "RelativeToolTip": "TheLithiumManager\\Views\\Initiation\\Index.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-16T14:32:08.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\Patients\\Index.cshtml",
+              "RelativeDocumentMoniker": "TheLithiumManager\\Views\\Patients\\Index.cshtml",
+              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\Patients\\Index.cshtml",
+              "RelativeToolTip": "TheLithiumManager\\Views\\Patients\\Index.cshtml",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAAAJIAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-19T22:42:30.833Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
               "Title": "PatientsController.cs",
               "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Controllers\\PatientsController.cs",
               "RelativeDocumentMoniker": "TheLithiumManager\\Controllers\\PatientsController.cs",
               "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Controllers\\PatientsController.cs",
               "RelativeToolTip": "TheLithiumManager\\Controllers\\PatientsController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGAAAAAUAAAAAAAAAA==",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAowGsAAABNAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-02-09T22:57:58.978Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "ProtocolsHistory.cs",
-              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Models\\ProtocolsHistory.cs",
-              "RelativeDocumentMoniker": "TheLithiumManager\\Models\\ProtocolsHistory.cs",
-              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Models\\ProtocolsHistory.cs",
-              "RelativeToolTip": "TheLithiumManager\\Models\\ProtocolsHistory.cs",
-              "ViewState": "AgIAAB8AAAAAAAAAAAA2wCcAAAAkAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-02-28T22:25:36.69Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "TheLithiumManager\\Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "TheLithiumManager\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAAMsCAAAAAAAAAAAowNkCAAAWAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-02-16T19:27:55.988Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\Calendar\\Index.cshtml",
-              "RelativeDocumentMoniker": "TheLithiumManager\\Views\\Calendar\\Index.cshtml",
-              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\Calendar\\Index.cshtml",
-              "RelativeToolTip": "TheLithiumManager\\Views\\Calendar\\Index.cshtml",
-              "ViewState": "AgIAAFoAAAAAAAAAAAAowGkAAAA4AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-02-16T19:29:20.649Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "MaintenanceController.cs",
-              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Controllers\\MaintenanceController.cs",
-              "RelativeDocumentMoniker": "TheLithiumManager\\Controllers\\MaintenanceController.cs",
-              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Controllers\\MaintenanceController.cs",
-              "RelativeToolTip": "TheLithiumManager\\Controllers\\MaintenanceController.cs",
-              "ViewState": "AgIAAC8AAAAAAAAAAAAvwDsAAAAYAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-02-16T21:19:29.393Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\ProtocolHistory\\Index.cshtml",
-              "RelativeDocumentMoniker": "TheLithiumManager\\Views\\ProtocolHistory\\Index.cshtml",
-              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\ProtocolHistory\\Index.cshtml",
-              "RelativeToolTip": "TheLithiumManager\\Views\\ProtocolHistory\\Index.cshtml",
-              "ViewState": "AgIAAFgAAAAAAAAAAADwv4MAAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-02-19T22:19:21.89Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "ProtocolHistoryController.cs",
-              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Controllers\\ProtocolHistoryController.cs",
-              "RelativeDocumentMoniker": "TheLithiumManager\\Controllers\\ProtocolHistoryController.cs",
-              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Controllers\\ProtocolHistoryController.cs",
-              "RelativeToolTip": "TheLithiumManager\\Controllers\\ProtocolHistoryController.cs",
-              "ViewState": "AgIAACIAAAAAAAAAAAAQwBkAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-02-28T21:30:37.774Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\Providers\\Index.cshtml",
-              "RelativeDocumentMoniker": "TheLithiumManager\\Views\\Providers\\Index.cshtml",
-              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\Providers\\Index.cshtml",
-              "RelativeToolTip": "TheLithiumManager\\Views\\Providers\\Index.cshtml",
-              "ViewState": "AgIAAPoAAAAAAAAAAAAiwNIAAABZAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-02-19T22:22:25.929Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "InitiationController.cs",
-              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Controllers\\InitiationController.cs",
-              "RelativeDocumentMoniker": "TheLithiumManager\\Controllers\\InitiationController.cs",
-              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Controllers\\InitiationController.cs",
-              "RelativeToolTip": "TheLithiumManager\\Controllers\\InitiationController.cs",
-              "ViewState": "AgIAADoAAAAAAAAAAAAEwEgAAABCAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-02-16T14:30:00.169Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\Initiation\\Index.cshtml",
-              "RelativeDocumentMoniker": "TheLithiumManager\\Views\\Initiation\\Index.cshtml",
-              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\Initiation\\Index.cshtml",
-              "RelativeToolTip": "TheLithiumManager\\Views\\Initiation\\Index.cshtml",
-              "ViewState": "AgIAAAYBAAAAAAAAAAAYwBgBAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-02-16T14:32:08.032Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "Protocol.cs",
-              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Models\\Protocol.cs",
-              "RelativeDocumentMoniker": "TheLithiumManager\\Models\\Protocol.cs",
-              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Models\\Protocol.cs",
-              "RelativeToolTip": "TheLithiumManager\\Models\\Protocol.cs",
-              "ViewState": "AgIAABsAAAAAAAAAAAAywCUAAAAdAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-02-16T14:19:11.551Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "Appointments.cs",
-              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Models\\Appointments.cs",
-              "RelativeDocumentMoniker": "TheLithiumManager\\Models\\Appointments.cs",
-              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Models\\Appointments.cs",
-              "RelativeToolTip": "TheLithiumManager\\Models\\Appointments.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAnAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-24T10:27:25.973Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "Patient.cs",
-              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Models\\Patient.cs",
-              "RelativeDocumentMoniker": "TheLithiumManager\\Models\\Patient.cs",
-              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Models\\Patient.cs",
-              "RelativeToolTip": "TheLithiumManager\\Models\\Patient.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-02-28T22:52:40.412Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "HomeController.cs",
-              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Controllers\\HomeController.cs",
-              "RelativeDocumentMoniker": "TheLithiumManager\\Controllers\\HomeController.cs",
-              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Controllers\\HomeController.cs",
-              "RelativeToolTip": "TheLithiumManager\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAawCgAAAAYAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-01T23:30:54.098Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 24,
-              "Title": "Providers.cs",
-              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Models\\Providers.cs",
-              "RelativeDocumentMoniker": "TheLithiumManager\\Models\\Providers.cs",
-              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Models\\Providers.cs",
-              "RelativeToolTip": "TheLithiumManager\\Models\\Providers.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAzwBIAAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-03T09:17:17.307Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "BaseController .cs",
-              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Controllers\\BaseController .cs",
-              "RelativeDocumentMoniker": "TheLithiumManager\\Controllers\\BaseController .cs",
-              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Controllers\\BaseController .cs",
-              "RelativeToolTip": "TheLithiumManager\\Controllers\\BaseController .cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-16T14:27:09.607Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 26,
-              "Title": "ProvidersController.cs",
-              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Controllers\\ProvidersController.cs",
-              "RelativeDocumentMoniker": "TheLithiumManager\\Controllers\\ProvidersController.cs",
-              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Controllers\\ProvidersController.cs",
-              "RelativeToolTip": "TheLithiumManager\\Controllers\\ProvidersController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGkAAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-01T17:45:43.648Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 27,
-              "Title": "Schedules.cs",
-              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Controllers\\Schedules.cs",
-              "RelativeDocumentMoniker": "TheLithiumManager\\Controllers\\Schedules.cs",
-              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Controllers\\Schedules.cs",
-              "RelativeToolTip": "TheLithiumManager\\Controllers\\Schedules.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-02-22T21:58:34.202Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 10,
               "Title": "Patients.cs",
               "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Models\\Patients.cs",
               "RelativeDocumentMoniker": "TheLithiumManager\\Models\\Patients.cs",
               "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Models\\Patients.cs",
               "RelativeToolTip": "TheLithiumManager\\Models\\Patients.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAcAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-02-28T23:00:47.357Z"
+              "WhenOpened": "2025-02-28T23:00:47.357Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
-              "Title": "Web.config",
-              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\Web.config",
-              "RelativeDocumentMoniker": "TheLithiumManager\\Views\\Web.config",
-              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\Web.config",
-              "RelativeToolTip": "TheLithiumManager\\Views\\Web.config",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
-              "WhenOpened": "2025-03-16T20:33:33.301Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 29,
-              "Title": "AssemblyInfo.cs",
-              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Properties\\AssemblyInfo.cs",
-              "RelativeDocumentMoniker": "TheLithiumManager\\Properties\\AssemblyInfo.cs",
-              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Properties\\AssemblyInfo.cs",
-              "RelativeToolTip": "TheLithiumManager\\Properties\\AssemblyInfo.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 15,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "TheLithiumManager\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "TheLithiumManager\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAIA1wCgAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-16T20:31:34.821Z"
+              "WhenOpened": "2025-03-01T23:30:54.098Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
-              "Title": "ContactController.cs",
-              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Controllers\\ContactController.cs",
-              "RelativeDocumentMoniker": "TheLithiumManager\\Controllers\\ContactController.cs",
-              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Controllers\\ContactController.cs",
-              "RelativeToolTip": "TheLithiumManager\\Controllers\\ContactController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 13,
+              "Title": "MaintenanceController.cs",
+              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Controllers\\MaintenanceController.cs",
+              "RelativeDocumentMoniker": "TheLithiumManager\\Controllers\\MaintenanceController.cs",
+              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Controllers\\MaintenanceController.cs",
+              "RelativeToolTip": "TheLithiumManager\\Controllers\\MaintenanceController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwDsAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-08T19:59:52.828Z"
+              "WhenOpened": "2025-02-16T21:19:29.393Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
-              "Title": "ApiConnectController.cs",
-              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Controllers\\ApiConnectController.cs",
-              "RelativeDocumentMoniker": "TheLithiumManager\\Controllers\\ApiConnectController.cs",
-              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Controllers\\ApiConnectController.cs",
-              "RelativeToolTip": "TheLithiumManager\\Controllers\\ApiConnectController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAWAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-02T14:52:01.099Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 35,
-              "Title": "RouteConfig.cs",
-              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\App_Start\\RouteConfig.cs",
-              "RelativeDocumentMoniker": "TheLithiumManager\\App_Start\\RouteConfig.cs",
-              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\App_Start\\RouteConfig.cs",
-              "RelativeToolTip": "TheLithiumManager\\App_Start\\RouteConfig.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-14T07:24:18.806Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 34,
-              "Title": "Global.asax.cs",
-              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Global.asax.cs",
-              "RelativeDocumentMoniker": "TheLithiumManager\\Global.asax.cs",
-              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Global.asax.cs",
-              "RelativeToolTip": "TheLithiumManager\\Global.asax.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-14T07:24:36.965Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 36,
-              "Title": "BundleConfig.cs",
-              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\App_Start\\BundleConfig.cs",
-              "RelativeDocumentMoniker": "TheLithiumManager\\App_Start\\BundleConfig.cs",
-              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\App_Start\\BundleConfig.cs",
-              "RelativeToolTip": "TheLithiumManager\\App_Start\\BundleConfig.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-14T07:41:14.5Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 33,
-              "Title": "Web.Release.config",
-              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Web.Release.config",
-              "RelativeDocumentMoniker": "TheLithiumManager\\Web.Release.config",
-              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Web.Release.config",
-              "RelativeToolTip": "TheLithiumManager\\Web.Release.config",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
-              "WhenOpened": "2025-03-14T11:10:37.541Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 37,
-              "Title": "FilterConfig.cs",
-              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\App_Start\\FilterConfig.cs",
-              "RelativeDocumentMoniker": "TheLithiumManager\\App_Start\\FilterConfig.cs",
-              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\App_Start\\FilterConfig.cs",
-              "RelativeToolTip": "TheLithiumManager\\App_Start\\FilterConfig.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-14T07:41:12.428Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 39,
+              "DocumentIndex": 14,
               "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\Home\\Index.cshtml",
-              "RelativeDocumentMoniker": "TheLithiumManager\\Views\\Home\\Index.cshtml",
-              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\Home\\Index.cshtml",
-              "RelativeToolTip": "TheLithiumManager\\Views\\Home\\Index.cshtml",
-              "ViewState": "AgIAADkAAAAAAAAAAADwv0YAAAA+AAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\Providers\\Index.cshtml",
+              "RelativeDocumentMoniker": "TheLithiumManager\\Views\\Providers\\Index.cshtml",
+              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\Providers\\Index.cshtml",
+              "RelativeToolTip": "TheLithiumManager\\Views\\Providers\\Index.cshtml",
+              "ViewState": "AgIAAFABAAAAAAAAAAAAANIAAABZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-03-01T23:41:13.246Z"
+              "WhenOpened": "2025-02-19T22:22:25.929Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 40,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\ProvidersResource\\Index.cshtml",
-              "RelativeDocumentMoniker": "TheLithiumManager\\Views\\ProvidersResource\\Index.cshtml",
-              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\ProvidersResource\\Index.cshtml",
-              "RelativeToolTip": "TheLithiumManager\\Views\\ProvidersResource\\Index.cshtml",
-              "ViewState": "AgIAAA0BAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-03-03T14:33:05.917Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 38,
-              "Title": "Home.cs",
-              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Models\\Home.cs",
-              "RelativeDocumentMoniker": "TheLithiumManager\\Models\\Home.cs",
-              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Models\\Home.cs",
-              "RelativeToolTip": "TheLithiumManager\\Models\\Home.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAlAAAAAAAAAA==",
+              "DocumentIndex": 17,
+              "Title": "ProfileController.cs",
+              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Controllers\\ProfileController.cs",
+              "RelativeDocumentMoniker": "TheLithiumManager\\Controllers\\ProfileController.cs",
+              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Controllers\\ProfileController.cs",
+              "RelativeToolTip": "TheLithiumManager\\Controllers\\ProfileController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAuwC4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-04T22:55:51.331Z"
+              "WhenOpened": "2025-03-01T19:54:13.353Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 41,
+              "DocumentIndex": 18,
               "Title": "ProvidersResourceController.cs",
               "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Controllers\\ProvidersResourceController.cs",
               "RelativeDocumentMoniker": "TheLithiumManager\\Controllers\\ProvidersResourceController.cs",
@@ -705,7 +455,344 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Labs.cs",
+              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Models\\Labs.cs",
+              "RelativeDocumentMoniker": "TheLithiumManager\\Models\\Labs.cs",
+              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Models\\Labs.cs",
+              "RelativeToolTip": "TheLithiumManager\\Models\\Labs.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABEAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T21:16:24.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Medication.cs",
+              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Models\\Medication.cs",
+              "RelativeDocumentMoniker": "TheLithiumManager\\Models\\Medication.cs",
+              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Models\\Medication.cs",
+              "RelativeToolTip": "TheLithiumManager\\Models\\Medication.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T21:16:31.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\Authentication\\Register.cshtml",
+              "RelativeDocumentMoniker": "TheLithiumManager\\Views\\Authentication\\Register.cshtml",
+              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\Authentication\\Register.cshtml",
+              "RelativeToolTip": "TheLithiumManager\\Views\\Authentication\\Register.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAACYAAADhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-26T21:37:37.857Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Web.config",
+              "RelativeDocumentMoniker": "TheLithiumManager\\Web.config",
+              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Web.config",
+              "RelativeToolTip": "TheLithiumManager\\Web.config",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAAwFoAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-03-27T10:04:21.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "LoginData.cs",
+              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Models\\LoginData.cs",
+              "RelativeDocumentMoniker": "TheLithiumManager\\Models\\LoginData.cs",
+              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Models\\LoginData.cs",
+              "RelativeToolTip": "TheLithiumManager\\Models\\LoginData.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAkwBsAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-01T14:11:26.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\Profile\\Index.cshtml",
+              "RelativeDocumentMoniker": "TheLithiumManager\\Views\\Profile\\Index.cshtml",
+              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\Profile\\Index.cshtml",
+              "RelativeToolTip": "TheLithiumManager\\Views\\Profile\\Index.cshtml",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAYwI0AAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-01T19:54:20.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\Authentication\\Index.cshtml",
+              "RelativeDocumentMoniker": "TheLithiumManager\\Views\\Authentication\\Index.cshtml",
+              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\Authentication\\Index.cshtml",
+              "RelativeToolTip": "TheLithiumManager\\Views\\Authentication\\Index.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-02T14:12:32.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\Maintenance\\Index.cshtml",
+              "RelativeDocumentMoniker": "TheLithiumManager\\Views\\Maintenance\\Index.cshtml",
+              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\Maintenance\\Index.cshtml",
+              "RelativeToolTip": "TheLithiumManager\\Views\\Maintenance\\Index.cshtml",
+              "ViewState": "AgIAAKwAAAAAAAAAAAAYwOEAAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-22T22:34:24.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "TheLithiumManager\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "TheLithiumManager\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAMsCAAAAAAAAAAAowNkCAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-16T19:27:55.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\Calendar\\Index.cshtml",
+              "RelativeDocumentMoniker": "TheLithiumManager\\Views\\Calendar\\Index.cshtml",
+              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\Calendar\\Index.cshtml",
+              "RelativeToolTip": "TheLithiumManager\\Views\\Calendar\\Index.cshtml",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAowGkAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-16T19:29:20.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "InitiationController.cs",
+              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Controllers\\InitiationController.cs",
+              "RelativeDocumentMoniker": "TheLithiumManager\\Controllers\\InitiationController.cs",
+              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Controllers\\InitiationController.cs",
+              "RelativeToolTip": "TheLithiumManager\\Controllers\\InitiationController.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAEwEgAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-16T14:30:00.169Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Appointments.cs",
+              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Models\\Appointments.cs",
+              "RelativeDocumentMoniker": "TheLithiumManager\\Models\\Appointments.cs",
+              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Models\\Appointments.cs",
+              "RelativeToolTip": "TheLithiumManager\\Models\\Appointments.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T10:27:25.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Providers.cs",
+              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Models\\Providers.cs",
+              "RelativeDocumentMoniker": "TheLithiumManager\\Models\\Providers.cs",
+              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Models\\Providers.cs",
+              "RelativeToolTip": "TheLithiumManager\\Models\\Providers.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAzwBIAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-03T09:17:17.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "BaseController .cs",
+              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Controllers\\BaseController .cs",
+              "RelativeDocumentMoniker": "TheLithiumManager\\Controllers\\BaseController .cs",
+              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Controllers\\BaseController .cs",
+              "RelativeToolTip": "TheLithiumManager\\Controllers\\BaseController .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-16T14:27:09.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ProvidersController.cs",
+              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Controllers\\ProvidersController.cs",
+              "RelativeDocumentMoniker": "TheLithiumManager\\Controllers\\ProvidersController.cs",
+              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Controllers\\ProvidersController.cs",
+              "RelativeToolTip": "TheLithiumManager\\Controllers\\ProvidersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-01T17:45:43.648Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Schedules.cs",
+              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Controllers\\Schedules.cs",
+              "RelativeDocumentMoniker": "TheLithiumManager\\Controllers\\Schedules.cs",
+              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Controllers\\Schedules.cs",
+              "RelativeToolTip": "TheLithiumManager\\Controllers\\Schedules.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-22T21:58:34.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\Web.config",
+              "RelativeDocumentMoniker": "TheLithiumManager\\Views\\Web.config",
+              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\Web.config",
+              "RelativeToolTip": "TheLithiumManager\\Views\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-03-16T20:33:33.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Properties\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "TheLithiumManager\\Properties\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Properties\\AssemblyInfo.cs",
+              "RelativeToolTip": "TheLithiumManager\\Properties\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-16T20:31:34.821Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ContactController.cs",
+              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Controllers\\ContactController.cs",
+              "RelativeDocumentMoniker": "TheLithiumManager\\Controllers\\ContactController.cs",
+              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Controllers\\ContactController.cs",
+              "RelativeToolTip": "TheLithiumManager\\Controllers\\ContactController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-08T19:59:52.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ApiConnectController.cs",
+              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Controllers\\ApiConnectController.cs",
+              "RelativeDocumentMoniker": "TheLithiumManager\\Controllers\\ApiConnectController.cs",
+              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Controllers\\ApiConnectController.cs",
+              "RelativeToolTip": "TheLithiumManager\\Controllers\\ApiConnectController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-02T14:52:01.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "RouteConfig.cs",
+              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\App_Start\\RouteConfig.cs",
+              "RelativeDocumentMoniker": "TheLithiumManager\\App_Start\\RouteConfig.cs",
+              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\App_Start\\RouteConfig.cs",
+              "RelativeToolTip": "TheLithiumManager\\App_Start\\RouteConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T07:24:18.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Global.asax.cs",
+              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Global.asax.cs",
+              "RelativeDocumentMoniker": "TheLithiumManager\\Global.asax.cs",
+              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Global.asax.cs",
+              "RelativeToolTip": "TheLithiumManager\\Global.asax.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T07:24:36.965Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 42,
+              "Title": "BundleConfig.cs",
+              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\App_Start\\BundleConfig.cs",
+              "RelativeDocumentMoniker": "TheLithiumManager\\App_Start\\BundleConfig.cs",
+              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\App_Start\\BundleConfig.cs",
+              "RelativeToolTip": "TheLithiumManager\\App_Start\\BundleConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T07:41:14.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Web.Release.config",
+              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Web.Release.config",
+              "RelativeDocumentMoniker": "TheLithiumManager\\Web.Release.config",
+              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Web.Release.config",
+              "RelativeToolTip": "TheLithiumManager\\Web.Release.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-03-14T11:10:37.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "FilterConfig.cs",
+              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\App_Start\\FilterConfig.cs",
+              "RelativeDocumentMoniker": "TheLithiumManager\\App_Start\\FilterConfig.cs",
+              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\App_Start\\FilterConfig.cs",
+              "RelativeToolTip": "TheLithiumManager\\App_Start\\FilterConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T07:41:12.428Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "TheLithiumManager\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "TheLithiumManager\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAADkAAAAAAAAAAADwv0YAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-01T23:41:13.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\ProvidersResource\\Index.cshtml",
+              "RelativeDocumentMoniker": "TheLithiumManager\\Views\\ProvidersResource\\Index.cshtml",
+              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\ProvidersResource\\Index.cshtml",
+              "RelativeToolTip": "TheLithiumManager\\Views\\ProvidersResource\\Index.cshtml",
+              "ViewState": "AgIAAA0BAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-03T14:33:05.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Home.cs",
+              "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Models\\Home.cs",
+              "RelativeDocumentMoniker": "TheLithiumManager\\Models\\Home.cs",
+              "ToolTip": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Models\\Home.cs",
+              "RelativeToolTip": "TheLithiumManager\\Models\\Home.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-04T22:55:51.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Views\\ApiConnect\\Index.cshtml",
               "RelativeDocumentMoniker": "TheLithiumManager\\Views\\ApiConnect\\Index.cshtml",
@@ -717,7 +804,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 43,
+              "DocumentIndex": 48,
               "Title": "ReqHeaders.cs",
               "DocumentMoniker": "C:\\Users\\robee\\Documents\\GitHub\\TheLithiumManager\\TheLithiumManager\\TheLithiumManager\\Models\\ReqHeaders.cs",
               "RelativeDocumentMoniker": "TheLithiumManager\\Models\\ReqHeaders.cs",
