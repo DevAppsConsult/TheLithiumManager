@@ -90,82 +90,76 @@
                     </div>
                 </div>
             </div>
-        </div>
-        <div class="col-lg-7">
-            <div class="doctor-personals-grp">
-                <div class="card">
-                    <div class="card-body">
-                        <div class="tab-content-set">
-                            <h3 style="margin:15px">Update / Complete Profile</h3>
-                        </div>
-                        @using (Html.BeginForm("Update", "Profile", FormMethod.Post, new { @class = "loginForm" }))
-                        {
-                            <form>
-                                <div class="personal-list-out">
-                                    <div class="row">
-                                        <div class="col-md-6">
-                                            <div class="input-block">
-                                                <label class="focus-label">Provider / Practice Name</label>
-                                           
-                                                @Html.EditorFor(model => model.provider_name, new { htmlAttributes = new { @class = "form-control", type = "text", style = "width:100%;background-color:white;font-weight:normal;font-size:12px" } })
-                                                <span class="profile-views feather-user"></span>
-                                            </div>
-                                        </div>
-                                        <div class="col-md-6">
-                                            <div class="input-block">
-                                                <label class="focus-label">Email Address</label>
 
-                                                @Html.EditorFor(model => model.userEmail, new { htmlAttributes = new { @class = "form-control", type = "email", style = "width:100%;background-color:white;font-weight:normal;font-size:12px" } })
-
-                                                <span class="profile-views feather-mail"></span>
+            <div class="col-lg-7">
+                <div class="doctor-personals-grp">
+                    <div class="card">
+                        <div class="card-body">
+                            <div class="tab-content-set">
+                                <h3 style="margin:15px">Update / Complete Profile</h3>
+                            </div>
+                            @using (Html.BeginForm("Update", "Profile", FormMethod.Post, new { @class = "loginForm" }))
+                            {
+                                <form>
+                                    <div class="personal-list-out">
+                                        <div class="row">
+                                            <div class="col-md-6">
+                                                <div class="input-block local-forms">
+                                                    <label>Provider / Practice Name</label>
+                                                    @Html.TextBoxFor(model => model.provider_name, new { @class = "form-control", type = "text", id = "provider_name" })
+                                                    <span class="profile-views feather-user"></span>
+                                                </div>
                                             </div>
-                                        </div>
-                                        <div class="col-md-6">
-                                            <div class="input-block">
-                                                <label class="focus-label">Birth Date</label>
-                                                <div class="cal-icon">
-                                                    
-                                                    @Html.EditorFor(model => model.DoB, new { htmlAttributes = new { @class = "form-control  date-of-birth", type = "date", style = "width:100%;background-color:white;font-weight:normal;font-size:12px" } })
+                                            <div class="col-md-6">
+                                                <div class="input-block local-forms">
+                                                    <label>Email Address <span class="login-danger">*</span></label>
+                                                    @Html.TextBoxFor(model => model.userEmail, new { @class = "form-control", type = "email", id = "userEmail" })
+                                                    <span class="profile-views feather-mail"></span>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <div class="input-block local-forms">
+                                                    <label>Birth Date <span class="login-danger">*</span></label>
+                                                    @Html.TextBoxFor(model => model.DoB, new { @class = "form-control", type = "date", id = "DoB" })
 
                                                 </div>
                                             </div>
-                                        </div>
-                                        <div class="col-md-6">
-                                            <div class="input-block">
-                                                <label class="focus-label">Phone Number</label>
-                                                @Html.EditorFor(model => model.phone_num, new { htmlAttributes = new { @class = "form-control", type = "text", style = "width:100%;background-color:white;font-weight:normal;font-size:12px" } })
-
-                                                <span class="profile-views feather-phone"></span>
+                                            <div class="col-md-6">
+                                                <div class="input-block local-forms">
+                                                    <label>Phone Number  <span class="login-danger">*</span></label>
+                                                    @Html.TextBoxFor(model => model.phone_num, new { @class = "form-control", type = "text", id = "phone_num" })
+                                                    <span class="profile-views feather-phone"></span>
+                                                </div>
                                             </div>
-                                        </div>
-                                        <div class="col-md-6">
-                                            <div class="input-block">
-                                                <label class="focus-label">Address</label>
+                                            <div class="col-md-6">
 
-                                                @Html.TextAreaFor(model => model.Address, new { htmlAttributes = new { @class = "form-control", style = "width:100%;background-color:white;font-weight:normal;font-size:12px" } })
+                                                <div class="input-block local-forms">
+                                                    <label>Address  <span class="login-danger">*</span></label>
+                                                    @Html.TextBoxFor(model => model.Address, new { @class = "form-control", type = "text", id = "Address" })
 
-                                                <span class="profile-views feather-map-pin"></span>
+                                                    <span class="profile-views feather-map-pin"></span>
+                                                </div>
                                             </div>
-                                        </div>
-                                        <div class="col-md-6">
-                                            <div class="input-block">
-                                                <label class="focus-label">Specialization</label>
-                                                @Html.EditorFor(model => model.Specialization, new { htmlAttributes = new { @class = "form-control ", type = "text", style = "width:100%;background-color:white;font-weight:normal;font-size:12px" } })
 
+                                            <div class="col-md-6">
+                                                <div class="input-block local-forms">
+                                                    <label>Specialization  <span class="login-danger">*</span></label>
+                                                    @Html.TextBoxFor(model => model.Specialization, new { @class = "form-control", type = "text", id = "Specialization" })
 
-                                                <span class="profile-views feather-activity"></span>
+                                                    <span class="profile-views feather-map-pin"></span>
+                                                </div>
                                             </div>
-                                        </div>
 
-                                        <div class="input-block login-btn">
-                                            <button class="btn btn-primary btn-block btn-lg" type="submit">Update</button>
+                                            <div class="input-block login-btn">
+                                                <button class="btn btn-primary btn-block btn-lg" type="submit">Update</button>
+                                            </div>
                                         </div>
                                     </div>
-                                </div>
-                            </form>
-                           
-                        }
+                                </form>
+
+                            }
                         </div>
+                    </div>
                 </div>
             </div>
         </div>
