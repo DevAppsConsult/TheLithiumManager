@@ -70,6 +70,11 @@ namespace TheLithiumManager.Controllers
         public ActionResult Login(LoginData lgd) {
             var uName = lgd.userEmail; 
             var uPassword = lgd.password;
+            if(lgd.userEmail==null || lgd.password == null)
+            {
+                TempData["errorMessage"] = "Email/Password cannot be empty";
+                return RedirectToAction("Index", "Authentication");
+            }
             // sanitize data and check DB for matches 
             var loginSuccessful = false;
 
