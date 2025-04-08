@@ -18,7 +18,7 @@
                 <option> Select Patient</option>
                 @foreach (var data in Model.Patients)
                 {
-                    <option value="@($"{data.PatientID + "," +data.FirstName + " " +data.LastName+","+data.Email}")">@($"{data.FirstName} {data.LastName}")</option>
+                    <option value="@($"{data.ID + "," +data.FirstName + " " +data.LastName+","+data.Email}")">@($"{data.FirstName} {data.LastName}")</option>
 
                 }
             </select>
@@ -51,15 +51,16 @@
                     <table class="display nowrap" id="mainTable">
                         <thead class="tb-header-txt">
                             <tr>
-                                <th>Provider</th>
-                                <th>Patient</th>
-                                <th>Lab Work Done</th>
-                                <th>Starting Lithium Dose</th>
-                                <th>Dosing</th>
-                                <th>Target Lithium Range</th>
-                                <th>Frequency of blood draws</th>
-                                <th>Change Medication To</th>
-                                <th>Date</th>
+                                <th>Provider<th/>
+                                <th>PatientName<th/>
+                                <th>Lithium Dose<th/>
+                                <th>Dosing Freq<th/>
+                                <th>Dosing<th/>
+                                <th>Lithium Drug<th/>
+                                <th>Lithium Level<th/>
+                                <th>Lithium LevelDate<th/>
+                                <th>GFR Level<th/>
+                               
                             </tr>
                         </thead>
                         <tbody class="tb-body-txt" id="tBody">
@@ -88,13 +89,13 @@
             columns: [
                 { data: "Provider" },
                 { data: "PatientName" },
-                { data: "LabWorkDone" },
-                { data: "StartingLithiumDose" },
+                { data: "LithiumDose" },
+                { data: "DosingFreq" },
                 { data: "Dosing" },
-                { data: "TargetLithiumRange" },
-                { data: "FrequencyBloodDraw" },
-                { data: "ChangeMedication" },
-                { data: "Date" }
+                { data: "LithiumDrug" },
+                { data: "LithiumLevel" },
+                { data: "LithiumLevelDate" }
+                
             ]
         });
         $('#patientLists').change(function () {
@@ -113,13 +114,22 @@
                         tempData.push({
                             "Provider": response.data[i].Provider,
                             "PatientName": response.data[i].PatientName,
-                            "LabWorkDone": response.data[i].LabWorkDone,
-                            "StartingLithiumDose": response.data[i].StartingLithiumDose,
+                            "LithiumDose": response.data[i].LithiumDose,
+                            "DosingFreq": response.data[i].DosingFreq,
                             "Dosing": response.data[i].Dosing,
+                            "LithiumDrug": response.data[i].LithiumDrug,
+                            "LithiumLevel": response.data[i].LithiumLevel,
+                            "LithiumLevelDate": response.data[i].LithiumLevelDate,
+                            "GFRLevel": response.data[i].GFRLevel,
+                            "GFRDate": response.data[i].GFRDate,
+                            "TSHLevel": response.data[i].TSHLevel,
+                            "TSHDate": response.data[i].TSHDate,
+                            "TSHTargetRange": response.data[i].TSHTargetRange,
                             "TargetLithiumRange": response.data[i].TargetLithiumRange,
-                            "FrequencyBloodDraw": response.data[i].FrequencyBloodDraw,
-                            "ChangeMedication": response.data[i].ChangeMedication,
-                            "Date": response.data[i].Date
+                            "FrequencyBloodDraws": response.data[i].FrequencyBloodDraws,
+                            "FrequencyBloodDraws_TSH": response.data[i].FrequencyBloodDraws_TSH,
+                            "FrequencyBloodDraws_GFR": response.data[i].FrequencyBloodDraws_GFR,
+                            "PatientDiagnosis": response.data[i].PatientDiagnosis
                         })
                     }
                     table.clear().rows.add(tempData).draw();

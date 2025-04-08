@@ -48,20 +48,28 @@ namespace TheLithiumManager.Controllers
                     switch (protocol.FrequencyBloodDraws)
                     {
                         case "Weekly":
-                            dateArr.Add(new Appointments
+                            for (int i = 0; i < 4; i++)
                             {
-                                Email = protocol.PatientMail,
-                                stickerName = "Frequency Blood Draws (Lithium)",
-                                AppointmentDates = dates.AddDays(7 * 1).ToString("yyyy-MM-dd")
-                            });
+                                dateArr.Add(new Appointments
+                                {
+                                    Email = protocol.PatientMail,
+                                    stickerName = "Frequency Blood Draws (Lithium)",
+                                    AppointmentDates = dates.AddDays(7 * 1*i).ToString("yyyy-MM-dd")
+                                });
+                            }
+                              
                             break;
                         case "Every 2 Weeks":
-                            dateArr.Add(new Appointments
+                            for (int i = 0; i < 2; i++)
                             {
-                                Email = protocol.PatientMail,
-                                stickerName = "Frequency Blood Draws (Lithium)",
-                                AppointmentDates = dates.AddDays(7 * 2).ToString("yyyy-MM-dd")
-                            });
+                                dateArr.Add(new Appointments
+                                {
+                                    Email = protocol.PatientMail,
+                                    stickerName = "Frequency Blood Draws (Lithium)",
+                                    AppointmentDates = dates.AddDays(7 * 2*i).ToString("yyyy-MM-dd")
+                                });
+                            }
+                           
                             break;
                     }
                    
@@ -71,7 +79,7 @@ namespace TheLithiumManager.Controllers
                 ProtocolsHistory protocolsHistory = new ProtocolsHistory
                 {
                     Provider = Session["loggedInUser"].ToString(),//replace with username in session
-                    PatientID = protocol.PatientID,
+                    PatientID = protocol.ID.ToString(),
                     PatientName = protocol.PatientName,
                     LithiumDose = protocol.LithiumDose,
                     DosingFreq = protocol.DosingFreq,

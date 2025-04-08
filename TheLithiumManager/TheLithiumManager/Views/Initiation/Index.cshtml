@@ -23,7 +23,7 @@
             <option> Select Patient</option>
             @foreach (var data in Model.Patients)
             {
-                <option value="@($"{data.PatientID + "," +data.FirstName + " " +data.LastName+","+data.Email}")">@($"{data.FirstName} {data.LastName}")</option>
+                <option value="@($"{data.ID + "," +data.FirstName + " " +data.LastName+","+data.Email}")">@($"{data.FirstName} {data.LastName}")</option>
            
             }
 
@@ -192,7 +192,7 @@
                                             @Html.DropDownListFor(model => model.FrequencyBloodDraws, new List<SelectListItem>
                                             {
                                                new SelectListItem { Text = "Weekly", Value = "Weekly" },
-                                               new SelectListItem { Text = "Every 2 weeks", Value = "Every 2 weeks" }
+                                               new SelectListItem { Text = "Every 2 Weeks", Value = "Every 2 Weeks" }
 
                                             }, "Select Frequency of blood draws", new { @class = "form-control select" })
                                         </div>
@@ -260,7 +260,7 @@
         $.ajax({
             type: "POST",
             url: "/Maintenance/GetProtocol",
-            data: JSON.stringify({ id: pData[0] }),
+            data: JSON.stringify({ ID: pData[0] }),
             contentType: "application/json; charset=utf-8",
             dataType: "json",
             success: function (response) {

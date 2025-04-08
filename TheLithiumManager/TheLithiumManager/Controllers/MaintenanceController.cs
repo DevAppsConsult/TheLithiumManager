@@ -34,8 +34,8 @@ namespace TheLithiumManager.Controllers
             return View(protocol);
         }
         [HttpPost]
-        public ActionResult GetProtocol(string id) {
-            var userProtocol = usersDBContext.Protocols.Where(x=>x.PatientID == id).FirstOrDefault();
+        public ActionResult GetProtocol(string ID) {
+            var userProtocol = usersDBContext.Protocols.Where(x=>x.PatientID == ID).FirstOrDefault();
             if (userProtocol != null) {
                
                 return Json(new { success = true,data = userProtocol });

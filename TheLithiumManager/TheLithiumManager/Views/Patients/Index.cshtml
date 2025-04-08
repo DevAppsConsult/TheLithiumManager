@@ -441,7 +441,7 @@
                 $("#PhoneNo").val(response.Phone);
                 $("#DoB").val(new Date(response.DOB).toLocaleDateString("en-CA"));
                 $("#Address").val(response.Address);
-                $("#PId").val(response.PatientID);
+                $("#PId").val(response.ID);
                 $("#Age").val(response.Age);
                 $("input[name=gender][value=" + response.Gender + "]").prop('checked', true);
                 $("input[name=AgeRange][value=" + ageRange + "]").prop('checked', true);
@@ -458,7 +458,7 @@
         event.preventDefault(); // Prevent default form submission
        
         var formData = {
-            PatientID: $("#PId").val(),
+            ID: $("#PId").val(),
             FirstName: $("#FName").val(),
             LastName: $("#LastName").val(),
             Phone: $("#PhoneNo").val(),
@@ -531,7 +531,7 @@
         $.ajax({
             type: "POST",
             url: "/Maintenance/GetProtocol",
-            data: JSON.stringify({ "ID": patientID }),
+            data: JSON.stringify({ "ID": patientID.toString() }),
             contentType: "application/json; charset=utf-8",
             dataType: "json",
             success: function (response) {

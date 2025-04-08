@@ -714,7 +714,7 @@
                         "data": null,
                         "sortable": false,
                         "render": function (data, type, row) {
-                            return '<a href="#" class="btn"  data-bs-toggle="modal" data-bs-target="#edit-patient-modal" onclick="editModal(' + row.PatientID + ')" ><i class="feather-edit"></i><a /><a href="#" class="btn" data-bs-toggle="modal" data-bs-target="#patient-calendar-modal" onclick="getAppointments(' + row.PatientID + ')"><i class="feather-calendar"></i><a/><a href="#" class="btn" id="confirm-text"><i class="feather-trash" onclick="deleteItem(' + row.PatientID +')"></i><a />';
+                            return '<a href="#" class="btn"  data-bs-toggle="modal" data-bs-target="#edit-patient-modal" onclick="editModal(' + row.ID + ')" ><i class="feather-edit"></i><a /><a href="#" class="btn" data-bs-toggle="modal" data-bs-target="#patient-calendar-modal" onclick="getAppointments(' + row.ID + ')"><i class="feather-calendar"></i><a/><a href="#" class="btn" id="confirm-text"><i class="feather-trash" onclick="deleteItem(' + row.ID +')"></i><a />';
                         }
                     },
                 ],

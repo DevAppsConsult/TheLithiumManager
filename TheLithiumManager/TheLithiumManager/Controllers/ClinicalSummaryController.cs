@@ -34,7 +34,7 @@ namespace TheLithiumManager.Controllers
         public JsonResult getPatientProtocol(string email)
         {
             Patients patient = usersDBContext.AllPatients.Where(x => x.Email == email).FirstOrDefault();
-            Protocol meds = usersDBContext.Protocols.Where(x => x.PatientID == patient.PatientID).FirstOrDefault();
+            Protocol meds = usersDBContext.Protocols.Where(x => x.PatientID == patient.ID.ToString()).FirstOrDefault();
             
 
             if (meds != null)

@@ -43,9 +43,9 @@ namespace TheLithiumManager.Controllers
             return Json(new {data = patientRecords }, JsonRequestBehavior.AllowGet);
         }
 
-        public JsonResult getPatient(string PID)
+        public JsonResult getPatient(int PID)
         {
-            var patientRecords = usersDBContext.AllPatients.Where(data => data.PatientID == PID).FirstOrDefault();
+            var patientRecords = usersDBContext.AllPatients.Where(data => data.ID == PID).FirstOrDefault();
             return Json(patientRecords, JsonRequestBehavior.AllowGet);
         }
 
@@ -90,7 +90,7 @@ namespace TheLithiumManager.Controllers
                     {
                         RequestHeader = request,
                         Filter = new PatientBatchGetFilter { PracticeID = 1 },
-                        Fields = new PatientBatchFieldsToReturn {EmailAddress = true,AddressLine1 = true,ID=true }
+                        Fields = new PatientBatchFieldsToReturn {EmailAddress = true,AddressLine1 = true }
 
                     };
                     
@@ -124,7 +124,7 @@ namespace TheLithiumManager.Controllers
         {
             if (ModelState.IsValid)
             {
-                Patients getPatient = usersDBContext.AllPatients.Where(data => data.PatientID == patients.PatientID).FirstOrDefault();
+                Patients getPatient = usersDBContext.AllPatients.Where(data => data.ID == patients.ID).FirstOrDefault();
                 if (getPatient != null) {
                     getPatient.Age = patients.Age;
                     getPatient.FirstName = patients.FirstName;
@@ -134,7 +134,7 @@ namespace TheLithiumManager.Controllers
                     getPatient.Address = patients.Address;
                     getPatient.DOB = patients.DOB;
                     getPatient.Email = patients.Email.ToString();
-                    getPatient.Gender = getPatient.Gender;
+                    getPatient.Gender = patients.Gender;
                     getPatient.ClinicalIndication = patients.ClinicalIndication;
                     usersDBContext.SaveChanges();
                     return Json(new { success = true });
@@ -163,9 +163,9 @@ namespace TheLithiumManager.Controllers
 
         }
 
-        public ActionResult Del(string ID)
+        public ActionResult Del(int ID)
         {
-            Patients patientDetails = usersDBContext.AllPatients.Where(x => x.PatientID == ID).FirstOrDefault();
+            Patients patientDetails = usersDBContext.AllPatients.Where(x => x.ID == ID).FirstOrDefault();
             if (patientDetails!=null)
             {
                 usersDBContext.AllPatients.Remove(patientDetails);
