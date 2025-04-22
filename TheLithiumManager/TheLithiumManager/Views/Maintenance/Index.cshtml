@@ -244,6 +244,20 @@
                     </div>
                     <div class="col-12 col-md-6 col-xl-12">
                         <div class="input-block local-forms">
+                            <label>Potential Drug Interactions <span class="login-danger">*</span></label>
+                            <select class="form-control select" multiple="multiple">
+                                <option value="O1" data-badge="">ACE-I/ ARB</option>
+                                <option value="O2" data-badge="">NSAID’s</option>
+                                <option value="O3" data-badge="">SSRI’S</option>
+                                <option value="O4" data-badge="">Antipsychotics</option>
+                                <option value="O5" data-badge="">MAOI’s</option>
+                                <option value="O6" data-badge="">Diuretics</option>
+                                <option value="O7" data-badge="">None of the above</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-xl-12">
+                        <div class="input-block local-forms">
                             <label>Provider Comments <span class="login-danger">*</span></label>
                             @Html.TextAreaFor(model => model.ProviderComments, new { @class = "form-control", type = "text", id = "providerComments" })
                         </div>

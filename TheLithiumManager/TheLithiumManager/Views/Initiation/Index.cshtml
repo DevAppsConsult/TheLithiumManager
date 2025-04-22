@@ -24,199 +24,213 @@
             @foreach (var data in Model.Patients)
             {
                 <option value="@($"{data.PatientID + "," +data.FirstName + " " +data.LastName+","+data.Email}")">@($"{data.FirstName} {data.LastName}")</option>
-           
+
             }
 
         </select>
     </div>
 </div>
-    <div class="card-box profile-header">
-        <div class="row">
-            <div class="col-md-12">
-                <div class="profile-view" style="margin-top:20px; margin-bottom:80px">
-                    <div class="profile-basic">
-                        <div class="row">
-                            <div class="col-md-6">
-                                <div class="profile-info-left" style="margin-top:40px">
-                                    <h1 class="user-name m-t-0 mb-0" id="P_Name"></h1>
-                                    <h4 class="text-muted">------</h4>
-                                </div>
+<div class="card-box profile-header">
+    <div class="row">
+        <div class="col-md-12">
+            <div class="profile-view" style="margin-top:20px; margin-bottom:80px">
+                <div class="profile-basic">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="profile-info-left" style="margin-top:40px">
+                                <h1 class="user-name m-t-0 mb-0" id="P_Name"></h1>
+                                <h4 class="text-muted">------</h4>
                             </div>
-                            <div class="col-md-6">
-                                <div class="card wallet-widget">
-                                    <div class="circle-bar circle-bar2">
-                                        <div class="circle-graph2" data-percent="01">
-                                            <b><img src="~/img/icons/timer.svg" width="70" height="70" alt=""></b>
-                                        </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card wallet-widget">
+                                <div class="circle-bar circle-bar2">
+                                    <div class="circle-graph2" data-percent="01">
+                                        <b><img src="~/img/icons/timer.svg" width="70" height="70" alt=""></b>
                                     </div>
-                                    <div class="main-limit">
-                                        <p>Next Appointment in</p>
-                                        <h4>-- -- --</h4>
-                                    </div>
+                                </div>
+                                <div class="main-limit">
+                                    <p>Next Appointment in</p>
+                                    <h4>-- -- --</h4>
                                 </div>
                             </div>
                         </div>
                     </div>
                 </div>
-                <div class="card">
-                    <div class="card-body">
-                        @using (Html.BeginForm("AddProtocol", "Initiation", FormMethod.Post, new { @class = "ProtocolForm" }))
-                        {
-                            <form >
-                                <div class="row">
-                                    <div class="col-12">
-                                        <div class="form-heading">
-                                            <h4>Patient Details</h4>
-                                        </div>
-                                        @Html.TextBoxFor(model => model.PatientID, new { @class = "form-control", type = "hidden", id = "PId" })
-                                        @Html.TextBoxFor(model => model.PatientName, new { @class = "form-control", type = "hidden", id = "PName" })
-                                        @Html.TextBoxFor(model => model.PatientMail, new { @class = "form-control", type = "hidden", id = "emails" })
+            </div>
+            <div class="card">
+                <div class="card-body">
+                    @using (Html.BeginForm("AddProtocol", "Initiation", FormMethod.Post, new { @class = "ProtocolForm" }))
+                    {
+                        <form>
+                            <div class="row">
+                                <div class="col-12">
+                                    <div class="form-heading">
+                                        <h4>Patient Details</h4>
                                     </div>
+                                    @Html.TextBoxFor(model => model.PatientID, new { @class = "form-control", type = "hidden", id = "PId" })
+                                    @Html.TextBoxFor(model => model.PatientName, new { @class = "form-control", type = "hidden", id = "PName" })
+                                    @Html.TextBoxFor(model => model.PatientMail, new { @class = "form-control", type = "hidden", id = "emails" })
+                                </div>
 
 
-                                    <div class="col-6">
-                                        <div class="input-block local-forms">
-                                            <label>clinical indication <span class="login-danger">*</span></label>
+                                <div class="col-6">
+                                    <div class="input-block local-forms">
+                                        <label>clinical indication <span class="login-danger">*</span></label>
 
 
-                                            @Html.DropDownListFor(model => model.PatientDiagnosis, new List<SelectListItem>
-                                            {
-                                               new SelectListItem { Text = "Bipolar disorder 1- Maintenance", Value = "Bipolar disorder 1- Maintenance" },
-                                               new SelectListItem { Text = "Bipolar disorder- Acute Mania", Value = "Bipolar disorder- Acute Mania" },
-                                               new SelectListItem { Text = "Bipolar disorder - Depression", Value = "Bipolar disorder - Depression" },
-                                               new SelectListItem { Text = "Treatment Resistant Depression", Value = "Treatment Resistant Depression" },
-                                               new SelectListItem { Text = "Affective Mood Disorder with Suicidal Ideations", Value = "Affective Mood Disorder with Suicidal Ideations" },
+                                        @Html.DropDownListFor(model => model.PatientDiagnosis, new List<SelectListItem>
+                                        {
+                                           new SelectListItem { Text = "Bipolar disorder 1- Maintenance", Value = "Bipolar disorder 1- Maintenance" },
+                                           new SelectListItem { Text = "Bipolar disorder- Acute Mania", Value = "Bipolar disorder- Acute Mania" },
+                                           new SelectListItem { Text = "Bipolar disorder - Depression", Value = "Bipolar disorder - Depression" },
+                                           new SelectListItem { Text = "Treatment Resistant Depression", Value = "Treatment Resistant Depression" },
+                                           new SelectListItem { Text = "Affective Mood Disorder with Suicidal Ideations", Value = "Affective Mood Disorder with Suicidal Ideations" },
 
-                                            }, "clinical indication", new { @class = "form-control select" })
-                                        </div>
-                                    </div>
-
-                                    <div class="col-12 col-md-6 col-xl-6">
-                                        <div class="input-block local-forms">
-                                            <label>Dosing Frequency<span class="login-danger">*</span></label>
-
-                                            @Html.DropDownListFor(model => model.DosingFreq, new List<SelectListItem>
-                                            {
-                                               new SelectListItem { Text = "Once daily at bedtime (recommended dosing for ER formulation) ", Value = "Once daily at bedtime (recommended dosing for ER formulation) " },
-                                               new SelectListItem { Text = "Twice daily", Value = "Twice daily" },
-                                               new SelectListItem { Text = "Three times daily", Value = "Three times daily" }
-                                            }, "Dosing", new { @class = "form-control select" })
-                                        </div>
-                                    </div>
-                                    <div class="col-6">
-                                        <div class="input-block local-forms">
-                                            <label>Starting Lithium Drug <span class="login-danger">*</span></label>
-
-                                            @Html.DropDownListFor(model => model.LithiumDrug, new List<SelectListItem>
-                                            {
-                                               new SelectListItem { Text = "Lithium Carbonate", Value = "Lithium Carbonate" },
-                                               new SelectListItem { Text = "Lithium Carbonate Extended Release", Value = "Lithium Carbonate Extended Release" },
-                                               new SelectListItem { Text = "Lithium Citrate 8mg/5ml ", Value = "Lithium Citrate 8mg/5ml " },
-                                               new SelectListItem { Text = "Lithium Citrate 150mg/2.5ml ", Value = "Lithium Citrate 150mg/2.5ml " },
-                                               new SelectListItem { Text = "Lithium Citrate 300mg/5ml ", Value = "Lithium Citrate 300mg/5ml " },
-                                               new SelectListItem { Text = "Lithium Citrate 600mg/10ml ", Value = "Lithium Citrate 600mg/10ml " },
-
-                                            }, "Select Lithium Formulation", new { @class = "form-control select" })
-                                        </div>
-                                    </div>
-                                    <div class="col-12 col-md-6 col-xl-6">
-                                        <div class="input-block local-forms">
-                                            <label>Starting Lithium Dose <span class="login-danger">*</span></label>
-
-                                            @Html.DropDownListFor(model => model.LithiumDose, new List<SelectListItem>
-                                            {
-                                               new SelectListItem { Text = "150mg", Value = "150mg" },
-                                               new SelectListItem { Text = "300mg", Value = "300mg" },
-                                               new SelectListItem { Text = "450mg", Value = "450mg" },
-                                               new SelectListItem { Text = "600mg", Value = "600mg" },
-                                               new SelectListItem { Text = "900mg", Value = "900mg" },
-                                               new SelectListItem { Text = "1200mg", Value = "1200mg" },
-                                            }, "Select Starting Lithium Dose", new { @class = "form-control select" })
-                                        </div>
-                                    </div>
-
-                                    <div class="col-6">
-                                        <div class="input-block local-forms">
-                                            <label>Frequency of blood draws (Lithium) <span class="login-danger">*</span></label>
-
-                                            @Html.DropDownListFor(model => model.FrequencyBloodDraws, new List<SelectListItem>
-                                            {
-                                               new SelectListItem { Text = "Weekly", Value = "Weekly" },
-                                               new SelectListItem { Text = "Every 2 weeks", Value = "Every 2 weeks" }
-
-                                            }, "Select Frequency of blood draws", new { @class = "form-control select" })
-                                        </div>
-                                    </div>
-
-                                    <div class="col-12 col-md-6 col-xl-6">
-                                        <div class="input-block local-forms">
-                                            <label>Target Lithium Range <span class="login-danger">*</span></label>
-                                            @Html.DropDownListFor(model => model.TargetLithiumRange, new List<SelectListItem>
-                                            {
-                                               new SelectListItem { Text = "0.4-0.6mmol/L", Value = "0.4-0.6mmol/L" },
-                                               new SelectListItem { Text = "0.6-0.8 mmol/L", Value = "0.6-0.8 mmol/L" },
-                                               new SelectListItem { Text = "0.8-1.0mmol/L", Value = "0.8-1.0mmol/L" },
-                                               new SelectListItem { Text = "1.0- 1.2", Value = "1.0- 1.2" }
-                                            }, "Select Target Lithium Range", new { @class = "form-control select" })
-                                        </div>
-                                    </div>
-
-                                    <div class="col-12 col-md-6 col-xl-6">
-                                        <div class="input-block local-forms">
-                                            <label>Most recent GFR Level <span class="login-danger">*</span></label>
-                                            @Html.TextBoxFor(model => model.GFRLevel, new { @class = "form-control", type = "text", id = "GFRLevel" })
-
-                                            <span class="profile-views">XX ml/min</span>
-                                        </div>
-                                    </div>
-
-                                    <div class="col-12 col-md-6 col-xl-6">
-                                        <div class="input-block local-forms">
-                                            <label>GFR Date <span class="login-danger">*</span></label>
-                                            @Html.TextBoxFor(model => model.GFRDate, new { @class = "form-control", type = "date", id = "GFRDate" })
-
-                                        </div>
-                                    </div>
-
-                                    <div class="col-12 col-md-6 col-xl-6">
-                                        <div class="input-block local-forms">
-                                            <label>Most recent TSH level <span class="login-danger">*</span></label>
-                                            @Html.TextBoxFor(model => model.TSHLevel, new { @class = "form-control", type = "number", id = "TSHLevel" })
-                                            <span class="profile-views">X.Xx mU/L</span>
-                                        </div>
-                                    </div>
-
-                                    <div class="col-12 col-md-6 col-xl-6">
-                                        <div class="input-block local-forms">
-                                            <label>TSH Date <span class="login-danger">*</span></label>
-                                            @Html.TextBoxFor(model => model.TSHDate, new { @class = "form-control", type = "date", id = "TSHDate" })
-
-                                        </div>
-                                    </div>
-
-                                    <div class="col-12 col-md-6 col-xl-12">
-                                        <div class="input-block local-forms">
-                                            <label>Provider Comments <span class="login-danger">*</span></label>
-                                            @Html.TextAreaFor(model => model.ProviderComments, new { @class = "form-control", type = "text" })
-                                        </div>
-                                    </div>
-                                    <div class="col-12">
-                                        <div class="doctor-submit text-end">
-                                            <button type="submit"
-                                                    class="btn btn-primary btn-block btn-lg submit-form me-2" id="submitBTN">
-                                                Generate Calendar
-                                            </button>
-                                        </div>
+                                        }, "clinical indication", new { @class = "form-control select" })
                                     </div>
                                 </div>
-                            </form>
-                        }
 
-                    </div>
+                                <div class="col-12 col-md-6 col-xl-6">
+                                    <div class="input-block local-forms">
+                                        <label>Dosing Frequency<span class="login-danger">*</span></label>
+
+                                        @Html.DropDownListFor(model => model.DosingFreq, new List<SelectListItem>
+                                        {
+                                           new SelectListItem { Text = "Once daily at bedtime (recommended dosing for ER formulation) ", Value = "Once daily at bedtime (recommended dosing for ER formulation) " },
+                                           new SelectListItem { Text = "Twice daily", Value = "Twice daily" },
+                                           new SelectListItem { Text = "Three times daily", Value = "Three times daily" }
+                                        }, "Dosing", new { @class = "form-control select" })
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="input-block local-forms">
+                                        <label>Starting Lithium Drug <span class="login-danger">*</span></label>
+
+                                        @Html.DropDownListFor(model => model.LithiumDrug, new List<SelectListItem>
+                                        {
+                                           new SelectListItem { Text = "Lithium Carbonate", Value = "Lithium Carbonate" },
+                                           new SelectListItem { Text = "Lithium Carbonate Extended Release", Value = "Lithium Carbonate Extended Release" },
+                                           new SelectListItem { Text = "Lithium Citrate 8mg/5ml ", Value = "Lithium Citrate 8mg/5ml " },
+                                           new SelectListItem { Text = "Lithium Citrate 150mg/2.5ml ", Value = "Lithium Citrate 150mg/2.5ml " },
+                                           new SelectListItem { Text = "Lithium Citrate 300mg/5ml ", Value = "Lithium Citrate 300mg/5ml " },
+                                           new SelectListItem { Text = "Lithium Citrate 600mg/10ml ", Value = "Lithium Citrate 600mg/10ml " },
+
+                                        }, "Select Lithium Formulation", new { @class = "form-control select" })
+                                    </div>
+                                </div>
+                                <div class="col-12 col-md-6 col-xl-6">
+                                    <div class="input-block local-forms">
+                                        <label>Starting Lithium Dose <span class="login-danger">*</span></label>
+
+                                        @Html.DropDownListFor(model => model.LithiumDose, new List<SelectListItem>
+                                        {
+                                           new SelectListItem { Text = "150mg", Value = "150mg" },
+                                           new SelectListItem { Text = "300mg", Value = "300mg" },
+                                           new SelectListItem { Text = "450mg", Value = "450mg" },
+                                           new SelectListItem { Text = "600mg", Value = "600mg" },
+                                           new SelectListItem { Text = "900mg", Value = "900mg" },
+                                           new SelectListItem { Text = "1200mg", Value = "1200mg" },
+                                        }, "Select Starting Lithium Dose", new { @class = "form-control select" })
+                                    </div>
+                                </div>
+
+                                <div class="col-6">
+                                    <div class="input-block local-forms">
+                                        <label>Frequency of blood draws (Lithium) <span class="login-danger">*</span></label>
+
+                                        @Html.DropDownListFor(model => model.FrequencyBloodDraws, new List<SelectListItem>
+                                        {
+                                           new SelectListItem { Text = "Weekly", Value = "Weekly" },
+                                           new SelectListItem { Text = "Every 2 weeks", Value = "Every 2 weeks" }
+
+                                        }, "Select Frequency of blood draws", new { @class = "form-control select" })
+                                    </div>
+                                </div>
+
+                                <div class="col-12 col-md-6 col-xl-6">
+                                    <div class="input-block local-forms">
+                                        <label>Target Lithium Range <span class="login-danger">*</span></label>
+                                        @Html.DropDownListFor(model => model.TargetLithiumRange, new List<SelectListItem>
+                                        {
+                                           new SelectListItem { Text = "0.4-0.6mmol/L", Value = "0.4-0.6mmol/L" },
+                                           new SelectListItem { Text = "0.6-0.8 mmol/L", Value = "0.6-0.8 mmol/L" },
+                                           new SelectListItem { Text = "0.8-1.0mmol/L", Value = "0.8-1.0mmol/L" },
+                                           new SelectListItem { Text = "1.0- 1.2", Value = "1.0- 1.2" }
+                                        }, "Select Target Lithium Range", new { @class = "form-control select" })
+                                    </div>
+                                </div>
+
+                                <div class="col-12 col-md-6 col-xl-6">
+                                    <div class="input-block local-forms">
+                                        <label>Most recent GFR Level <span class="login-danger">*</span></label>
+                                        @Html.TextBoxFor(model => model.GFRLevel, new { @class = "form-control", type = "text", id = "GFRLevel" })
+
+                                        <span class="profile-views">XX ml/min</span>
+                                    </div>
+                                </div>
+
+                                <div class="col-12 col-md-6 col-xl-6">
+                                    <div class="input-block local-forms">
+                                        <label>GFR Date <span class="login-danger">*</span></label>
+                                        @Html.TextBoxFor(model => model.GFRDate, new { @class = "form-control", type = "date", id = "GFRDate" })
+
+                                    </div>
+                                </div>
+
+                                <div class="col-12 col-md-6 col-xl-6">
+                                    <div class="input-block local-forms">
+                                        <label>Most recent TSH level <span class="login-danger">*</span></label>
+                                        @Html.TextBoxFor(model => model.TSHLevel, new { @class = "form-control", type = "number", id = "TSHLevel" })
+                                        <span class="profile-views">X.Xx mU/L</span>
+                                    </div>
+                                </div>
+
+                                <div class="col-12 col-md-6 col-xl-6">
+                                    <div class="input-block local-forms">
+                                        <label>TSH Date <span class="login-danger">*</span></label>
+                                        @Html.TextBoxFor(model => model.TSHDate, new { @class = "form-control", type = "date", id = "TSHDate" })
+
+                                    </div>
+                                </div>
+                                <div class="col-12 col-md-6 col-xl-12">
+                                    <div class="input-block local-forms">
+                                        <label>Potential Drug Interactions <span class="login-danger">*</span></label>
+                                        <select class="form-control select" multiple="multiple">
+                                            <option value="O1" data-badge="">ACE-I/ ARB</option>
+                                            <option value="O2" data-badge="">NSAID’s</option>
+                                            <option value="O3" data-badge="">SSRI’S</option>
+                                            <option value="O4" data-badge="">Antipsychotics</option>
+                                            <option value="O5" data-badge="">MAOI’s</option>
+                                            <option value="O6" data-badge="">Diuretics</option>
+                                            <option value="O7" data-badge="">None of the above</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <div class="col-12 col-md-6 col-xl-12">
+                                    <div class="input-block local-forms">
+                                        <label>Provider Comments <span class="login-danger">*</span></label>
+                                        @Html.TextAreaFor(model => model.ProviderComments, new { @class = "form-control", type = "text" })
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="doctor-submit text-end">
+                                        <button type="submit"
+                                                class="btn btn-primary btn-block btn-lg submit-form me-2" id="submitBTN">
+                                            Generate Calendar
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </form>
+                    }
+
                 </div>
             </div>
         </div>
     </div>
+</div>
 
 <script>
     $('#patientLists').change(function () {
@@ -235,15 +249,15 @@
             dataType: "json",
             success: function (response) {
                 if (response.success == true) {
-                   
+
                     if (response.data.ID > 0) {
                         alert("Patient's protocol already initiated\nKindly select patient from the Maintenance protocol")
                         $("#submitBTN").prop("disabled", true);
                         return;
                     }
-                   
+
                 }
-                
+
 
             },
             error: function (xhr) {

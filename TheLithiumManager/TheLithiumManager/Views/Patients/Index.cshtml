@@ -10,7 +10,7 @@
     <div class="row">
         <div class="col-sm-12">
             <div style="float: left;">
-                <h2>Patients </a></h2>
+                <h2>Patients </h2>
             </div>
             <div style="float: right;">
                 <a class="btn btn-danger btn-lg add-pluss ms-2" id="deleteAll">
@@ -28,6 +28,14 @@
                    data-bs-target="#add-patient-modal">
                     Add Patient <i class="feather-plus"></i>
                 </a>
+            </div>
+            <div style="float: right;">
+                <select class="form-control select-patient" id="ProtocolHistoryPatientList">
+                    <option> Filter Patients</option>
+                    <option value="Lithium Patients">Lithium Patients</option>
+                    <option value="All Patients">All Patients</option>
+
+                </select>
             </div>
         </div>
     </div>
