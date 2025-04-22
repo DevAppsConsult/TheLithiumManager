@@ -65,28 +65,32 @@
                             <tr>
                                 <th>First Name</th>
                                 <th>Last Name</th>
+                                <th>User Type</th>
                                 <th>Email Address</th>
                                 <th>Phone Number</th>
                                 <th>Speciality</th>
+                                <th>Professional Designation</th>
                                 <th>Actions</th>
                             </tr>
                         </thead>
                         <tbody class="tb-body-txt">
                             @foreach (var data in Model)
                             {
-                                <tr>
-                                    <td>@data.FirstName</td>
-                                    <td>@data.LastName</td>
-                                    <td>@data.Email</td>
-                                    <td>@data.Phone</td>
-                                    <td>@data.Speciality</td>
-                                    <td>
-                                        <a href="#" class="btn" data-bs-toggle="modal" data-bs-target="#edit-patient-modal" onclick="EditProviders('@data.FirstName','@data.LastName','@data.Email','@data.Phone','@data.Speciality','@data.ID')">
-                                            <i class="feather-edit"></i>
-                                        </a>
-                                        <a href="#" class="btn" id="confirm-text"><i class="feather-trash"></i></a>
-                                    </td>
-                                </tr>
+                            <tr>
+                                <td>@data.FirstName</td>
+                                <td>@data.LastName</td>
+                                <th></th>
+                                <td>@data.Email</td>
+                                <td>@data.Phone</td>
+                                <td>@data.Speciality</td>
+                                <td></td>
+                                <td>
+                                    <a href="#" class="btn" data-bs-toggle="modal" data-bs-target="#edit-patient-modal" onclick="EditProviders('@data.FirstName','@data.LastName','@data.Email','@data.Phone','@data.Speciality','@data.ID')">
+                                        <i class="feather-edit"></i>
+                                    </a>
+                                    <a href="#" class="btn" id="confirm-text"><i class="feather-trash"></i></a>
+                                </td>
+                            </tr>
                             }
 
 
@@ -125,14 +129,14 @@
                                         <div class="col-12 col-md-6 col-xl-6">
                                             <div class="input-block local-forms">
                                                 <label>First Name <span class="login-danger">*</span></label>
-                                                <input class="form-control" type="text" placeholder="" id="firstName"/>
+                                                <input class="form-control" type="text" placeholder="" id="firstName" />
                                                 <span class="profile-views feather-user"></span>
                                             </div>
                                         </div>
                                         <div class="col-12 col-md-6 col-xl-6">
                                             <div class="input-block local-forms">
                                                 <label>Last Name <span class="login-danger">*</span></label>
-                                                <input class="form-control" type="text" placeholder="" id="lastName"/>
+                                                <input class="form-control" type="text" placeholder="" id="lastName" />
                                                 <span class="profile-views feather-user"></span>
                                             </div>
                                         </div>
@@ -141,36 +145,66 @@
                                                 <label>
                                                     Specialty <span class="login-danger">*</span>
                                                 </label>
-                                                <select class="form-control add-patient" id="sepciality">
-                                                    <option>Bipolar Disorder Type 1- Mania</option>
-                                                    <option>Bipolar disorder - Unspecified</option>
-                                                    <option>Treatment resistant depression</option>
-                                                    <option>Depression with Mixed States</option>
-                                                    <option>Suicidal ideation</option>
+                                                <select class="form-control edit-patient" id="speciality_edit">
+                                                    <option value="Psychiatry">Psychiatry</option>
+                                                    <option value="Primary Care/ Family Medicine">Primary Care/ Family Medicine</option>
+                                                    <option value="Internal Medicine">Internal Medicine</option>
+                                                    <option value="Pediatrics">Pediatrics</option>
+                                                    <option value="Neurology">Neurology</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                        <div class="col-12 col-md-6 col-xl-6">
+                                            <div class="input-block local-forms">
+                                                <label>
+                                                    Professional Designation <span class="login-danger">*</span>
+                                                </label>
+                                                <select class="form-control edit-patient" id="speciality_edit">
+                                                    <option value="Psychiatry">APRN/NP</option>
+                                                    <option value="Primary Care/ Family Medicine">MD/DO</option>
+                                                    <option value="Internal Medicine">PA</option>
+                                                    <option value="Pediatrics">Medical Assistant</option>
+                                                    <option value="Neurology">RN/LPN</option>
                                                 </select>
                                             </div>
                                         </div>
                                         <div class="col-12 col-md-6 col-xl-6">
                                             <div class="input-block local-forms">
                                                 <label>Phone Number <span class="login-danger">*</span></label>
-                                                <input class="form-control" type="text" placeholder="" id="PhoneNo"/>
+                                                <input class="form-control" type="text" placeholder="" id="PhoneNo" />
                                                 <span class="profile-views feather-phone"></span>
                                             </div>
                                         </div>
                                         <div class="col-12 col-md-6 col-xl-6">
                                             <div class="input-block local-forms">
                                                 <label>Email <span class="login-danger">*</span></label>
-                                                <input class="form-control" type="email" placeholder="" id="Email"/>
+                                                <input class="form-control" type="email" placeholder="" id="Email" />
                                                 <span class="profile-views feather-mail"></span>
                                             </div>
                                         </div>
-                                        <div class="col-6">
+                                        <div class="col-12 col-md-6 col-xl-6 input-block row">
+                                            <label class="col-md-3 col-form-label">User Type</label>
+                                            <div class="col-md-9">
+                                                <div class="form-check form-check-inline">
+                                                    <input class="form-check-input" type="radio" name="provider" id="provider" value="provider" checked>
+                                                    <label class="form-check-label" for="provider">
+                                                        I am a provider
+                                                    </label>
+                                                </div>
+                                                <div class="form-check form-check-inline">
+                                                    <input class="form-check-input" type="radio" name="user" id="user" value="user">
+                                                    <label class="form-check-label" for="user">
+                                                        I am an authorized user
+                                                    </label>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-12">
                                             <div class="doctor-submit text-end">
                                                 <button class="btn btn-primary submit-form me-2" id="submitBTNs">
                                                     Submit
                                                 </button>
-                                                <button
-                                                        class="btn btn-primary cancel-form">
+                                                <button class="btn btn-primary cancel-form">
                                                     Cancel
                                                 </button>
                                             </div>
@@ -221,7 +255,7 @@
                                         <div class="col-12 col-md-6 col-xl-6">
                                             <div class="input-block local-forms">
                                                 <label>Last Name <span class="login-danger">*</span></label>
-                                                <input class="form-control" type="text" placeholder="" id="lastName_edit"/>
+                                                <input class="form-control" type="text" placeholder="" id="lastName_edit" />
                                                 <span class="profile-views feather-user"></span>
                                             </div>
                                         </div>
@@ -231,36 +265,65 @@
                                                     Specialty <span class="login-danger">*</span>
                                                 </label>
                                                 <select class="form-control edit-patient" id="speciality_edit">
-                                                    <option value="Bipolar Disorder Type 1- Mania">Bipolar Disorder Type 1- Mania</option>
-                                                    <option value="Bipolar disorder - Unspecified">Bipolar disorder - Unspecified</option>
-                                                    <option value="Treatment resistant depression">Treatment resistant depression</option>
-                                                    <option value="Depression with Mixed States">Depression with Mixed States</option>
-                                                    <option value="Suicidal ideation">Suicidal ideation</option>
+                                                    <option value="Psychiatry">Psychiatry</option>
+                                                    <option value="Primary Care/ Family Medicine">Primary Care/ Family Medicine</option>
+                                                    <option value="Internal Medicine">Internal Medicine</option>
+                                                    <option value="Pediatrics">Pediatrics</option>
+                                                    <option value="Neurology">Neurology</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                        <div class="col-12 col-md-6 col-xl-6">
+                                            <div class="input-block local-forms">
+                                                <label>
+                                                    Professional Designation <span class="login-danger">*</span>
+                                                </label>
+                                                <select class="form-control edit-patient" id="speciality_edit">
+                                                    <option value="Psychiatry">APRN/NP</option>
+                                                    <option value="Primary Care/ Family Medicine">MD/DO</option>
+                                                    <option value="Internal Medicine">PA</option>
+                                                    <option value="Pediatrics">Medical Assistant</option>
+                                                    <option value="Neurology">RN/LPN</option>
                                                 </select>
                                             </div>
                                         </div>
                                         <div class="col-12 col-md-6 col-xl-6">
                                             <div class="input-block local-forms">
                                                 <label>Phone Number <span class="login-danger">*</span></label>
-                                                <input class="form-control" type="text" placeholder="" id="phoneNo_edit"/>
+                                                <input class="form-control" type="text" placeholder="" id="phoneNo_edit" />
                                                 <span class="profile-views feather-phone"></span>
                                             </div>
                                         </div>
                                         <div class="col-12 col-md-6 col-xl-6">
                                             <div class="input-block local-forms">
                                                 <label>Email <span class="login-danger">*</span></label>
-                                                <input class="form-control" type="email" placeholder="" id="Email_edit"/>
+                                                <input class="form-control" type="email" placeholder="" id="Email_edit" />
                                                 <span class="profile-views feather-mail"></span>
                                             </div>
                                         </div>
-                                        <div class="col-6">
+                                        <div class="col-12 col-md-6 col-xl-6 input-block row">
+                                            <label class="col-md-3 col-form-label">User Type</label>
+                                            <div class="col-md-9">
+                                                <div class="form-check form-check-inline">
+                                                    <input class="form-check-input" type="radio" name="provider" id="provider" value="provider" checked>
+                                                    <label class="form-check-label" for="provider">
+                                                        I am a provider
+                                                    </label>
+                                                </div>
+                                                <div class="form-check form-check-inline">
+                                                    <input class="form-check-input" type="radio" name="user" id="user" value="user">
+                                                    <label class="form-check-label" for="user">
+                                                        I am an authorized user
+                                                    </label>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-12">
                                             <div class="doctor-submit text-end">
-                                                <button 
-                                                        class="btn btn-primary submit-form me-2" id="submitBTN_edit">
+                                                <button class="btn btn-primary submit-form me-2" id="submitBTN_edit">
                                                     Submit
                                                 </button>
-                                                <button 
-                                                        class="btn btn-primary cancel-form">
+                                                <button class="btn btn-primary cancel-form">
                                                     Cancel
                                                 </button>
                                             </div>

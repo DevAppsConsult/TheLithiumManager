@@ -10,7 +10,7 @@
     <div class="row">
         <div class="col-sm-12">
             <div style="float: left;">
-                <h2><i class="feather-users"></i> Patients </a></h2>
+                <h2>Patients </a></h2>
             </div>
             <div style="float: right;">
                 <a class="btn btn-danger btn-lg add-pluss ms-2" id="deleteAll">
@@ -441,7 +441,7 @@
                 $("#PhoneNo").val(response.Phone);
                 $("#DoB").val(new Date(response.DOB).toLocaleDateString("en-CA"));
                 $("#Address").val(response.Address);
-                $("#PId").val(response.ID);
+                $("#PId").val(response.PatientID);
                 $("#Age").val(response.Age);
                 $("input[name=gender][value=" + response.Gender + "]").prop('checked', true);
                 $("input[name=AgeRange][value=" + ageRange + "]").prop('checked', true);
@@ -458,7 +458,7 @@
         event.preventDefault(); // Prevent default form submission
        
         var formData = {
-            ID: $("#PId").val(),
+            PatientID: $("#PId").val(),
             FirstName: $("#FName").val(),
             LastName: $("#LastName").val(),
             Phone: $("#PhoneNo").val(),
@@ -531,7 +531,7 @@
         $.ajax({
             type: "POST",
             url: "/Maintenance/GetProtocol",
-            data: JSON.stringify({ "ID": patientID.toString() }),
+            data: JSON.stringify({ "ID": patientID }),
             contentType: "application/json; charset=utf-8",
             dataType: "json",
             success: function (response) {

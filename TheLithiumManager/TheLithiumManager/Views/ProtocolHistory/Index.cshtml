@@ -12,9 +12,9 @@
                 <li class="breadcrumb-item active">Protocol History</li>
             </ul>
         </div>
-        <div class="col-sm-4 col-8 text-end m-b-30">
+        <div class="col-sm-4 col-8 m-b-30">
             <input type="hidden" value="@Model.PatientID" id="pIDs" />
-            <select class="form-control select-patient" id="patientLists">
+            <select class="form-control select-patient" id="ProtocolHistoryPatientList">
                 <option> Select Patient</option>
                 @foreach (var data in Model.Patients)
                 {
@@ -48,25 +48,21 @@
                 </div>
                 <!-- /Table Header -->
                 <div class="table-responsive">
-                    <table class="display nowrap" id="mainTable">
+                    <table class="display nowrap" id="ProtocolHistoryTable">
                         <thead class="tb-header-txt">
                             <tr>
                                 <th>Provider<th/>
                                 <th>PatientName<th/>
+                                <th>Lithium Drug<th/>
                                 <th>Lithium Dose<th/>
                                 <th>Dosing Freq<th/>
                                 <th>Dosing<th/>
-                                <th>Lithium Drug<th/>
                                 <th>Lithium Level<th/>
                                 <th>Lithium LevelDate<th/>
                                 <th>GFR Level<th/>
                                
                             </tr>
                         </thead>
-                        <tbody class="tb-body-txt" id="tBody">
-                          
-                            
-                        </tbody>
                     </table>
                 </div>
 
@@ -75,71 +71,3 @@
     </div>
 </div>
 <!--  Modal content for adding providers -->
-<script>
-    $(document).ready(function () {
-        var table = $('#mainTable').DataTable({
-            dom: "<'row'<'col-sm-10'l><'col-sm-2'f>>" +
-                "<'row'<'col-sm-12'B>>" +
-                "<'row'<'col-sm-12'tr>>" +
-                "<'row'<'col-sm-4'i><'col-sm-4'p>>",
-            buttons: ['copy', 'csv', 'excel', 'pdf', 'print'],
-            pageLength: 10,
-            lengthMenu: [5, 10, 25, 50, 100],
-            responsive: true,
-            columns: [
-                { data: "Provider" },
-                { data: "PatientName" },
-                { data: "LithiumDose" },
-                { data: "DosingFreq" },
-                { data: "Dosing" },
-                { data: "LithiumDrug" },
-                { data: "LithiumLevel" },
-                { data: "LithiumLevelDate" }
-                
-            ]
-        });
-        $('#patientLists').change(function () {
-            var val = $(this).val();
-            var pData = val.split(",")
-            
-            $.ajax({
-                type: "POST",
-                url: "/ProtocolHistory/GetProtocols",
-                data: JSON.stringify({ id: pData[0] }),
-                contentType: "application/json; charset=utf-8",
-                dataType: "json",
-                success: function (response) {
-                    let tempData = [];
-                    for (var i = 0; i < response.data.length; i++) {
-                        tempData.push({
-                            "Provider": response.data[i].Provider,
-                            "PatientName": response.data[i].PatientName,
-                            "LithiumDose": response.data[i].LithiumDose,
-                            "DosingFreq": response.data[i].DosingFreq,
-                            "Dosing": response.data[i].Dosing,
-                            "LithiumDrug": response.data[i].LithiumDrug,
-                            "LithiumLevel": response.data[i].LithiumLevel,
-                            "LithiumLevelDate": response.data[i].LithiumLevelDate,
-                            "GFRLevel": response.data[i].GFRLevel,
-                            "GFRDate": response.data[i].GFRDate,
-                            "TSHLevel": response.data[i].TSHLevel,
-                            "TSHDate": response.data[i].TSHDate,
-                            "TSHTargetRange": response.data[i].TSHTargetRange,
-                            "TargetLithiumRange": response.data[i].TargetLithiumRange,
-                            "FrequencyBloodDraws": response.data[i].FrequencyBloodDraws,
-                            "FrequencyBloodDraws_TSH": response.data[i].FrequencyBloodDraws_TSH,
-                            "FrequencyBloodDraws_GFR": response.data[i].FrequencyBloodDraws_GFR,
-                            "PatientDiagnosis": response.data[i].PatientDiagnosis
-                        })
-                    }
-                    table.clear().rows.add(tempData).draw();
-
-                },
-                error: function (xhr) {
-                    console.log(xhr.responseText);
-                }
-            });
-        })
-    });
-    
-</script>
