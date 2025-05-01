@@ -18,5 +18,8 @@ namespace TheLithiumManager.Models
 		public string Phone { get; set; }
 		public string Speciality { get; set; }
 		public int PracticeID { get; set; }
-	}
+		public string Professional_Indication { get; set; }
+		public string UserType { get; set; }
+
+    }
 }

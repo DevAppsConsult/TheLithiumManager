@@ -24,7 +24,7 @@
                     <option> Select Patient</option>
                     @foreach (var data in Model.getPatient)
                     {
-                        <option value="@($"{data.Email}")">@($"{data.FirstName} {data.LastName}")</option>
+                        <option value="@($"{data.ID}")">@($"{data.FirstName} {data.LastName}")</option>
 
                     }
                 </select>
@@ -222,13 +222,14 @@
                                         <div class="col-12 col-md-12 col-xl-12">
                                             <div class="input-block local-forms">
                                                 <label>Allergies <span class="login-danger">*</span></label>
-                                                <input class="form-control" type="text" placeholder="" />
+                                                <input class="form-control" type="hidden" placeholder="" id="PIDs" />
+                                                <input class="form-control" type="text" placeholder="" id="Allergy" />
                                                 <span class="profile-views feather-droplet"></span>
                                             </div>
                                         </div>
                                         <div class="col-12">
                                             <div class="doctor-submit text-end">
-                                                <button class="btn btn-primary submit-form me-2" onclick="editData()">
+                                                <button class="btn btn-primary submit-form me-2" onclick="addAllergy()">
                                                     Submit
                                                 </button>
                                                 <button class="btn btn-primary cancel-form">
@@ -255,13 +256,14 @@
         $.ajax({
             type: "POST",
             url: "/ClinicalSummary/getPatientProtocol",
-            data: JSON.stringify({ email: val }),
+            data: JSON.stringify({ ID: val }),
             contentType: "application/json; charset=utf-8",
             dataType: "json",
             success: function (response) {
                 if (response.operations == "success") {
                     var patientData = response.patient_Data;
                     var protocol = response.protocol_Data;
+                    var indicators = protocol.Potential_Drug_Indication != undefined ? JSON.parse(protocol.Potential_Drug_Indication) : "";
                     $("#patientName").html(patientData.FirstName + " " + patientData.LastName);
                     $("#Age").html(patientData.Age);
                     $("#Diagnosis").html(protocol.PatientDiagnosis);
@@ -275,6 +277,9 @@
                     $("#GFR").html(protocol.GFRLevel);
                     $("#DrawGFR").html(protocol.GFRDate);
                     $("#providersComments").html(protocol.ProviderComments);
+                    $("#PIDs").val(patientData.ID)
+                    $("#Interactions").html(indicators.join(","));
+                    
                 } else {
                     alert(response.data)
                     $("#patientName").html("--");
@@ -290,6 +295,7 @@
                     $("#GFR").html("--");
                     $("#DrawGFR").html("--");
                     $("#providersComments").html("--");
+                    $("#Interactions").html("--");
                 }
             },
             error: function (xhr) {
@@ -297,4 +303,31 @@
             }
         });
     })
+
+    function addAllergy() {
+        event.preventDefault(); // Prevent default form submission
+
+        var formData = {
+            Allergies: $("#Allergy").val(),
+            PID: $("#PIDs").val()
+        };
+
+        $.ajax({
+            type: "POST",
+            url: "/ClinicalSummary/AddAllergy", // Make sure this matches your controller route
+            data: formData,
+
+            success: function (response) {
+                if (response.success) {
+                    $("#patientModal").modal("hide"); // Close modal after success
+                    location.reload(); // Refresh the table (or update dynamically)
+                } else {
+                    alert("Error: " + response.message);
+                }
+            },
+            error: function (xhr) {
+                console.log(xhr.responseText); // Log error for debugging
+            }
+        });
+    }
 </script>

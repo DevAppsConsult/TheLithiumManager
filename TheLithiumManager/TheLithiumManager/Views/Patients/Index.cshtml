@@ -416,7 +416,8 @@
                                                     </div>
                                                 </div>
                                                 <div class="main-limit">
-                                                    <p>Next Appointment in</p>
+                                                    <p id="appoinmentsTitle">--</p>
+                                                    <p>Next Appointment on</p>
                                                     <h5 id="appoinments">---</h5>
                                                 </div>
                                             </div>
@@ -432,6 +433,67 @@
     </div><!-- /.modal-dialog -->
 </div><!-- /.modal -->
 <script>
+    $(document).ready(function () {
+
+        var table = $('#myTable').DataTable({
+            ajax: '/Patients/getPatients',
+            dom: "<'row'<'col-sm-10'l><'col-sm-2'f>>" +
+                "<'row'<'col-sm-12'B>>" +
+                "<'row'<'col-sm-12'tr>>" +
+                "<'row'<'col-sm-4'i><'col-sm-4'p>>",
+            buttons: ['copy', 'csv', 'excel', 'pdf', 'print'],
+            pageLength: 10,
+            lengthMenu: [5, 10, 25, 50, 100],
+            responsive: true,
+            columns: [
+                { data: 'ID', visible: false },
+                { data: 'FirstName' },
+                { data: 'LastName' },
+                { data: 'Email' },
+                { data: 'DOB' },
+                { data: 'Age' },
+                {
+                    "data": null,
+                    "sortable": false,
+                    "render": function (data, type, row) {
+                        return '<a href="#" class="btn"  data-bs-toggle="modal" data-bs-target="#edit-patient-modal" onclick="editModal(' + row.ID + ')" ><i class="feather-edit"></i><a /><a href="#" class="btn" data-bs-toggle="modal" data-bs-target="#patient-calendar-modal" onclick="getAppointments(' + row.ID + ')"><i class="feather-calendar"></i><a/><a href="#" class="btn" id="confirm-text"><i class="feather-trash" onclick="deleteItem(' + row.ID + ')"></i><a />';
+                    }
+                },
+            ],
+
+        });
+
+        $('#ProtocolHistoryPatientList').change(function () {
+            var val = $(this).val();
+            $.ajax({
+                type: "POST",
+                url: "/Patients/filterTable",
+                data: JSON.stringify({ filters: val }),
+                contentType: "application/json; charset=utf-8",
+                dataType: "json",
+                success: function (response) {
+                    console.log(response);
+                    let tempData = [];
+                    for (var i = 0; i < response.data.length; i++) {
+                        tempData.push({
+                            "ID": response.data[i].ID,
+                            "FirstName": response.data[i].FirstName,
+                            "LastName": response.data[i].LastName,
+                            "Email": response.data[i].Email,
+                            "DOB": response.data[i].DOB,
+                            "Age": response.data[i].Age
+                        })
+                    }
+                    table.clear().rows.add(tempData).draw();
+
+                },
+                error: function (xhr) {
+                    console.log(xhr.responseText);
+                }
+            });
+        })
+    });
+
     function editModal(data) {
         
         $.ajax({
@@ -538,17 +600,18 @@
     function getAppointments(patientID){
         $.ajax({
             type: "POST",
-            url: "/Maintenance/GetProtocol",
+            url: "/Maintenance/GetAppointments",
             data: JSON.stringify({ "ID": patientID }),
             contentType: "application/json; charset=utf-8",
             dataType: "json",
             success: function (response) {
                 if (response.success) {
-                    $("#appoinments").html(response.data.NextFollowUpApointment); // Close modal after success
-                    
+                    $("#appoinments").html(response.data.AppointmentDates); // Close modal after success
+                    $("#appoinmentsTitle").html(response.data.stickerName); // Close modal after success
                 } else {
                     alert("Error: user has no appointment set");
                     $("#appoinments").html("---");
+                    $("#appoinmentsTitle").html("---"); 
                 }
             },
             error: function (xhr) {

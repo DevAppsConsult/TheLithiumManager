@@ -4,6 +4,7 @@ using System.Linq;
 using System.Web;
 using System.Web.Mvc;
 using TheLithiumManager.Models;
+using Newtonsoft.Json;
 
 namespace TheLithiumManager.Controllers
 {
@@ -34,11 +35,45 @@ namespace TheLithiumManager.Controllers
             return View(protocol);
         }
         [HttpPost]
-        public ActionResult GetProtocol(string ID) {
-            var userProtocol = usersDBContext.Protocols.Where(x=>x.PatientID == ID).FirstOrDefault();
+        public ActionResult GetProtocol(string ID)
+        {
+            var userProtocol = usersDBContext.Protocols.Where(x => x.PatientID == ID).FirstOrDefault();
+            if (userProtocol != null)
+            {
+
+                return Json(new { success = true, data = userProtocol });
+            }
+
+            return Json(new { success = false, errorMsg = "User has no maintenance record" }, JsonRequestBehavior.AllowGet);
+
+        }
+
+        [HttpPost]
+        public ActionResult GetAppointments(string ID) {
+            var userProtocol = usersDBContext.Appointments.Where(x=>x.PatientID == ID).ToArray();
+            Appointments userAppointment;
             if (userProtocol != null) {
+                DateTime inputDate;
                
-                return Json(new { success = true,data = userProtocol });
+                for (int i = 0; i < userProtocol.Length; i++)
+                {
+                    if (DateTime.TryParse(userProtocol[i].AppointmentDates, out inputDate))
+                    {
+                        // Compare only the date parts
+                        if (inputDate.Date >= DateTime.Today)
+                        {
+                            userAppointment = userProtocol[i];
+                            return Json(new { success = true, data = userAppointment });
+                           
+                        }
+                        else
+                        {
+                            Console.WriteLine("The date is today or in the past.");
+                        }
+                    }
+                }
+
+                
             }
 
             return Json(new { success = false,errorMsg="User has no maintenance record" }, JsonRequestBehavior.AllowGet);
@@ -52,61 +87,158 @@ namespace TheLithiumManager.Controllers
                 UpdateModel(protocol, null, null, new string[] { "Patients" });
                 if (ModelState.IsValid)
                 {
+                    string json = JsonConvert.SerializeObject(protocol.SelectedItems);
+                    userProtocol.Potential_Drug_Indication = json; 
+                    // get all appointments 
+                    List<Appointments> getUserDates = usersDBContext.Appointments.Where(x => x.PatientID == userProtocol.PatientID).ToList();
+                    if (getUserDates.Count>0)
+                    {
+                        usersDBContext.Appointments.RemoveRange(getUserDates);
+                        usersDBContext.SaveChanges();
+                    }
                     // get calendar dates
                     DateTime dates = DateTime.Now;
                     List<Appointments> dateArr = new List<Appointments>();
                     if (protocol.FrequencyBloodDraws_GFR != null)
                     {
-                        switch (protocol.FrequencyBloodDraws_GFR)
+                        for (int i = 0; i < protocol.Times; i++)
                         {
-                           case "Every 3 Months":
-                                dateArr.Add(new Appointments
-                                {
-                                    Email = userProtocol.PatientMail,
-                                    stickerName = "Frequency Blood Draws(GFR)",
-                                    AppointmentDates = dates.AddMonths(3).ToString("yyyy-MM-dd")
-                                });
-                                break;
-                            case "Every 6 Months":
-                                dateArr.Add(new Appointments
-                                {
-                                    Email = userProtocol.PatientMail,
-                                    stickerName = "Frequency Blood Draws(GFR)",
-                                    AppointmentDates = dates.AddMonths(6).ToString("yyyy-MM-dd")
-                                });
-                                break;
+                            switch (protocol.FrequencyBloodDraws_GFR)
+                            {
+                                case "Every 3 Months":
+                                    dateArr.Add(new Appointments
+                                    {
+                                        Email = userProtocol.PatientMail,
+                                        stickerName = "Next GFR Blood Draw is due \n",
+                                        AppointmentDates = dates.AddMonths(3 * (i+1)).ToString("yyyy-MM-dd"),
+                                        PatientID = protocol.PatientID.ToString()
+                                    });
+                                    break;
+                                case "Every 6 Months":
+                                    dateArr.Add(new Appointments
+                                    {
+                                        Email = userProtocol.PatientMail,
+                                        stickerName = "Next GFR Blood Draw is due \n",
+                                        AppointmentDates = dates.AddMonths(6 * (i + 1)).ToString("yyyy-MM-dd"),
+                                        PatientID = protocol.PatientID.ToString()
+                                    });
+                                    break;
+                            }
                         }
+                            
                     }
 
                     if (protocol.FrequencyBloodDraws_TSH != null)
                     {
-                        switch (protocol.FrequencyBloodDraws_TSH)
+                        for (int i = 0; i < protocol.Times; i++)
                         {
-                            case "Every 6 Weeks":
-                                dateArr.Add(new Appointments
+                            switch (protocol.FrequencyBloodDraws_TSH)
+                            {
+                                case "Every 6 Weeks":
+                                    dateArr.Add(new Appointments
+                                    {
+                                        Email = userProtocol.PatientMail,
+                                        stickerName = "Next TSH Blood Draw is due \n",
+                                        AppointmentDates = dates.AddDays(7 * 6 * (i + 1)).ToString("yyyy-MM-dd"),
+                                        PatientID = protocol.PatientID.ToString()
+                                    });
+                                    break;
+                                case "Every 3 Months":
+                                    dateArr.Add(new Appointments
+                                    {
+                                        Email = userProtocol.PatientMail,
+                                        stickerName = "Next TSH Blood Draw is due \n",
+                                        AppointmentDates = dates.AddMonths(3 * (i + 1)).ToString("yyyy-MM-dd"),
+                                        PatientID = protocol.PatientID.ToString()
+                                    });
+                                    break;
+                                case "Every 6 Months":
+                                    dateArr.Add(new Appointments
+                                    {
+                                        Email = userProtocol.PatientMail,
+                                        stickerName = "Next TSH Blood Draw is due \n",
+                                        AppointmentDates = dates.AddMonths(6 * (i + 1)).ToString("yyyy-MM-dd"),
+                                        PatientID = protocol.PatientID.ToString()
+                                    });
+                                    break;
+                            }
+                        }
+                            
+                    }
+
+                    if (protocol.FrequencyBloodDraws != null)
+                    {
+                        switch (protocol.FrequencyBloodDraws)
+                        {
+                            case "Weekly":
+                                for (int i = 0; i < protocol.Times; i++)
                                 {
-                                    Email = userProtocol.PatientMail,
-                                    stickerName = "Frequency Blood Draws(TSH)",
-                                    AppointmentDates = dates.AddDays(7 * 6).ToString("yyyy-MM-dd")
-                                });
+                                    dateArr.Add(new Appointments
+                                    {
+                                        Email = protocol.PatientMail,
+                                        stickerName = "Next Lithium level is due \n",
+                                        AppointmentDates = dates.AddDays(7 * 1 * (i + 1)).ToString("yyyy-MM-dd"),
+                                        PatientID = protocol.PatientID.ToString()
+                                    });
+                                }
+
+                                break;
+                            case "Every 2 Weeks":
+                                for (int i = 0; i < protocol.Times; i++)
+                                {
+                                    dateArr.Add(new Appointments
+                                    {
+                                        Email = protocol.PatientMail,
+                                        stickerName = "Next Lithium level is due \n",
+                                        AppointmentDates = dates.AddDays(7 * 2 * (i + 1)).ToString("yyyy-MM-dd"),
+                                        PatientID = protocol.PatientID.ToString()
+                                    });
+                                }
+
+                                break;
+                            case "Every 2 Months":
+                                for (int i = 0; i < protocol.Times; i++)
+                                {
+                                    dateArr.Add(new Appointments
+                                    {
+                                        Email = protocol.PatientMail,
+                                        stickerName = "Next Lithium level is due \n",
+                                        AppointmentDates = dates.AddMonths(2 * (i + 1)).ToString("yyyy-MM-dd"),
+                                        PatientID = protocol.PatientID.ToString()
+                                    });
+                                }
+
                                 break;
                             case "Every 3 Months":
-                                dateArr.Add(new Appointments
+                                for (int i = 0; i < protocol.Times; i++)
                                 {
-                                    Email = userProtocol.PatientMail,
-                                    stickerName = "Frequency Blood Draws(TSH)",
-                                    AppointmentDates = dates.AddMonths(3).ToString("yyyy-MM-dd")
-                                });
+                                    dateArr.Add(new Appointments
+                                    {
+                                        Email = protocol.PatientMail,
+                                        stickerName = "Next Lithium level is due \n",
+                                        AppointmentDates = dates.AddMonths(3 * (i + 1)).ToString("yyyy-MM-dd"),
+                                        PatientID = protocol.PatientID.ToString()
+                                    });
+                                }
+
                                 break;
                             case "Every 6 Months":
-                                dateArr.Add(new Appointments
+                                for (int i = 0; i < protocol.Times; i++)
                                 {
-                                    Email = userProtocol.PatientMail,
-                                    stickerName = "Frequency Blood Draws(TSH)",
-                                    AppointmentDates = dates.AddMonths(6).ToString("yyyy-MM-dd")
-                                });
+                                    dateArr.Add(new Appointments
+                                    {
+                                        Email = protocol.PatientMail,
+                                        stickerName = "Next Lithium level is due \n",
+                                        AppointmentDates = dates.AddMonths(6 * (i + 1)).ToString("yyyy-MM-dd"),
+                                        PatientID = protocol.PatientID.ToString()
+                                    });
+                                }
+
                                 break;
+
+
                         }
+
                     }
 
                     userProtocol.LithiumDose = protocol.LithiumDose;
@@ -150,7 +282,8 @@ namespace TheLithiumManager.Controllers
                         FrequencyBloodDraws_GFR = protocol.FrequencyBloodDraws_GFR,
                         TargetLithiumRange = protocol.TargetLithiumRange,
                         PatientDiagnosis = protocol.PatientDiagnosis,
-                        ProviderName = Session["loggedInUser"].ToString()
+                        ProviderName = Session["loggedInUser"].ToString(),
+                        Potential_Drug_Indication = json
                     };
                     Console.WriteLine(userProtocol);
                     usersDBContext.ProtocolsHistory.Add(protocolsHistory);

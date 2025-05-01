@@ -64,7 +64,7 @@ namespace TheLithiumManager.Controllers
                 PracticeID = praticeIDs,
                 ProviderID = providers.ID,
                 password = Hash(providers.Phone),
-                Role="Provider"
+                Role=providers.UserType 
 
             };
             usersDBContext.UserLogins.Add(login);
@@ -110,6 +110,8 @@ namespace TheLithiumManager.Controllers
                 selectedProvider.Phone = providers.Phone;
                 selectedProvider.Speciality = providers.Speciality;
                 selectedProvider.Email = providers.Email;
+                selectedProvider.Professional_Indication = providers.Professional_Indication;
+                selectedProvider.UserType = providers.UserType;
                 usersDBContext.SaveChanges();
 
                 return Json(new { operation = "true",data= "update successful" });

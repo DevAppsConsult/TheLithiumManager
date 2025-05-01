@@ -2,7 +2,7 @@
 @{
     ViewBag.Title = "Patient Calendar | The Lithium Manager";
     Layout = "~/Views/Shared/_Layout.cshtml";
-   
+
 }
 
 
@@ -19,7 +19,7 @@
                 <option> Select Patient</option>
                 @foreach (var data in Model.Patients)
                 {
-                    <option value="@($"{data.PatientID}")">@($"{data.FirstName} {data.LastName}")</option>
+                    <option value="@($"{data.ID}")">@($"{data.FirstName} {data.LastName}")</option>
 
                 }
             </select>
@@ -27,7 +27,7 @@
     </div>
     <div class="row">
         <div class="col-lg-12">
-           
+
             <div class="card-box mb-0">
                 <div class="row">
                     <div class="col-md-12">
@@ -117,11 +117,11 @@
                         tempData.push({ id: i, title: response[i].title, start: response[i].start })
                     }
                     console.log(calendar);
-                    
+
                     $.each(tempData, function (index, event) {
                         $('#calendar').fullCalendar('renderEvent', event, true);
                     });
-                   
+
                 },
                 error: function (xhr) {
                     console.log(xhr.responseText);

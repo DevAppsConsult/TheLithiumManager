@@ -22,7 +22,7 @@
             <option> Select Patient</option>
             @foreach (var data in Model.Patients)
             {
-                <option value="@($"{data.PatientID + "," +data.FirstName + " " +data.LastName+","+data.Email}")">@($"{data.FirstName} {data.LastName}")</option>
+                <option value="@($"{data.ID + "," +data.FirstName + " " +data.LastName+","+data.Email}")">@($"{data.FirstName} {data.LastName}")</option>
 
             }
         </select>
@@ -54,8 +54,9 @@
                                         </div>
                                     </div>
                                     <div class="main-limit">
-                                        <p>Next Appointment in</p>
-                                        <h4>12 May 2025</h4>
+                                        <p id="appoinmentsTitle">--</p>
+                                        <p>Next Appointment on</p>
+                                        <h5 id="appoinments">---</h5>
                                     </div>
                                 </div>
                             </div>
@@ -103,7 +104,7 @@
                                new SelectListItem { Text = "Once daily at bedtime (recommended dosing for ER formulation) ", Value = "Once daily at bedtime (recommended dosing for ER formulation) " },
                                new SelectListItem { Text = "Twice daily", Value = "Twice daily" },
                                new SelectListItem { Text = "Three times daily", Value = "Three times daily" }
-                            }, "Dosing", new { @class = "form-control select",id= "DosingFreq" })
+                            }, "Dosing", new { @class = "form-control select", id = "DosingFreq" })
                         </div>
                     </div>
                     <div class="col-6">
@@ -119,7 +120,7 @@
                                 new SelectListItem { Text = "Lithium Citrate 300mg/5ml ", Value = "Lithium Citrate 300mg/5ml " },
                                 new SelectListItem { Text = "Lithium Citrate 600mg/10ml ", Value = "Lithium Citrate 600mg/10ml " },
 
-                             }, "Select Lithium Formulation", new { @class = "form-control select",id= "LithiumDrug" })
+                             }, "Select Lithium Formulation", new { @class = "form-control select", id = "LithiumDrug" })
                         </div>
                     </div>
                     <div class="col-12 col-md-6 col-xl-6">
@@ -134,7 +135,7 @@
                                new SelectListItem { Text = "600mg", Value = "600mg" },
                                new SelectListItem { Text = "900mg", Value = "900mg" },
                                new SelectListItem { Text = "1200mg", Value = "1200mg" },
-                            }, "Select Starting Lithium Dose", new { @class = "form-control select",id= "LithiumDose" })
+                            }, "Select Starting Lithium Dose", new { @class = "form-control select", id = "LithiumDose" })
                         </div>
                     </div>
 
@@ -167,7 +168,7 @@
                                new SelectListItem { Text = "Every 3 Months ", Value = "Every 3 Months" },
                                new SelectListItem { Text = "Every 6 Months ", Value = "Every 6 Months" },
 
-                            }, "Select Frequency of blood draws", new { @class = "form-control select",id= "FrequencyBloodDraws" })
+                            }, "Select Frequency of blood draws", new { @class = "form-control select", id = "FrequencyBloodDraws" })
                         </div>
                     </div>
 
@@ -180,7 +181,7 @@
                                new SelectListItem { Text = "0.6-0.8 mmol/L", Value = "0.6-0.8 mmol/L" },
                                new SelectListItem { Text = "0.8-1.0mmol/L", Value = "0.8-1.0mmol/L" },
                                new SelectListItem { Text = "1.0- 1.2", Value = "1.0- 1.2" }
-                            }, "Select Target Lithium Range", new { @class = "form-control select",id= "TargetLithiumRange" })
+                            }, "Select Target Lithium Range", new { @class = "form-control select", id = "TargetLithiumRange" })
                         </div>
                     </div>
 
@@ -210,7 +211,7 @@
                                new SelectListItem { Text = "Every 3 Months", Value = "Every 3 Months" },
                                new SelectListItem { Text = "Every 6 Months ", Value = "Every 6 Months" },
 
-                            }, "Select Frequency of blood draws", new { @class = "form-control select",id= "FrequencyBloodDraws_GFR" })
+                            }, "Select Frequency of blood draws", new { @class = "form-control select", id = "FrequencyBloodDraws_GFR" })
                         </div>
                     </div>
                     <div class="col-12 col-md-6 col-xl-4">
@@ -239,21 +240,29 @@
                                new SelectListItem { Text = "Every 3 Months", Value = "Every 3 Months" },
                                new SelectListItem { Text = "Every 6 Months", Value = "Every 6 Months" }
 
-                            }, "Select Frequency of blood draws", new { @class = "form-control select",id= "FrequencyBloodDraws_TSH" })
+                            }, "Select Frequency of blood draws", new { @class = "form-control select", id = "FrequencyBloodDraws_TSH" })
                         </div>
                     </div>
-                    <div class="col-12 col-md-6 col-xl-12">
+                    <div class="col-6 col-md-6">
+                        <div class="input-block local-forms">
+                            <label>Blood draws Iterations<span class="login-danger">*</span></label>
+
+                            @Html.TextBoxFor(model => model.Times, new { @class = "form-control", type = "number", id = "NumTimes" })
+
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-6 col-xl-12">
                         <div class="input-block local-forms">
                             <label>Potential Drug Interactions <span class="login-danger">*</span></label>
-                            <select class="form-control select" multiple="multiple">
-                                <option value="O1" data-badge="">ACE-I/ ARB</option>
-                                <option value="O2" data-badge="">NSAID’s</option>
-                                <option value="O3" data-badge="">SSRI’S</option>
-                                <option value="O4" data-badge="">Antipsychotics</option>
-                                <option value="O5" data-badge="">MAOI’s</option>
-                                <option value="O6" data-badge="">Diuretics</option>
-                                <option value="O7" data-badge="">None of the above</option>
-                            </select>
+                            @Html.DropDownListFor(model => model.SelectedItems, new List<SelectListItem>
+                             {
+                                new SelectListItem { Text = "ACE-I/ ARB", Value = "ACE-I/ ARB" },
+                                new SelectListItem { Text = "NSAID", Value = "NSAID’s" },
+                                new SelectListItem { Text = "SSRI", Value = "SSRI’s" },
+                                new SelectListItem { Text = "Antipsychotics", Value = "Antipsychotics" },
+                                new SelectListItem { Text = "MAOI", Value = "MAOI's" },
+                                new SelectListItem { Text = "Diuretics", Value = "Diuretics" }
+                             }, "None of the above", new { @class = "form-control select", multiple = "multiple", id="drugIndications" })
                         </div>
                     </div>
                     <div class="col-12 col-md-6 col-xl-12">
@@ -286,6 +295,7 @@
         var val = $(this).val();
         var pData = val.split(",")
         $("#submitBTN").prop("disabled", false);
+        getAppointments(pData[0]);
         $.ajax({
             type: "POST",
             url: "/Maintenance/GetProtocol", 
@@ -316,6 +326,8 @@
                 $("#FrequencyBloodDraws_TSH").val(response.data['FrequencyBloodDraws_TSH']).trigger('change');
                 $("#FrequencyBloodDraws_GFR").val(response.data['FrequencyBloodDraws_GFR']).trigger('change');
                 $("#providerComments").val(response.data['ProviderComments']);
+                $('#drugIndications').val(JSON.parse(response.data['Potential_Drug_Indication']));
+                $('#drugIndications').trigger('change'); 
             }, 
             error: function (xhr) {
                 console.log(xhr.responseText); 
@@ -326,4 +338,26 @@
        
 
     })
+  function getAppointments(patientID) {
+        $.ajax({
+            type: "POST",
+            url: "/Maintenance/GetAppointments",
+            data: JSON.stringify({ "ID": patientID }),
+            contentType: "application/json; charset=utf-8",
+            dataType: "json",
+            success: function (response) {
+                if (response.success) {
+                    $("#appoinments").html(response.data.AppointmentDates); // Close modal after success
+                    $("#appoinmentsTitle").html(response.data.stickerName); // Close modal after success
+                } else {
+                    alert("Error: user has no appointment set");
+                    $("#appoinments").html("---");
+                    $("#appoinmentsTitle").html("---");
+                }
+            },
+            error: function (xhr) {
+                console.log(xhr.responseText); // Log error for debugging
+            }
+        })
+    }
 </script>

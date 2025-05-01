@@ -49,5 +49,7 @@ namespace TheLithiumManager.Models
 
         public string FrequencyBloodDraws_GFR { get; set; }
         public string PatientDiagnosis { get; set; }
+        public string Allergies { get; set; }
+        public string Potential_Drug_Indication { get; set; }
     }
 }

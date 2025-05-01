@@ -45,8 +45,8 @@ namespace TheLithiumManager.Controllers
             {
                 return Json(schedules, JsonRequestBehavior.AllowGet);
             }
-            List<Appointments> appointments = usersDBContext.Appointments.Where(x=>x.Email == events.PatientMail).ToList();
-            
+            List<Appointments> appointments = usersDBContext.Appointments.Where(x => x.PatientID == events.PatientID).ToList();
+
             foreach (var schedule in appointments)
             {
                 schedules.Add(new Schedules

@@ -65,11 +65,11 @@
                             <tr>
                                 <th>First Name</th>
                                 <th>Last Name</th>
-                                <th>User Type</th>
                                 <th>Email Address</th>
                                 <th>Phone Number</th>
                                 <th>Speciality</th>
                                 <th>Professional Designation</th>
+                                <th>User Type</th>
                                 <th>Actions</th>
                             </tr>
                         </thead>
@@ -79,13 +79,14 @@
                             <tr>
                                 <td>@data.FirstName</td>
                                 <td>@data.LastName</td>
-                                <th></th>
                                 <td>@data.Email</td>
                                 <td>@data.Phone</td>
                                 <td>@data.Speciality</td>
+                                <td>@data.Professional_Indication</td>
+                                <td>@data.UserType</td>
                                 <td></td>
                                 <td>
-                                    <a href="#" class="btn" data-bs-toggle="modal" data-bs-target="#edit-patient-modal" onclick="EditProviders('@data.FirstName','@data.LastName','@data.Email','@data.Phone','@data.Speciality','@data.ID')">
+                                    <a href="#" class="btn" data-bs-toggle="modal" data-bs-target="#edit-patient-modal" onclick="EditProviders('@data.FirstName','@data.LastName','@data.Email','@data.Phone','@data.Speciality','@data.ID','@data.Professional_Indication','@data.UserType')">
                                         <i class="feather-edit"></i>
                                     </a>
                                     <a href="#" class="btn" id="confirm-text"><i class="feather-trash"></i></a>
@@ -145,7 +146,7 @@
                                                 <label>
                                                     Specialty <span class="login-danger">*</span>
                                                 </label>
-                                                <select class="form-control edit-patient" id="speciality_edit">
+                                                <select class="form-control" id="speciality_create">
                                                     <option value="Psychiatry">Psychiatry</option>
                                                     <option value="Primary Care/ Family Medicine">Primary Care/ Family Medicine</option>
                                                     <option value="Internal Medicine">Internal Medicine</option>
@@ -159,12 +160,12 @@
                                                 <label>
                                                     Professional Designation <span class="login-danger">*</span>
                                                 </label>
-                                                <select class="form-control edit-patient" id="speciality_edit">
-                                                    <option value="Psychiatry">APRN/NP</option>
-                                                    <option value="Primary Care/ Family Medicine">MD/DO</option>
-                                                    <option value="Internal Medicine">PA</option>
-                                                    <option value="Pediatrics">Medical Assistant</option>
-                                                    <option value="Neurology">RN/LPN</option>
+                                                <select class="form-control" id="Professional_Designation">
+                                                    <option value="APRN/NP">APRN/NP</option>
+                                                    <option value="MD/DO">MD/DO</option>
+                                                    <option value="PA">PA</option>
+                                                    <option value="Medical Assistant">Medical Assistant</option>
+                                                    <option value="RN/LPN">RN/LPN</option>
                                                 </select>
                                             </div>
                                         </div>
@@ -186,7 +187,7 @@
                                             <label class="col-md-3 col-form-label">User Type</label>
                                             <div class="col-md-9">
                                                 <div class="form-check form-check-inline">
-                                                    <input class="form-check-input" type="radio" name="provider" id="provider" value="provider" checked>
+                                                    <input class="form-check-input" type="radio" name="user" id="provider" value="provider">
                                                     <label class="form-check-label" for="provider">
                                                         I am a provider
                                                     </label>
@@ -278,12 +279,12 @@
                                                 <label>
                                                     Professional Designation <span class="login-danger">*</span>
                                                 </label>
-                                                <select class="form-control edit-patient" id="speciality_edit">
-                                                    <option value="Psychiatry">APRN/NP</option>
-                                                    <option value="Primary Care/ Family Medicine">MD/DO</option>
-                                                    <option value="Internal Medicine">PA</option>
-                                                    <option value="Pediatrics">Medical Assistant</option>
-                                                    <option value="Neurology">RN/LPN</option>
+                                                <select class="form-control edit-patient" id="Professional_Designation_edit">
+                                                    <option value="APRN/NP">APRN/NP</option>
+                                                    <option value="MD/DO">MD/DO</option>
+                                                    <option value="PA">PA</option>
+                                                    <option value="Medical Assistant">Medical Assistant</option>
+                                                    <option value="RN/LPN">RN/LPN</option>
                                                 </select>
                                             </div>
                                         </div>
@@ -305,13 +306,13 @@
                                             <label class="col-md-3 col-form-label">User Type</label>
                                             <div class="col-md-9">
                                                 <div class="form-check form-check-inline">
-                                                    <input class="form-check-input" type="radio" name="provider" id="provider" value="provider" checked>
+                                                    <input class="form-check-input" type="radio" name="roles" id="provider" value="provider" >
                                                     <label class="form-check-label" for="provider">
                                                         I am a provider
                                                     </label>
                                                 </div>
                                                 <div class="form-check form-check-inline">
-                                                    <input class="form-check-input" type="radio" name="user" id="user" value="user">
+                                                    <input class="form-check-input" type="radio" name="roles" id="user" value="user">
                                                     <label class="form-check-label" for="user">
                                                         I am an authorized user
                                                     </label>
@@ -386,26 +387,29 @@
 </div><!-- /.modal -->
 <script>
 
-    function EditProviders(firstName, lastName, Email, Phone, Speciality, providersID) {
+    function EditProviders(firstName, lastName, Email, Phone, Speciality, providersID,designation,rolez) {
         $("#firstName_edit").val(firstName);
         $("#lastName_edit").val(lastName);
         $("#Email_edit").val(Email);
         $("#phoneNo_edit").val(Phone);
         $("#providerID").val(providersID);
-        $("#speciality_edit").value(Speciality);
-        
+        $("#speciality_create").val(Speciality);
+        $("input[name='roles'][value='" + rolez + "']").prop('checked', true);
+        $("#Professional_Designation_edit").val(designation)
     }
 
     $("#submitBTNs").click(function () {
-       
+        event.preventDefault();
         var formData = {
             FirstName: $("#firstName").val(),
             LastName: $("#lastName").val(),
             Email: $("#Email").val(),
             Phone: $("#PhoneNo").val(),
-            Speciality: $("#sepciality").val(),
+            Speciality: $("#speciality_create").val(),
             ProviderID: 0,
-            PracticeID: 0
+            PracticeID: 0,
+            UserType: $('input[name="user"]:checked').val(),
+            Professional_Indication: $("#Professional_Designation").val()
         }
         $.ajax({
             type: "POST",
@@ -417,7 +421,7 @@
                 if (response.operation == "error") {
                     alert(response.data);
                 }
-                
+                location.reload(); // Refresh the table (or update dynamically)
             },
             error: function (xhr) {
                 console.log(xhr.responseText); // Log error for debugging
@@ -433,7 +437,9 @@
             Email: $("#Email_edit").val(),
             Phone: $("#phoneNo_edit").val(),
             Speciality: $("#speciality_edit").val(),
-            ID: $("#providerID").val()
+            ID: $("#providerID").val(),
+            UserType: $('input[name="roles"]:checked').val(),
+            Professional_Indication: $("#Professional_Designation_edit").val()
         }
         $.ajax({
             type: "POST",
@@ -446,7 +452,7 @@
                     alert(response.data);
                     return;
                 }
-                alert(response.data)
+                location.reload(); // Refresh the table (or update dynamically)
             },
             error: function (xhr) {
                 console.log(xhr.responseText); // Log error for debugging

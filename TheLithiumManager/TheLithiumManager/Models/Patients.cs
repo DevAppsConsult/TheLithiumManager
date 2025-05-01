@@ -24,5 +24,7 @@ namespace TheLithiumManager.Models
         public string Address { get; set; }
         public string PatientID { get; set; }
         public string ClinicalIndication { get; set; }
+        public string Hashing { get; set; }
+
     }
 }

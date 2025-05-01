@@ -31,17 +31,33 @@ namespace TheLithiumManager.Controllers
             return View(clinical);
         }
         [HttpPost]
-        public JsonResult getPatientProtocol(string email)
+        public JsonResult getPatientProtocol(int ID)
         {
-            Patients patient = usersDBContext.AllPatients.Where(x => x.Email == email).FirstOrDefault();
+            Patients patient = usersDBContext.AllPatients.Where(x => x.ID == ID).FirstOrDefault();
             Protocol meds = usersDBContext.Protocols.Where(x => x.PatientID == patient.ID.ToString()).FirstOrDefault();
-            
+
 
             if (meds != null)
             {
-                return Json(new { operations = "success", protocol_Data = meds,patient_Data = patient }, JsonRequestBehavior.AllowGet);
+                return Json(new { operations = "success", protocol_Data = meds, patient_Data = patient }, JsonRequestBehavior.AllowGet);
             }
-            return Json(new {operations = "error",data="user not found"});
+            return Json(new { operations = "error", data = "user not found" });
+        }
+
+        [HttpPost]
+        public ActionResult AddAllergy(string Allergies, int pID)
+        {
+            Patients patient = usersDBContext.AllPatients.Where(x => x.ID == pID).FirstOrDefault();
+            if (patient != null)
+            {
+                Protocol meds = usersDBContext.Protocols.Where(x => x.PatientID == patient.ID.ToString()).FirstOrDefault();
+                meds.Allergies = Allergies;
+                usersDBContext.SaveChanges();
+                return Json(new { success = true });
+            }
+
+            return Json(new { success = false });
+
         }
     }
 }
