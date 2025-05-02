@@ -12,7 +12,7 @@ namespace TheLithiumManager.Controllers
     {
         // GET: Calendar
         UsersDBContext usersDBContext = new UsersDBContext();
-        public ActionResult Index(int PID)
+        public ActionResult Index(string PID)
         {
             if (Session["login_st"] == null)
             {
@@ -35,13 +35,17 @@ namespace TheLithiumManager.Controllers
         }
 
        
-        public ActionResult GetEventsAll(int PID)
+        public ActionResult GetEventsAll(string PID)
         {
             var pID = PID.ToString();
             var events = usersDBContext.Protocols.Where(x=>x.PatientID == pID).FirstOrDefault();
             // convert string array to json array
             List<Schedules> schedules = new List<Schedules>();
-            if (PID == 0)
+            if (PID == null)
+            {
+                return Json(schedules, JsonRequestBehavior.AllowGet);
+            }
+            if (events == null)
             {
                 return Json(schedules, JsonRequestBehavior.AllowGet);
             }

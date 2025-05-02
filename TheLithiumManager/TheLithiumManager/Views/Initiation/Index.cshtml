@@ -23,7 +23,7 @@
             <option> Select Patient</option>
             @foreach (var data in Model.Patients)
             {
-                <option value="@($"{data.ID + "," +data.FirstName + " " +data.LastName+","+data.Email}")">@($"{data.FirstName} {data.LastName}")</option>
+                <option value="@($"{data.Hashing + "," +data.FirstName + " " +data.LastName+","+data.Email}")">@($"{data.FirstName} {data.LastName}")</option>
 
             }
 
@@ -68,7 +68,7 @@
                                     <div class="form-heading">
                                         <h4>Patient Details</h4>
                                     </div>
-                                    @Html.TextBoxFor(model => model.ID, new { @class = "form-control", type = "hidden", id = "PId" })
+                                    @Html.TextBoxFor(model => model.PatientID, new { @class = "form-control", type = "hidden", id = "PId" })
                                     @Html.TextBoxFor(model => model.PatientName, new { @class = "form-control", type = "hidden", id = "PName" })
                                     @Html.TextBoxFor(model => model.PatientMail, new { @class = "form-control", type = "hidden", id = "emails" })
                                 </div>
@@ -142,7 +142,7 @@
                                         @Html.DropDownListFor(model => model.FrequencyBloodDraws, new List<SelectListItem>
                                         {
                                            new SelectListItem { Text = "Weekly", Value = "Weekly" },
-                                           new SelectListItem { Text = "Every 2 Weeks", Value = "Every 2 weeks" }
+                                           new SelectListItem { Text = "Every 2 Weeks", Value = "Every 2 Weeks" }
 
                                         }, "Select Frequency of blood draws", new { @class = "form-control select" })
                                     </div>

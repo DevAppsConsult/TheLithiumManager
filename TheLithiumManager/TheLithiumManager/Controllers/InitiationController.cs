@@ -40,7 +40,7 @@ namespace TheLithiumManager.Controllers
             string json = JsonConvert.SerializeObject(protocol.SelectedItems);
             protocol.Potential_Drug_Indication = json;
             DateTime dates = DateTime.Now;
-            protocol.PatientID = protocol.ID.ToString();
+           // protocol.PatientID = protocol.ID.ToString();
             List<Appointments> dateArr = new List<Appointments>();
             if (protocol.FrequencyBloodDraws != null)
             {
@@ -80,7 +80,7 @@ namespace TheLithiumManager.Controllers
             ProtocolsHistory protocolsHistory = new ProtocolsHistory
             {
                 Provider = Session["loggedInUser"].ToString(),//replace with username in session
-                PatientID = protocol.ID.ToString(),
+                PatientID = protocol.PatientID,
                 PatientName = protocol.PatientName,
                 LithiumDose = protocol.LithiumDose,
                 DosingFreq = protocol.DosingFreq,

@@ -19,7 +19,7 @@
                 <option> Select Patient</option>
                 @foreach (var data in Model.Patients)
                 {
-                    <option value="@($"{data.ID}")">@($"{data.FirstName} {data.LastName}")</option>
+                    <option value="@($"{data.Hashing}")">@($"{data.FirstName} {data.LastName}")</option>
 
                 }
             </select>

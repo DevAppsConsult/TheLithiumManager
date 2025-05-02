@@ -34,7 +34,7 @@ namespace TheLithiumManager.Controllers
         public JsonResult getPatientProtocol(int ID)
         {
             Patients patient = usersDBContext.AllPatients.Where(x => x.ID == ID).FirstOrDefault();
-            Protocol meds = usersDBContext.Protocols.Where(x => x.PatientID == patient.ID.ToString()).FirstOrDefault();
+            Protocol meds = usersDBContext.Protocols.Where(x => x.PatientID == patient.PatientID).FirstOrDefault();
 
 
             if (meds != null)
@@ -50,7 +50,7 @@ namespace TheLithiumManager.Controllers
             Patients patient = usersDBContext.AllPatients.Where(x => x.ID == pID).FirstOrDefault();
             if (patient != null)
             {
-                Protocol meds = usersDBContext.Protocols.Where(x => x.PatientID == patient.ID.ToString()).FirstOrDefault();
+                Protocol meds = usersDBContext.Protocols.Where(x => x.PatientID == patient.PatientID).FirstOrDefault();
                 meds.Allergies = Allergies;
                 usersDBContext.SaveChanges();
                 return Json(new { success = true });

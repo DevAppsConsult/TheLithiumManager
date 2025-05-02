@@ -31,7 +31,7 @@
             </div>
             <div style="float: right;">
                 <select class="form-control select-patient" id="ProtocolHistoryPatientList">
-                    <option> Filter Patients</option>
+                    <option value="All Patients"> Filter Patients</option>
                     <option value="Lithium Patients">Lithium Patients</option>
                     <option value="All Patients">All Patients</option>
 
@@ -621,25 +621,28 @@
     }
 
     function deleteItem(IDs) {
-        $.ajax({
-            type: "POST",
-            url: "/Patients/Del",
-            data: JSON.stringify({ "ID": IDs }),
-            contentType: "application/json; charset=utf-8",
-            dataType: "json",
-            success: function (response) {
-                if (response.operation) {
-                    alert(response.data); // Close modal after success
+        if (confirm("Deleting this patient record will also delete related protocol details")) {
+            $.ajax({
+                type: "POST",
+                url: "/Patients/Del",
+                data: JSON.stringify({ "ID": IDs }),
+                contentType: "application/json; charset=utf-8",
+                dataType: "json",
+                success: function (response) {
+                    if (response.operation) {
+                        alert(response.data); // Close modal after success
 
-                } else {
-                    alert(response.data); 
+                    } else {
+                        alert(response.data);
+                    }
+                    location.reload(); // Refresh the table (or update dynamically)
+                },
+                error: function (xhr) {
+                    console.log(xhr.responseText); // Log error for debugging
                 }
-                location.reload(); // Refresh the table (or update dynamically)
-            },
-            error: function (xhr) {
-                console.log(xhr.responseText); // Log error for debugging
-            }
-        })
+            })
+        }
+        
     }
 
 </script>

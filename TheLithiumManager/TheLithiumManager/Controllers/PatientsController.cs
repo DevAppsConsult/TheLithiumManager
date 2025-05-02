@@ -1,12 +1,16 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Globalization;
 using System.Linq;
 using System.Security.Cryptography;
+using System.Security.Policy;
 using System.ServiceModel;
 using System.ServiceModel.Channels;
 using System.Text;
 using System.Web;
+using System.Web.Helpers;
 using System.Web.Mvc;
+using System.Xml.Linq;
 using TheLithiumManager.Models;
 using TheLithiumManager.TebraServiceRef;
 
@@ -31,18 +35,18 @@ namespace TheLithiumManager.Controllers
             TempData["Name"] = Session["loggedInUser"];
 
             // get data from DB 
-         /*   var patientRecords = usersDBContext.AllPatients.ToArray();
-            Console.WriteLine(patientRecords.Length);
+            /*   var patientRecords = usersDBContext.AllPatients.ToArray();
+               Console.WriteLine(patientRecords.Length);
 
-           TempData["PatientRecords"] = patientRecords; */
+              TempData["PatientRecords"] = patientRecords; */
 
             return View();
         }
-        
+
         public JsonResult getPatients()
         {
             var patientRecords = usersDBContext.AllPatients.ToArray();
-            return Json(new {data = patientRecords }, JsonRequestBehavior.AllowGet);
+            return Json(new { data = patientRecords }, JsonRequestBehavior.AllowGet);
         }
 
         public JsonResult getPatient(int PID)
@@ -51,9 +55,10 @@ namespace TheLithiumManager.Controllers
             return Json(patientRecords, JsonRequestBehavior.AllowGet);
         }
 
-        public JsonResult SyncPatients() {
+        public JsonResult SyncPatients()
+        {
             KareoServicesClient kareoServicesClient = new KareoServicesClient();
-          
+
 
             try
             {
@@ -74,7 +79,7 @@ namespace TheLithiumManager.Controllers
                     {
                         RequestHeader = request,
                         Filter = new PatientBatchGetFilter { PracticeID = 1 },
-                        Fields = new PatientBatchFieldsToReturn { Age = true, FirstName = true, LastName = true, DOB = true, Gender = true }
+                        Fields = new PatientBatchFieldsToReturn { Age = true, FirstName = true, LastName = true, DOB = true, Gender = true,EmailAddress = true,ID=true,AddressLine1=true,LastDiagnosis=true }
 
                     };
 
@@ -86,40 +91,40 @@ namespace TheLithiumManager.Controllers
                     //
                     var response = kareoServicesClient.GetAllPatients(reqBody).Patients.ToList();
                     Console.WriteLine(response);
-                   
 
 
-                    var reqBody2 = new GetAllPatientsReq
-                    {
-                        RequestHeader = request,
-                        Filter = new PatientBatchGetFilter { PracticeID = 1 },
-                        Fields = new PatientBatchFieldsToReturn {EmailAddress = true,AddressLine1 = true }
 
-                    };
                     
-                    var resp = kareoServicesClient.GetAllPatients(reqBody2).Patients.ToList();
-                    Console.WriteLine(resp);
+
+                    
                     List<Patients> responseLists = new List<Patients>();
-                    foreach (var patient in resp.Select((value, index) => new { value, index }))
+                    foreach (var patient in response)
                     {
-                        string fingerprint = $"{response[patient.index].FirstName}-{response[patient.index].LastName}-{response[patient.index].DOB}-{patient.value.EmailAddress}".ToLower();
-                        string hash = ComputeSha256Hash(fingerprint);
-                        responseLists.Add(new Patients { FirstName = response[patient.index].FirstName, LastName = response[patient.index].LastName, Age = response[patient.index].Age, DOB = response[patient.index].DOB, Gender = response[patient.index].Gender, PatientID = response[patient.index].ID, Email = patient.value.EmailAddress,Address = patient.value.AddressLine1,Phone = patient.value.MobilePhone,Hashing = hash });
+                        string name = $"{patient.FirstName}-{patient.LastName}".ToLower();
+                        DateTime date = DateTime.ParseExact(patient.DOB, "MM/dd/yyyy", CultureInfo.InvariantCulture).Date;
+                        string email = patient.EmailAddress.ToLower();
+                        string hash = ComputeSha256Hash(name, date, email);
+                        responseLists.Add(new Patients { FirstName = patient.FirstName, LastName = patient.LastName, Age = patient.Age, DOB = patient.DOB, Gender = patient.Gender, PatientID = patient.ID, Email = patient.EmailAddress, Address = patient.AddressLine1, Phone = patient.MobilePhone, Hashing = hash });
                     }
                     Console.WriteLine(responseLists);
                     List<Patients> responseListsFin = new List<Patients>();
-                    if (saved.Count< responseLists.Count)
+                    if (saved.Count < responseLists.Count)
                     {
                         for (int k = 0; k < responseLists.Count; k++)
                         {
-                           
-                           var findPateint =  saved.Find(x => x.Hashing == responseLists[k].Hashing);
+                            string name = $"{responseLists[k].FirstName}-{responseLists[k].LastName}".ToLower();
+                            DateTime date = DateTime.ParseExact(responseLists[k].DOB, "MM/dd/yyyy", CultureInfo.InvariantCulture).Date;
+                            string email = responseLists[k].Email.ToLower();
+
+                            string hash = ComputeSha256Hash(name, date, email);
+
+                            var findPateint = saved.Where(x => x.PatientID == responseLists[k].PatientID).FirstOrDefault();
                             if (findPateint == null)
                             {
-                                responseListsFin.Add(new Patients { FirstName = responseLists[k].FirstName, LastName = responseLists[k].LastName, Age = responseLists[k].Age, DOB = responseLists[k].DOB, Gender = responseLists[k].Gender, Email = responseLists[k].Email, Address = responseLists[k].Address, Phone = responseLists[k].Phone,Hashing = responseLists[k].Hashing });
+                                responseListsFin.Add(new Patients { FirstName = responseLists[k].FirstName, LastName = responseLists[k].LastName, Age = responseLists[k].Age, DOB = responseLists[k].DOB, Gender = responseLists[k].Gender, Email = responseLists[k].Email, Address = responseLists[k].Address, Phone = responseLists[k].Phone, Hashing = responseLists[k].Hashing, PatientID = responseLists[k].PatientID });
 
                             }
-                            
+
                         }
                     }
                     if (saved.Count < responseLists.Count)
@@ -134,9 +139,9 @@ namespace TheLithiumManager.Controllers
                         usersDBContext.SaveChanges();
                         return Json(responseListsFin, JsonRequestBehavior.AllowGet);
                     }
-                   
 
-                  // return Json(responseLists, JsonRequestBehavior.AllowGet);
+
+                    // return Json(responseLists, JsonRequestBehavior.AllowGet);
 
                 }
             }
@@ -145,8 +150,8 @@ namespace TheLithiumManager.Controllers
                 Console.WriteLine(ex.StackTrace);
             }
 
-           
-           return Json(null);
+
+            return Json(null);
 
         }
 
@@ -155,8 +160,9 @@ namespace TheLithiumManager.Controllers
         {
             if (ModelState.IsValid)
             {
-                Patients getPatient = usersDBContext.AllPatients.Where(data => data.ID == patients.ID).FirstOrDefault();
-                if (getPatient != null) {
+                Patients getPatient = usersDBContext.AllPatients.Where(data => data.PatientID == patients.PatientID).FirstOrDefault();
+                if (getPatient != null)
+                {
                     getPatient.Age = patients.Age;
                     getPatient.FirstName = patients.FirstName;
                     getPatient.LastName = patients.LastName;
@@ -170,45 +176,70 @@ namespace TheLithiumManager.Controllers
                     usersDBContext.SaveChanges();
                     return Json(new { success = true });
                 }
-               
+
                 Console.WriteLine(getPatient);
             }
-          
 
-            return Json(new {success=false});
+
+            return Json(new { success = false });
         }
 
         [HttpPost]
-        public JsonResult AddPatient(Patients patient) {
+        public JsonResult AddPatient(Patients patient)
+        {
             if (ModelState.IsValid)
             {
-                // first get last id
-                var lastPatientID = usersDBContext.AllPatients.ToArray();
-                int pID = int.Parse(lastPatientID[lastPatientID.Length - 1].PatientID) + 1;
-                patient.PatientID = pID.ToString();
+                string name = $"{patient.FirstName}-{patient.LastName}".ToLower();
+                DateTime date = DateTime.ParseExact(patient.DOB, "yyyy-MM-dd", CultureInfo.InvariantCulture);
+                string email = patient.Email.ToLower();
+                string hash = ComputeSha256Hash(name, date, email);
+                patient.PatientID = hash;
                 usersDBContext.AllPatients.Add(patient);
-                usersDBContext.SaveChanges(); 
+                usersDBContext.SaveChanges();
                 return Json(new { success = true });
             }
-            return Json(new {success = false});
+            return Json(new { success = false });
 
         }
 
         public ActionResult Del(int ID)
         {
             Patients patientDetails = usersDBContext.AllPatients.Where(x => x.ID == ID).FirstOrDefault();
-            if (patientDetails!=null)
+            if (patientDetails != null)
             {
+                // delete appointments and protocols
+                List<Appointments> userAppointments = usersDBContext.Appointments.Where(x => x.PatientID == patientDetails.PatientID).ToList();
+                Protocol userProtocol = usersDBContext.Protocols.Where(x => x.PatientID == patientDetails.PatientID).FirstOrDefault();
+                List<ProtocolsHistory> userProtocolHistory = usersDBContext.ProtocolsHistory.Where(x => x.PatientID == patientDetails.PatientID).ToList();
+                if (userProtocol != null)
+                {
+                    usersDBContext.Protocols.Remove(userProtocol);
+                }
+                if (userAppointments != null)
+                {
+                    usersDBContext.Appointments.RemoveRange(userAppointments);
+                }
+                if (userProtocolHistory != null)
+                {
+                    usersDBContext.ProtocolsHistory.RemoveRange(userProtocolHistory);
+                }
+
                 usersDBContext.AllPatients.Remove(patientDetails);
                 usersDBContext.SaveChanges();
                 return Json(new { operation = true, data = "record deleted!" });
             }
-           return Json(new { operation = false, data = "Error!" });
+            return Json(new { operation = false, data = "Error!" });
         }
         public ActionResult Del_All()
         {
             List<Patients> patientDetails = usersDBContext.AllPatients.ToList();
+            List<Protocol> allProtocols = usersDBContext.Protocols.ToList();
+            List<ProtocolsHistory> protocolHistory = usersDBContext.ProtocolsHistory.ToList();
+            List<Appointments> appointments = usersDBContext.Appointments.ToList();
             usersDBContext.AllPatients.RemoveRange(patientDetails);
+            usersDBContext.Protocols.RemoveRange(allProtocols);
+            usersDBContext.ProtocolsHistory.RemoveRange(protocolHistory);
+            usersDBContext.Appointments.RemoveRange(appointments);
             usersDBContext.SaveChanges();
             return Json(new { operation = "success", data = "Deletion completed" });
         }
@@ -217,33 +248,49 @@ namespace TheLithiumManager.Controllers
         public JsonResult filterTable(string filters)
         {
             List<dynamic> selected = new List<dynamic>();
-            List<Protocol> getList = usersDBContext.Protocols.Where(x => x.LithiumDrug !=null && x.PatientID != null).ToList();
+            List<Protocol> getList = usersDBContext.Protocols.Where(x => x.LithiumDrug != null && x.PatientID != null).ToList();
             var patientRecords = usersDBContext.AllPatients.ToArray();
             for (int i = 0; i < getList.Count; i++)
             {
-                for (int j = 0; j < patientRecords.Length;  j++)
+                for (int j = 0; j < patientRecords.Length; j++)
                 {
-                    if (getList[i].PatientID == patientRecords[j].ID.ToString())
+                    if (getList[i].PatientID == patientRecords[j].PatientID)
                     {
                         selected.Add(patientRecords[j]);
                     }
                 }
-                
+
             }
-            if(filters == "All Patients")
+            if (filters == "All Patients")
             {
                 return Json(new { data = patientRecords }, JsonRequestBehavior.AllowGet);
             }
             return Json(new { data = selected }, JsonRequestBehavior.AllowGet);
         }
-        public static string ComputeSha256Hash(string rawData)
+        public static string ComputeSha256Hash(string name, DateTime dob, string email)
         {
-            using (var sha256 = SHA256.Create())
+            // Combine all input variables into a single string with a delimiter
+            string combinedInput = $"{name.ToLowerInvariant()}|{dob:yyyy-MM-dd}|{email.ToLowerInvariant()}";
+
+            // Use SHA256 to create the hash
+            using (SHA256 sha256 = SHA256.Create())
             {
-                byte[] bytes = sha256.ComputeHash(Encoding.UTF8.GetBytes(rawData));
-                return BitConverter.ToString(bytes).Replace("-", "").ToLowerInvariant();
+                // Convert the combined string to a byte array
+                byte[] bytes = Encoding.UTF8.GetBytes(combinedInput);
+
+                // Compute the hash
+                byte[] hashBytes = sha256.ComputeHash(bytes);
+
+                // Convert the byte array to a hexadecimal string
+                StringBuilder builder = new StringBuilder();
+                foreach (byte b in hashBytes)
+                {
+                    builder.Append(b.ToString("x2")); // x2 formats as two lowercase hex digits
+                }
+
+                return builder.ToString();
             }
         }
+
     }
-       
 }
