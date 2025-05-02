@@ -75,7 +75,7 @@
         <div class="header">
             <div class="header-left">
                 <a href="~/Home/" class="logo">
-                    <img src="~/img/logo-login.png" alt="" style="margin:25px; margin-top:50px">
+                    <img src="~/img/logo-login.png" alt="" style="">
                 </a>
             </div>
             <a id="toggle_btn" href="javascript:void(0);"><img src="~/img/icons/bar-icon.svg" alt=""></a>
@@ -93,9 +93,6 @@
                 <li class="nav-item dropdown has-arrow user-profile-list">
                     <a href="#" class="dropdown-toggle nav-link user-link" data-bs-toggle="dropdown">
 
-                        <span class="user-img">
-                            <img src="~/img/user-06.jpg" alt="Admin">
-                        </span>
                         <div class="user-names">
                             <h5>@providerName </h5>
                             <span>Provider</span>
@@ -556,8 +553,6 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.7/vfs_fonts.js"></script>
     <script src="https://cdn.datatables.net/buttons/3.2.2/js/buttons.html5.min.js"></script>
     <script src="https://cdn.datatables.net/buttons/3.2.2/js/buttons.print.min.js"></script>
-    <script src="~/plugins/datatables/jquery.dataTables.min.js" type="47a48c74214ca0ca93f4afaf-text/javascript"></script>
-    <script src="~/plugins/datatables/datatables.min.js" type="47a48c74214ca0ca93f4afaf-text/javascript"></script>
 
     <!-- counterup JS -->
     <script src="~/Scripts/jquery.waypoints.js" type="47a48c74214ca0ca93f4afaf-text/javascript"></script>
@@ -573,8 +568,8 @@
     <!-- Custom JS -->
     <script src="~/Scripts/app.js" type="47a48c74214ca0ca93f4afaf-text/javascript"></script>
 
-    <!--<script src="~/Scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js"
-            data-cf-settings="47a48c74214ca0ca93f4afaf-|49" defer></script>-->
+    <script src="~/Scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js"
+            data-cf-settings="47a48c74214ca0ca93f4afaf-|49" defer></script>
 
     <script>
         $(document).ready(function () {
@@ -594,101 +589,7 @@
         });
     </script>    <!-- Custom Script -->
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/js/bootstrap.bundle.min.js"></script>
-
-
-    <!-- Custom Script -->
-
-    <script>
-        document.addEventListener("DOMContentLoaded", function () {
-            const tips = [
-                {
-                    title: "LiM Tip 1",
-                    content: "Using extended release Lithium is preferred over regular release. It allows for a more steady serum level and is better tolerated."
-                },
-                {
-                    title: "LiM Tip 2",
-                    content: "To limit GI distress, have your patient take Lithium with a high carb/high fat snack."
-                },
-                {
-                    title: "LiM Tip 3",
-                    content: "Dosing Lithium ER once daily, at bedtime allows for lesser renal impact, increased compliance and trough levels that are more reflective of serum concentration levels."
-                },
-                {
-                    title: "LiM Tip 4",
-                    content: "Lithium ER can safely be started at 150mg to 300mg at bedtime, and titrated up weekly or every 2 weeks till serum target is attained, based on diagnosis."
-                },
-                {
-                    title: "LiM Tip 5",
-                    content: "Have your patients get Lithium Levels done in the morning, to obtain a true 12 hour trough, if it is dosed at bedtime."
-                },
-                {
-                    title: "LiM Tip 6",
-                    content: "Track renal function in Lithium patients using calculated GFR (Cockcroft -Gault), not creatinine levels."
-                }
-            ];
-
-            let currentTipIndex = 0;
-
-            const popoverTrigger = document.getElementById('popover-trigger');
-            const popover = new bootstrap.Popover(popoverTrigger, {
-                trigger: 'manual',
-                html: true,
-                content: getPopoverContent(tips[currentTipIndex]),
-                title: tips[currentTipIndex].title,
-            });
-
-            // Show the first popover on page load
-            popover.show();
-
-            // Function to generate popover content with a Next button
-            function getPopoverContent(tip) {
-                return `
-                                                            <div>
-                                                                <p>${tip.content}</p>
-                                                                <div class="text-end mt-2">
-                                                                    <a href="javascript:void(0);" id="close-popover" class="btn btn-sm btn-secondary">Close</a>
-                                                                    <a href="javascript:void(0);" id="next-btn" class="btn btn-sm btn-primary">Next</a>
-                                                                </div>
-                                                            </div>
-                                                        `;
-            }
-
-            // Add close functionality
-            document.body.addEventListener('click', (event) => {
-                if (event.target.id === 'close-popover') {
-                    popover.hide();
-                }
-            });
-
-
-
-            // Function to handle next button click
-            function addNextButtonListener() {
-
-                const nextButton = document.getElementById('next-btn');
-                if (nextButton) {
-
-
-                    nextButton.addEventListener('click', function () {
-                        if (currentTipIndex < tips.length - 1) {
-                            alert(currentTipIndex);
-                            currentTipIndex++;
-                            popover.setContent(getPopoverContent(tips[currentTipIndex]));
-                            popover.setTitle(tips[currentTipIndex].title);
-                            popover.show(); // Re-show the popover after updating
-                            addNextButtonListener(); // Re-attach the event listener
-                        } else {
-                            popover.hide(); // Hide popover when the last tip is reached
-                        }
-                    });
-                }
-            }
-
-            // Initial call to add event listener to the first popover's "Next" button
-            addNextButtonListener();
-        });
-    </script>
+    
     <script>
        
     $("#sync").click(function () {
