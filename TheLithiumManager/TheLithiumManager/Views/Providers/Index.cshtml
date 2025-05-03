@@ -4,6 +4,8 @@
     Layout = "~/Views/Shared/_Layout.cshtml";
 }
 
+<script src="~/Scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js"
+        data-cf-settings="47a48c74214ca0ca93f4afaf-|49" defer></script>
 
 <!-- Page Header -->
 <div class="page-header">
@@ -76,22 +78,22 @@
                         <tbody class="tb-body-txt">
                             @foreach (var data in Model)
                             {
-                            <tr>
-                                <td>@data.FirstName</td>
-                                <td>@data.LastName</td>
-                                <td>@data.Email</td>
-                                <td>@data.Phone</td>
-                                <td>@data.Speciality</td>
-                                <td>@data.Professional_Indication</td>
-                                <td>@data.UserType</td>
-                                <td></td>
-                                <td>
-                                    <a href="#" class="btn" data-bs-toggle="modal" data-bs-target="#edit-patient-modal" onclick="EditProviders('@data.FirstName','@data.LastName','@data.Email','@data.Phone','@data.Speciality','@data.ID','@data.Professional_Indication','@data.UserType')">
-                                        <i class="feather-edit"></i>
-                                    </a>
-                                    <a href="#" class="btn" id="confirm-text"><i class="feather-trash"></i></a>
-                                </td>
-                            </tr>
+                                <tr>
+                                    <td>@data.FirstName</td>
+                                    <td>@data.LastName</td>
+                                    <td>@data.Email</td>
+                                    <td>@data.Phone</td>
+                                    <td>@data.Speciality</td>
+                                    <td>@data.Professional_Indication</td>
+                                    <td>@data.UserType</td>
+                                    <td></td>
+                                    <td>
+                                        <a href="#" class="btn" data-bs-toggle="modal" data-bs-target="#edit-patient-modal" onclick="EditProviders('@data.FirstName','@data.LastName','@data.Email','@data.Phone','@data.Speciality','@data.ID','@data.Professional_Indication','@data.UserType')">
+                                            <i class="feather-edit"></i>
+                                        </a>
+                                        <a href="#" class="btn" id="confirm-text"><i class="feather-trash"></i></a>
+                                    </td>
+                                </tr>
                             }
 
 
@@ -306,7 +308,7 @@
                                             <label class="col-md-3 col-form-label">User Type</label>
                                             <div class="col-md-9">
                                                 <div class="form-check form-check-inline">
-                                                    <input class="form-check-input" type="radio" name="roles" id="provider" value="provider" >
+                                                    <input class="form-check-input" type="radio" name="roles" id="provider" value="provider">
                                                     <label class="form-check-label" for="provider">
                                                         I am a provider
                                                     </label>
@@ -387,7 +389,7 @@
 </div><!-- /.modal -->
 <script>
 
-    function EditProviders(firstName, lastName, Email, Phone, Speciality, providersID,designation,rolez) {
+    function EditProviders(firstName, lastName, Email, Phone, Speciality, providersID, designation, rolez) {
         $("#firstName_edit").val(firstName);
         $("#lastName_edit").val(lastName);
         $("#Email_edit").val(Email);
@@ -430,7 +432,7 @@
     })
 
     $("#submitBTN_edit").click(function () {
-        
+
         var formData = {
             FirstName: $("#firstName_edit").val(),
             LastName: $("#lastName_edit").val(),
@@ -459,5 +461,5 @@
             }
         });
     })
-    
+
 </script>

@@ -5,6 +5,10 @@
     var list = TempData["PatientRecords"];
 }
 
+
+<script src="~/Scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js"
+        data-cf-settings="47a48c74214ca0ca93f4afaf-|49" defer></script>
+
 <!-- Page Header -->
 <div class="page-header">
     <div class="row">
@@ -78,7 +82,7 @@
                 <!-- /Table Header -->
                 <div class="table-responsive">
 
-                   
+
                 </div>
 
             </div>
@@ -110,14 +114,14 @@
                                         <div class="col-12 col-md-6 col-xl-6">
                                             <div class="input-block local-forms">
                                                 <label>First Name <span class="login-danger">*</span></label>
-                                                <input class="form-control" type="text" placeholder="" id="Add_FirstName"/>
+                                                <input class="form-control" type="text" placeholder="" id="Add_FirstName" />
                                                 <span class="profile-views feather-user"></span>
                                             </div>
                                         </div>
                                         <div class="col-12 col-md-6 col-xl-6">
                                             <div class="input-block local-forms">
                                                 <label>Last Name <span class="login-danger">*</span></label>
-                                                <input class="form-control" type="text" placeholder="" id="Add_LastName"/>
+                                                <input class="form-control" type="text" placeholder="" id="Add_LastName" />
                                                 <span class="profile-views feather-user"></span>
                                             </div>
                                         </div>
@@ -138,21 +142,21 @@
                                         <div class="col-12 col-md-6 col-xl-6">
                                             <div class="input-block local-forms">
                                                 <label>Phone Number <span class="login-danger">*</span></label>
-                                                <input class="form-control" type="text" placeholder="" id="Add_Phone"/>
+                                                <input class="form-control" type="text" placeholder="" id="Add_Phone" />
                                                 <span class="profile-views feather-phone"></span>
                                             </div>
                                         </div>
                                         <div class="col-12 col-md-6 col-xl-6">
                                             <div class="input-block local-forms">
                                                 <label>Email <span class="login-danger">*</span></label>
-                                                <input class="form-control" type="email" placeholder="" id="Add_Email"/>
+                                                <input class="form-control" type="email" placeholder="" id="Add_Email" />
                                                 <span class="profile-views feather-mail"></span>
                                             </div>
                                         </div>
                                         <div class="col-12 col-md-6 col-xl-6">
                                             <div class="input-block local-forms">
                                                 <label>Date Of Birth <span class="login-danger">*</span></label>
-                                                <input class=" form-control date-of-birth" type="date" placeholder="" id="Add_DoB"/>
+                                                <input class=" form-control date-of-birth" type="date" placeholder="" id="Add_DoB" />
                                             </div>
                                         </div>
                                         <div class="col-12 col-md-6 col-xl-6">
@@ -204,12 +208,10 @@
                                         </div>
                                         <div class="col-6">
                                             <div class="doctor-submit text-end">
-                                                <button 
-                                                        class="btn btn-primary submit-form me-2" onclick="addData()">
+                                                <button class="btn btn-primary submit-form me-2" onclick="addData()">
                                                     Submit
                                                 </button>
-                                                <button 
-                                                        class="btn btn-primary cancel-form">
+                                                <button class="btn btn-primary cancel-form">
                                                     Cancel
                                                 </button>
                                             </div>
@@ -365,12 +367,10 @@
                                         </div>
                                         <div class="col-6">
                                             <div class="doctor-submit text-end">
-                                                <button 
-                                                        class="btn btn-primary submit-form me-2" onclick="editData()">
+                                                <button class="btn btn-primary submit-form me-2" onclick="editData()">
                                                     Submit
                                                 </button>
-                                                <button
-                                                        class="btn btn-primary cancel-form" >
+                                                <button class="btn btn-primary cancel-form">
                                                     Cancel
                                                 </button>
                                             </div>
@@ -495,7 +495,7 @@
     });
 
     function editModal(data) {
-        
+
         $.ajax({
             type: "POST",
             url: "/Patients/getPatient",
@@ -503,7 +503,7 @@
             contentType: "application/json; charset=utf-8",
             dataType: "json",
             success: function (response) {
-                
+
                 var ageRange = response.Age >= 0 && response.Age < 22 ? 'Pediatric' : response.Age >= 22 && response.Age < 66 ? 'Adult' : response.Age >= 66 && response.Age < 101 ? 'Geriatric' : ''
                 $("#FName").val(response.FirstName);
                 $("#LastName").val(response.LastName);
@@ -526,7 +526,7 @@
 
     function editData(data) {
         event.preventDefault(); // Prevent default form submission
-       
+
         var formData = {
             PatientID: $("#PId").val(),
             FirstName: $("#FName").val(),
@@ -597,7 +597,7 @@
     }
 
 
-    function getAppointments(patientID){
+    function getAppointments(patientID) {
         $.ajax({
             type: "POST",
             url: "/Maintenance/GetAppointments",
@@ -611,7 +611,7 @@
                 } else {
                     alert("Error: user has no appointment set");
                     $("#appoinments").html("---");
-                    $("#appoinmentsTitle").html("---"); 
+                    $("#appoinmentsTitle").html("---");
                 }
             },
             error: function (xhr) {
@@ -642,7 +642,7 @@
                 }
             })
         }
-        
+
     }
 
 </script>
