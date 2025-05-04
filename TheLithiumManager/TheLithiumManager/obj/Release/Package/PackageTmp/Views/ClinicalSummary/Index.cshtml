@@ -1,0 +1,333 @@
+﻿@model TheLithiumManager.Models.ClinicalSummary
+@{
+    ViewBag.Title = "Clinical Summary | The Lithium Manager";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+
+<!-- Page Header -->
+<div class="page-header">
+    <div class="row">
+        <div class="col-sm-12">
+
+            <div style="float: left;">
+                <h2>Clinical Summary </a></h2>
+            </div>
+            <div style="float: right;">
+                <a href="#" class="btn btn-primary btn-lg add-pluss ms-2" data-bs-toggle="modal"
+                   data-bs-target="#edit-allergy-modal">
+                    Update Details <i class="feather-plus"></i>
+                </a>
+            </div>
+            <div style="float: right;">
+                <select class="form-control select-patient" id="patientLists">
+                    <option> Select Patient</option>
+                    @foreach (var data in Model.getPatient)
+                    {
+                        <option value="@($"{data.ID}")">@($"{data.FirstName} {data.LastName}")</option>
+
+                    }
+                </select>
+            </div>
+        </div>
+    </div>
+
+</div>
+<!-- /Page Header -->
+
+<div class="row">
+    <div class="col-sm-12">
+        <div class="row">
+            <div class="col-lg-4">
+                <div class="doctor-personals-grp">
+                    <div class="card">
+                        <div class="card-body">
+                            <div class="tab-content-set">
+                                <ul class="nav">
+                                    <li>
+                                        <a href="#" class="active">Patient Details</a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="about-me-list">
+                                <ul class="list-space">
+                                    <li>
+                                        <h4>Patient Name</h4>
+                                        <span style="font-size:18px; color:black" id="patientName">--</span>
+                                    </li>
+                                    <li>
+                                        <h4>Age</h4>
+                                        <span style="font-size:18px; color:black" id="Age">--</span>
+                                    </li>
+                                    <li>
+                                        <h4>Diagnosis</h4>
+                                        <span style="font-size:18px; color:black" id="Diagnosis"> --</span>
+                                    </li>
+                                    <li>
+                                        <h4>Allergies</h4>
+                                        <span style="font-size:18px; color:black" id="Allergies">--</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="doctor-personals-grp">
+                    <div class="card">
+                        <div class="card-body">
+                            <div class="tab-content-set">
+                                <ul class="nav">
+                                    <li>
+                                        <a href="#" class="active">
+                                            Medication Details
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="about-me-list">
+                                <ul class="list-space">
+                                    <li>
+                                        <h4>Current Lithium Dose</h4>
+                                        <span style="font-size:18px; color:black" id="LithiumDose">--</span>
+                                    </li>
+                                    <li>
+                                        <h4>Current Lithium Level</h4>
+                                        <span style="font-size:18px; color:black" id="LithiumLevel">--</span>
+                                    </li>
+                                    <li>
+                                        <h4>Last Drawn</h4>
+                                        <span style="font-size:18px; color:black" id="LastDrawn">--</span>
+                                    </li>
+                                    <li>
+                                        <h4>Target Lithium Range</h4>
+                                        <span style="font-size:18px; color:black" id="TargetLithiumRange">--</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="doctor-personals-grp">
+                    <div class="card">
+                        <div class="card-body">
+                            <div class="tab-content-set">
+                                <ul class="nav">
+                                    <li>
+                                        <a href="#" class="active">
+                                            Lab Results
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="about-me-list">
+                                <ul class="list-space">
+                                    <li>
+                                        <h4>Current TSH Level</h4>
+                                        <span style="font-size:18px; color:black" id="TSHLevel">--</span>
+                                    </li>
+                                    <li>
+                                        <h4>Last Drawn TSH</h4>
+                                        <span style="font-size:18px; color:black" id="TSHDate">--</span>
+                                    </li>
+                                    <li>
+                                        <h4>Current GFR</h4>
+                                        <span style="font-size:18px; color:black" id="GFR">--</span>
+                                    </li>
+                                    <li>
+                                        <h4>Last Draw GFR</h4>
+                                        <span style="font-size:18px; color:black" id="DrawGFR">--</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+    <div class="doctor-personals-grp">
+        <div class="card">
+            <div class="card-body">
+                <div class="tab-content-set">
+                    <ul class="nav">
+                        <li>
+                            <a href="#" class="active">
+                                Potential Drug Interactions
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="about-me-list">
+                    <p id="Interactions">
+
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+            <div class="col-lg-6">
+                <div class="doctor-personals-grp">
+                    <div class="card">
+                        <div class="card-body">
+                            <div class="tab-content-set">
+                                <ul class="nav">
+                                    <li>
+                                        <a href="#" class="active">Provider Comments</a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="hello-park">
+                                <p id="providersComments">
+
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="edit-allergy-modal" tabindex="-1" role="dialog" aria-labelledby="myLargeModalLabel"
+     aria-hidden="true">
+    <div class="modal-dialog modal-md">
+        <div class="modal-content" style="background-color:#B3C5F3">
+            <div class="modal-header">
+                <h4 class="modal-title" id="myLargeModalLabel">
+                    <i class="feather-user-plus"></i> Update Patient
+                    Allergies
+                </h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+
+            <div class="modal-body">
+                <div class="row">
+                    <div class="col-sm-12">
+                        <div class="card">
+                            <div class="card-body">
+                                <form>
+                                    <div class="row">
+                                        <div class="col-12">
+                                            <div class="form-heading">
+                                                <h4>Update Details</h4>
+                                            </div>
+                                        </div>
+                                        <div class="col-12 col-md-12 col-xl-12">
+                                            <div class="input-block local-forms">
+                                                <label>Allergies <span class="login-danger">*</span></label>
+                                                <input class="form-control" type="hidden" placeholder="" id="PIDs" />
+                                                <input class="form-control" type="text" placeholder="" id="Allergy" />
+                                                <span class="profile-views feather-droplet"></span>
+                                            </div>
+                                        </div>
+                                        <div class="col-12">
+                                            <div class="doctor-submit text-end">
+                                                <button class="btn btn-primary submit-form me-2" onclick="addAllergy()">
+                                                    Submit
+                                                </button>
+                                                <button class="btn btn-primary cancel-form">
+                                                    Cancel
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div><!-- /.modal-content -->
+    </div><!-- /.modal-dialog -->
+</div><!-- /.modal -->
+
+<script>
+    $('#patientLists').change(function () {
+        var val = $(this).val();
+
+
+        $.ajax({
+            type: "POST",
+            url: "/ClinicalSummary/getPatientProtocol",
+            data: JSON.stringify({ ID: val }),
+            contentType: "application/json; charset=utf-8",
+            dataType: "json",
+            success: function (response) {
+                if (response.operations == "success") {
+                    var patientData = response.patient_Data;
+                    var protocol = response.protocol_Data;
+                    var indicators = protocol.Potential_Drug_Indication != undefined ? JSON.parse(protocol.Potential_Drug_Indication) : "";
+                    $("#patientName").html(patientData.FirstName + " " + patientData.LastName);
+                    $("#Age").html(patientData.Age);
+                    $("#Diagnosis").html(protocol.PatientDiagnosis);
+                    $("#Allergies").html(protocol.Allergies);
+                    $("#LithiumDose").html(protocol.LithiumDose);
+                    $("#LithiumLevel").html(protocol.LithiumLevel);
+                    $("#LastDrawn").html(protocol.TSHDate);
+                    $("#TargetLithiumRange").html(protocol.TargetLithiumRange);
+                    $("#TSHLevel").html(protocol.TSHLevel);
+                    $("#TSHDate").html(protocol.TSHDate);
+                    $("#GFR").html(protocol.GFRLevel);
+                    $("#DrawGFR").html(protocol.GFRDate);
+                    $("#providersComments").html(protocol.ProviderComments);
+                    $("#PIDs").val(patientData.ID)
+                    $("#Interactions").html(indicators.join(","));
+                    
+                } else {
+                    alert(response.data)
+                    $("#patientName").html("--");
+                    $("#Age").html("--");
+                    $("#Diagnosis").html("--");
+                    $("#Allergies").html("--");
+                    $("#LithiumDose").html("--");
+                    $("#LithiumLevel").html("--");
+                    $("#LastDrawn").html("--");
+                    $("#TargetLithiumRange").html("--");
+                    $("#TSHLevel").html("--");
+                    $("#TSHDate").html("--");
+                    $("#GFR").html("--");
+                    $("#DrawGFR").html("--");
+                    $("#providersComments").html("--");
+                    $("#Interactions").html("--");
+                }
+            },
+            error: function (xhr) {
+                console.log(xhr.responseText);
+            }
+        });
+    })
+
+    function addAllergy() {
+        event.preventDefault(); // Prevent default form submission
+
+        var formData = {
+            Allergies: $("#Allergy").val(),
+            PID: $("#PIDs").val()
+        };
+
+        $.ajax({
+            type: "POST",
+            url: "/ClinicalSummary/AddAllergy", // Make sure this matches your controller route
+            data: formData,
+
+            success: function (response) {
+                if (response.success) {
+                    $("#patientModal").modal("hide"); // Close modal after success
+                    location.reload(); // Refresh the table (or update dynamically)
+                } else {
+                    alert("Error: " + response.message);
+                }
+            },
+            error: function (xhr) {
+                console.log(xhr.responseText); // Log error for debugging
+            }
+        });
+    }
+</script>
