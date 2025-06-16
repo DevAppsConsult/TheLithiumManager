@@ -1,0 +1,48 @@
+﻿@{
+    ViewBag.Title = "Connect Key | The Lithium Manager";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+
+<!-- Page Header -->
+<div class="page-header">
+    <div class="row">
+        <div class="col-sm-12">
+            <div style="float: left;">
+                <h2><i class="feather-lock"></i> Connect Key </a></h2>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- /Page Header -->
+<!-- /Page Header -->
+<div class="row">
+    <div class="col-sm-12">
+
+        <div style="margin-top:50px; align-items:center">
+
+                <div class="col-sm-8">
+                    <h3>Select Health Record To Connect To</h3>
+                    <select class="form-control select">
+                        <option>Tebra</option>
+                        <option>Epic</option>
+                        <option>Athena</option>
+                    </select>
+                </div>
+            
+                <div class="col-sm-8" style="margin-top:20px;">
+                    <h3>Enter Your Api Key</h3>
+                    <input class="form-control" type="text" placeholder="">
+                </div>
+
+                <div class="col-sm-8" style="margin-top:20px;">
+                    <div class="doctor-submit text-end">
+                        <button type="submit"
+                                class="btn btn-primary btn-block btn-lg submit-form me-2">
+                            Connect and Sync
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+</div>

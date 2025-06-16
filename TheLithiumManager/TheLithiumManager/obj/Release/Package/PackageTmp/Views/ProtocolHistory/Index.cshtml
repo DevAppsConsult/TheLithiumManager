@@ -1,0 +1,159 @@
+﻿@{
+    ViewBag.Title = "Protocol History | The Lithium Manager";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<script src="~/Scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js"
+        data-cf-settings="47a48c74214ca0ca93f4afaf-|49" defer></script>
+
+<!-- Page Header -->
+<div class="page-header">
+    <div class="row">
+        <div class="col-sm-8 col-4">
+            <ul class="breadcrumb">
+                <li class="breadcrumb-item active">Protocol History</li>
+            </ul>
+        </div>
+        <div class="col-sm-4 col-8 text-end m-b-30">
+            <input type="hidden" value="@Model.PatientID" id="pIDs" />
+            <select class="form-control select-patient" id="patientLists">
+                <option> Select Patient</option>
+                @foreach (var data in Model.Patients)
+                {
+                    <option value="@($"{data.PatientID + "," +data.FirstName + " " +data.LastName+","+data.Email}")">@($"{data.FirstName} {data.LastName}")</option>
+
+                }
+            </select>
+        </div>
+    </div>
+
+</div>
+<!-- /Page Header -->
+<!-- /Page Header -->
+<div class="row">
+    <div class="col-sm-12">
+
+        <div class="card card-table show-entire">
+            <div class="card-body">
+
+                <!-- Table Header -->
+                <div class="page-table-header mb-2">
+                    <div class="row align-items-center">
+                        <div class="col">
+                            <div class="doctor-table-blk">
+                                <h3>Patient Protocol History</h3>
+                                <div class="doctor-search-blk">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- /Table Header -->
+                <div class="table-responsive">
+                    <table id="mainTables" class="display nowrap">
+                        <thead>
+                            <tr>
+                                <th>Provider</th>
+                                <th>PatientName</th>
+                                <th>Target Lithium Range</th>
+                                <th>Frequency Blood Draws</th>
+                                <th>Lithium Drug</th>
+                                <th>Lithium Dose</th>
+                                <th>Dosing Freq</th>
+                                <th>Lithium Level</th>
+                                <th>Lithium Level Date</th>
+                                <th>GFR Level</th>
+                                <th>GFR Date</th>
+                                <th>TSH Level</th>
+                                <th>TSH Date</th>
+                                <th>TSH Target Range</th>
+                                <th>Patient Diagnosis</th>
+                                <th>Frequency Blood Draws_TSH</th>
+                                <th>Frequency Blood Draws_GFR</th>
+                            </tr>
+                        </thead>
+                        <tbody class="" id="tBody"></tbody>
+                    </table>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+<!--  Modal content for adding providers -->
+<script>
+    $(document).ready(function () {
+        var table = $('#mainTables').DataTable({
+            dom:
+                "<'row'<'col-sm-12'B>>" +
+                "<'row'<'col-sm-12'tr>>" +
+                "<'row'<'col-sm-4'i><'col-sm-4'p>>",
+            buttons: ['copy', 'csv', 'excel', 'pdf', 'print'],
+            pageLength: 10,
+            lengthMenu: [5, 10, 25, 50, 100],
+            responsive: true,
+            columns: [
+                { data: "Provider" },
+                { data: "PatientName" },
+                { data: "TargetLithiumRange" },
+                { data: "FrequencyBloodDraws" },
+                { data: "LithiumDrug" },
+                { data: "LithiumDose" },
+                { data: "DosingFreq" },
+                { data: "LithiumLevel" },
+                { data: "LithiumLevelDate" },
+                { data: "GFRLevel" },
+                { data: "GFRDate" },
+                { data: "TSHLevel" },
+                { data: "TSHDate" },
+                { data: "TSHTargetRange" },
+                { data: "PatientDiagnosis" },
+                { data: "FrequencyBloodDraws_TSH" },
+                { data: "FrequencyBloodDraws_GFR" }
+            ]
+        });
+        $('#patientLists').change(function () {
+            var val = $(this).val();
+            var pData = val.split(",")
+
+            $.ajax({
+                type: "POST",
+                url: "/ProtocolHistory/GetProtocols",
+                data: JSON.stringify({ id: pData[0] }),
+                contentType: "application/json; charset=utf-8",
+                dataType: "json",
+                success: function (response) {
+                    console.log(response);
+                    let tempData = [];
+                    for (var i = 0; i < response.data.length; i++) {
+                        tempData.push({
+                            "Provider": response.data[i].Provider,
+                            "PatientName": response.data[i].PatientName,
+                            "TargetLithiumRange": response.data[i].TargetLithiumRange,
+                            "FrequencyBloodDraws": response.data[i].FrequencyBloodDraws,
+                            "LithiumDrug": response.data[i].LithiumDrug,
+                            "LithiumDose": response.data[i].LithiumDose,
+                            "DosingFreq": response.data[i].DosingFreq,
+                            "LithiumLevel": response.data[i].LithiumLevel,
+                            "LithiumLevelDate": response.data[i].LithiumLevelDate,
+                            "GFRLevel": response.data[i].GFRLevel,
+                            "GFRDate": response.data[i].GFRDate,
+                            "TSHLevel": response.data[i].TSHLevel,
+                            "TSHDate": response.data[i].TSHDate,
+                            "TSHTargetRange": response.data[i].TSHTargetRange,
+                            "PatientDiagnosis": response.data[i].PatientDiagnosis,
+                            "FrequencyBloodDraws_TSH": response.data[i].FrequencyBloodDraws_TSH,
+                            "FrequencyBloodDraws_GFR": response.data[i].FrequencyBloodDraws_GFR
+                        })
+                    }
+                    table.clear().rows.add(tempData).draw();
+
+                },
+                error: function (xhr) {
+                    console.log(xhr.responseText);
+                }
+            });
+        })
+    });
+
+</script>

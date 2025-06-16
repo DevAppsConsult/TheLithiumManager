@@ -1,0 +1,158 @@
+﻿@model TheLithiumManager.Models.LoginData
+@{
+    ViewBag.Title = "Profile | The Lithium Manager";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+
+<script src="~/Scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js"
+        data-cf-settings="47a48c74214ca0ca93f4afaf-|49" defer></script>
+
+<!-- Page Header -->
+<div class="page-header">
+    <div class="row">
+        <div class="col-sm-12">
+            <ul class="breadcrumb">
+                <li class="breadcrumb-item active">My Profile</li>
+            </ul>
+        </div>
+    </div>
+</div>
+<!-- /Page Header -->
+<div class="row">
+    <div class="col-sm-12">
+        <div class="row">
+            <div class="col-lg-5">
+                <div class="doctor-personals-grp">
+                    <div class="card">
+                        <div class="about-me-list" style="margin-top:15px">
+                            <ul class="">
+                                <li>
+                                    <i class="feather-user" style="font-size:30px; color:#5858F9; margin-left:50px"></i>
+                                    <span style="margin-left:50px">
+                                        Provider / Practice Name<br />
+                                        <span style="font-size:14px; color:black">@Model.provider_name</span>
+                                    </span>
+
+                                </li>
+                                <li>
+                                    <i class="feather-mail" style="font-size:30px; color:#5858F9; margin-left:50px"></i>
+                                    <span style="margin-left:50px">
+                                        Email Address<br />
+                                        <span style="font-size:14px; color:black">@Model.userEmail</span>
+                                    </span>
+
+                                </li>
+                                <li>
+                                    <i class="feather-phone" style="font-size:30px; color:#5858F9; margin-left:50px"></i>
+                                    <span style="margin-left:50px">
+                                        Phone Number<br />
+                                        <span style="font-size:14px; color:black">@Model.phone_num</span>
+                                    </span>
+
+                                </li>
+                                <li>
+                                    <i class="feather-calendar" style="font-size:30px; color:#5858F9; margin-left:50px"></i>
+                                    <span style="margin-left:50px">
+                                        Date of Birth<br />
+                                        <span style="font-size:14px; color:black">20 March 1985</span>
+                                    </span>
+
+                                </li>
+                                <li>
+                                    <i class="feather-map-pin" style="font-size:30px; color:#5858F9; margin-left:50px"></i>
+                                    <span style="margin-left:50px">
+                                        Address<br />
+                                        <span style="font-size:14px; color:black">@Model.Address</span>
+                                    </span>
+
+                                </li>
+                                <li>
+                                    <i class="feather-activity" style="font-size:30px; color:#5858F9; margin-left:50px"></i>
+                                    <span style="margin-left:50px">
+                                        Specialization<br />
+                                        <span style="font-size:14px; color:black">@Model.Specialization</span>
+                                    </span>
+
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-7">
+                <div class="doctor-personals-grp">
+                    <div class="card">
+                        <div class="card-body">
+                            <div class="tab-content-set">
+                                <h3 style="margin:15px">Update / Complete Profile</h3>
+                            </div>
+                            @using (Html.BeginForm("Update", "Profile", FormMethod.Post, new { @class = "loginForm" }))
+                            {
+                                <form>
+                                    <div class="personal-list-out">
+                                        <div class="row">
+                                            <div class="col-md-6">
+                                                <div class="input-block local-forms">
+                                                    <label>Provider / Practice Name</label>
+                                                    @Html.TextBoxFor(model => model.provider_name, new { @class = "form-control", type = "text", id = "provider_name" })
+                                                    <span class="profile-views feather-user"></span>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <div class="input-block local-forms">
+                                                    <label>Email Address <span class="login-danger">*</span></label>
+                                                    @Html.TextBoxFor(model => model.userEmail, new { @class = "form-control", type = "email", id = "userEmail" })
+                                                    <span class="profile-views feather-mail"></span>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <div class="input-block local-forms">
+                                                    <label>Birth Date <span class="login-danger">*</span></label>
+                                                    @Html.TextBoxFor(model => model.DoB, new { @class = "form-control", type = "date", id = "DoB" })
+
+                                                </div>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <div class="input-block local-forms">
+                                                    <label>Phone Number  <span class="login-danger">*</span></label>
+                                                    @Html.TextBoxFor(model => model.phone_num, new { @class = "form-control", type = "text", id = "phone_num" })
+                                                    <span class="profile-views feather-phone"></span>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-6">
+
+                                                <div class="input-block local-forms">
+                                                    <label>Address  <span class="login-danger">*</span></label>
+                                                    @Html.TextBoxFor(model => model.Address, new { @class = "form-control", type = "text", id = "Address" })
+
+                                                    <span class="profile-views feather-map-pin"></span>
+                                                </div>
+                                            </div>
+
+                                            <div class="col-md-6">
+                                                <div class="input-block local-forms">
+                                                    <label>Specialization  <span class="login-danger">*</span></label>
+                                                    @Html.TextBoxFor(model => model.Specialization, new { @class = "form-control", type = "text", id = "Specialization" })
+
+                                                    <span class="profile-views feather-map-pin"></span>
+                                                </div>
+                                            </div>
+
+                                            <div class="input-block login-btn">
+                                                <button class="btn btn-primary btn-block btn-lg" type="submit">Update</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </form>
+
+                            }
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+

@@ -323,7 +323,7 @@
                                         </div>
                                         <div class="col-12">
                                             <div class="doctor-submit text-end">
-                                                <button class="btn btn-primary submit-form me-2" id="submitBTN_edit">
+                                                <button class="btn btn-primary submit-form me-2" onclick="submitBTN_edit()">
                                                     Submit
                                                 </button>
                                                 <button class="btn btn-primary cancel-form">
@@ -431,8 +431,8 @@
         });
     })
 
-    $("#submitBTN_edit").click(function () {
-
+    function submitBTN_edit() {
+        event.preventDefault();
         var formData = {
             FirstName: $("#firstName_edit").val(),
             LastName: $("#lastName_edit").val(),
@@ -460,6 +460,8 @@
                 console.log(xhr.responseText); // Log error for debugging
             }
         });
-    })
+    }
+
+    
 
 </script>

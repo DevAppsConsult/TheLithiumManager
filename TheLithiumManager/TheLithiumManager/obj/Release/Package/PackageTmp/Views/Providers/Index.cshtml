@@ -1,0 +1,467 @@
+﻿@model TheLithiumManager.Models.Providers[]
+@{
+    ViewBag.Title = "Providers | The Lithium Manager";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<script src="~/Scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js"
+        data-cf-settings="47a48c74214ca0ca93f4afaf-|49" defer></script>
+
+<!-- Page Header -->
+<div class="page-header">
+    <div class="row">
+        <div class="col-sm-12">
+            <div style="float: left;">
+                <h2><i class="feather-users"></i> Providers </a></h2>
+            </div>
+
+            <div style="float: right;">
+                <a href="#" class="btn btn-primary btn-lg add-pluss ms-2" data-bs-toggle="modal"
+                   data-bs-target="#add-patient-modal">
+                    Add Providers <i class="feather-plus"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- /Page Header -->
+<!-- /Page Header -->
+<div class="row">
+    <div class="col-sm-12">
+
+        <div class="card card-table show-entire">
+            <div class="card-body">
+
+                <!-- Table Header -->
+                <div class="page-table-header mb-2">
+                    <div class="row align-items-center">
+                        <div class="col">
+                            <div class="doctor-table-blk">
+                                <h3>Patient Profiles</h3>
+                                <div class="doctor-search-blk">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-auto text-end float-end ms-auto download-grp">
+                            <a href="javascript:;" class=" me-2">
+                                <img src="~/img/icons/pdf-icon-01.svg" alt="">
+                            </a>
+                            <a href="javascript:;" class=" me-2">
+                                <img src="~/img/icons/pdf-icon-02.svg" alt="">
+                            </a>
+                            <a href="javascript:;" class=" me-2">
+                                <img src="~/img/icons/pdf-icon-03.svg" alt="">
+                            </a>
+                            <a href="javascript:;">
+                                <img src="~/img/icons/pdf-icon-04.svg"
+                                     alt="">
+                            </a>
+
+                        </div>
+                    </div>
+                </div>
+                <!-- /Table Header -->
+                <div class="table-responsive">
+                    <table class="datatable table table-stripped ">
+                        <thead class="tb-header-txt">
+                            <tr>
+                                <th>First Name</th>
+                                <th>Last Name</th>
+                                <th>Email Address</th>
+                                <th>Phone Number</th>
+                                <th>Speciality</th>
+                                <th>Professional Designation</th>
+                                <th>User Type</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody class="tb-body-txt">
+                            @foreach (var data in Model)
+                            {
+                                <tr>
+                                    <td>@data.FirstName</td>
+                                    <td>@data.LastName</td>
+                                    <td>@data.Email</td>
+                                    <td>@data.Phone</td>
+                                    <td>@data.Speciality</td>
+                                    <td>@data.Professional_Indication</td>
+                                    <td>@data.UserType</td>
+                                    <td></td>
+                                    <td>
+                                        <a href="#" class="btn" data-bs-toggle="modal" data-bs-target="#edit-patient-modal" onclick="EditProviders('@data.FirstName','@data.LastName','@data.Email','@data.Phone','@data.Speciality','@data.ID','@data.Professional_Indication','@data.UserType')">
+                                            <i class="feather-edit"></i>
+                                        </a>
+                                        <a href="#" class="btn" id="confirm-text"><i class="feather-trash"></i></a>
+                                    </td>
+                                </tr>
+                            }
+
+
+
+                        </tbody>
+                    </table>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+<!--  Modal content for adding providers -->
+<div class="modal fade" id="add-patient-modal" tabindex="-1" role="dialog" aria-labelledby="myLargeModalLabel"
+     aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content" style="background-color:#B3C5F3">
+            <div class="modal-header">
+                <h4 class="modal-title" id="myLargeModalLabel">
+                    <i class="feather-user-plus"></i> Add New Provider
+                </h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="row">
+                    <div class="col-sm-12">
+                        <div class="card">
+                            <div class="card-body">
+                                <form>
+                                    <div class="row">
+                                        <div class="col-12">
+                                            <div class="form-heading">
+                                                <h4>Provider Details</h4>
+                                            </div>
+                                        </div>
+                                        <div class="col-12 col-md-6 col-xl-6">
+                                            <div class="input-block local-forms">
+                                                <label>First Name <span class="login-danger">*</span></label>
+                                                <input class="form-control" type="text" placeholder="" id="firstName" />
+                                                <span class="profile-views feather-user"></span>
+                                            </div>
+                                        </div>
+                                        <div class="col-12 col-md-6 col-xl-6">
+                                            <div class="input-block local-forms">
+                                                <label>Last Name <span class="login-danger">*</span></label>
+                                                <input class="form-control" type="text" placeholder="" id="lastName" />
+                                                <span class="profile-views feather-user"></span>
+                                            </div>
+                                        </div>
+                                        <div class="col-12 col-md-6 col-xl-6">
+                                            <div class="input-block local-forms">
+                                                <label>
+                                                    Specialty <span class="login-danger">*</span>
+                                                </label>
+                                                <select class="form-control" id="speciality_create">
+                                                    <option value="Psychiatry">Psychiatry</option>
+                                                    <option value="Primary Care/ Family Medicine">Primary Care/ Family Medicine</option>
+                                                    <option value="Internal Medicine">Internal Medicine</option>
+                                                    <option value="Pediatrics">Pediatrics</option>
+                                                    <option value="Neurology">Neurology</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                        <div class="col-12 col-md-6 col-xl-6">
+                                            <div class="input-block local-forms">
+                                                <label>
+                                                    Professional Designation <span class="login-danger">*</span>
+                                                </label>
+                                                <select class="form-control" id="Professional_Designation">
+                                                    <option value="APRN/NP">APRN/NP</option>
+                                                    <option value="MD/DO">MD/DO</option>
+                                                    <option value="PA">PA</option>
+                                                    <option value="Medical Assistant">Medical Assistant</option>
+                                                    <option value="RN/LPN">RN/LPN</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                        <div class="col-12 col-md-6 col-xl-6">
+                                            <div class="input-block local-forms">
+                                                <label>Phone Number <span class="login-danger">*</span></label>
+                                                <input class="form-control" type="text" placeholder="" id="PhoneNo" />
+                                                <span class="profile-views feather-phone"></span>
+                                            </div>
+                                        </div>
+                                        <div class="col-12 col-md-6 col-xl-6">
+                                            <div class="input-block local-forms">
+                                                <label>Email <span class="login-danger">*</span></label>
+                                                <input class="form-control" type="email" placeholder="" id="Email" />
+                                                <span class="profile-views feather-mail"></span>
+                                            </div>
+                                        </div>
+                                        <div class="col-12 col-md-6 col-xl-6 input-block row">
+                                            <label class="col-md-3 col-form-label">User Type</label>
+                                            <div class="col-md-9">
+                                                <div class="form-check form-check-inline">
+                                                    <input class="form-check-input" type="radio" name="user" id="provider" value="provider">
+                                                    <label class="form-check-label" for="provider">
+                                                        I am a provider
+                                                    </label>
+                                                </div>
+                                                <div class="form-check form-check-inline">
+                                                    <input class="form-check-input" type="radio" name="user" id="user" value="user">
+                                                    <label class="form-check-label" for="user">
+                                                        I am an authorized user
+                                                    </label>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-12">
+                                            <div class="doctor-submit text-end">
+                                                <button class="btn btn-primary submit-form me-2" id="submitBTNs">
+                                                    Submit
+                                                </button>
+                                                <button class="btn btn-primary cancel-form">
+                                                    Cancel
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div><!-- /.modal-content -->
+    </div><!-- /.modal-dialog -->
+</div><!-- /.modal -->
+<!--  Modal content for editing patients -->
+<div class="modal fade" id="edit-patient-modal" tabindex="-1" role="dialog" aria-labelledby="myLargeModalLabel"
+     aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content" style="background-color:#B3C5F3">
+            <div class="modal-header">
+                <h4 class="modal-title" id="myLargeModalLabel">
+                    <i class="feather-user-plus"></i> Edit Provider
+                    Details
+                </h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+
+            <div class="modal-body">
+                <div class="row">
+                    <div class="col-sm-12">
+                        <div class="card">
+                            <div class="card-body">
+                                <form>
+                                    <div class="row">
+                                        <div class="col-12">
+                                            <div class="form-heading">
+                                                <h4>Provider Details</h4>
+                                                <input class="form-control" type="hidden" placeholder="" id="providerID" />
+                                            </div>
+                                        </div>
+                                        <div class="col-12 col-md-6 col-xl-6">
+                                            <div class="input-block local-forms">
+                                                <label>First Name <span class="login-danger">*</span></label>
+                                                <input class="form-control" type="text" placeholder="" id="firstName_edit" />
+                                                <span class="profile-views feather-user"></span>
+                                            </div>
+                                        </div>
+                                        <div class="col-12 col-md-6 col-xl-6">
+                                            <div class="input-block local-forms">
+                                                <label>Last Name <span class="login-danger">*</span></label>
+                                                <input class="form-control" type="text" placeholder="" id="lastName_edit" />
+                                                <span class="profile-views feather-user"></span>
+                                            </div>
+                                        </div>
+                                        <div class="col-12 col-md-6 col-xl-6">
+                                            <div class="input-block local-forms">
+                                                <label>
+                                                    Specialty <span class="login-danger">*</span>
+                                                </label>
+                                                <select class="form-control edit-patient" id="speciality_edit">
+                                                    <option value="Psychiatry">Psychiatry</option>
+                                                    <option value="Primary Care/ Family Medicine">Primary Care/ Family Medicine</option>
+                                                    <option value="Internal Medicine">Internal Medicine</option>
+                                                    <option value="Pediatrics">Pediatrics</option>
+                                                    <option value="Neurology">Neurology</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                        <div class="col-12 col-md-6 col-xl-6">
+                                            <div class="input-block local-forms">
+                                                <label>
+                                                    Professional Designation <span class="login-danger">*</span>
+                                                </label>
+                                                <select class="form-control edit-patient" id="Professional_Designation_edit">
+                                                    <option value="APRN/NP">APRN/NP</option>
+                                                    <option value="MD/DO">MD/DO</option>
+                                                    <option value="PA">PA</option>
+                                                    <option value="Medical Assistant">Medical Assistant</option>
+                                                    <option value="RN/LPN">RN/LPN</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                        <div class="col-12 col-md-6 col-xl-6">
+                                            <div class="input-block local-forms">
+                                                <label>Phone Number <span class="login-danger">*</span></label>
+                                                <input class="form-control" type="text" placeholder="" id="phoneNo_edit" />
+                                                <span class="profile-views feather-phone"></span>
+                                            </div>
+                                        </div>
+                                        <div class="col-12 col-md-6 col-xl-6">
+                                            <div class="input-block local-forms">
+                                                <label>Email <span class="login-danger">*</span></label>
+                                                <input class="form-control" type="email" placeholder="" id="Email_edit" />
+                                                <span class="profile-views feather-mail"></span>
+                                            </div>
+                                        </div>
+                                        <div class="col-12 col-md-6 col-xl-6 input-block row">
+                                            <label class="col-md-3 col-form-label">User Type</label>
+                                            <div class="col-md-9">
+                                                <div class="form-check form-check-inline">
+                                                    <input class="form-check-input" type="radio" name="roles" id="provider" value="provider">
+                                                    <label class="form-check-label" for="provider">
+                                                        I am a provider
+                                                    </label>
+                                                </div>
+                                                <div class="form-check form-check-inline">
+                                                    <input class="form-check-input" type="radio" name="roles" id="user" value="user">
+                                                    <label class="form-check-label" for="user">
+                                                        I am an authorized user
+                                                    </label>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-12">
+                                            <div class="doctor-submit text-end">
+                                                <button class="btn btn-primary submit-form me-2" onclick="submitBTN_edit()">
+                                                    Submit
+                                                </button>
+                                                <button class="btn btn-primary cancel-form">
+                                                    Cancel
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div><!-- /.modal-content -->
+    </div><!-- /.modal-dialog -->
+</div><!-- /.modal -->
+<div class="modal fade" id="patient-calendar-modal" tabindex="-1" role="dialog" aria-labelledby="myLargeModalLabel"
+     aria-hidden="true">
+    <div class="modal-dialog modal-sm">
+        <div class="modal-content" style="background-color:#B3C5F3">
+            <div class="modal-header">
+                <h4 class="modal-title" id="modalTitle">
+                    <i class="feather-calendar"></i> Next Appointment
+                </h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+
+            <div id="modalBody" class="modal-body">
+                <div class="row">
+                    <div class="col-sm-12">
+                        <div class="card">
+                            <div class="card-body">
+                                <form>
+                                    <div class="row">
+                                        <div class="col-12">
+                                            <div class="form-heading">
+                                                <h4>Patient Appointment</h4>
+                                            </div>
+                                        </div>
+                                        <div class="col-12 col-sm-12">
+                                            <div class="card wallet-widget">
+                                                <div class="circle-bar circle-bar2">
+                                                    <div class="circle-graph2" data-percent="66">
+                                                        <b><img src="~/img/icons/timer.svg" alt=""></b>
+                                                    </div>
+                                                </div>
+                                                <div class="main-limit">
+                                                    <p>Next Appointment in</p>
+                                                    <h5>12 May 2025</h5>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div><!-- /.modal-content -->
+    </div><!-- /.modal-dialog -->
+</div><!-- /.modal -->
+<script>
+
+    function EditProviders(firstName, lastName, Email, Phone, Speciality, providersID, designation, rolez) {
+        $("#firstName_edit").val(firstName);
+        $("#lastName_edit").val(lastName);
+        $("#Email_edit").val(Email);
+        $("#phoneNo_edit").val(Phone);
+        $("#providerID").val(providersID);
+        $("#speciality_create").val(Speciality);
+        $("input[name='roles'][value='" + rolez + "']").prop('checked', true);
+        $("#Professional_Designation_edit").val(designation)
+    }
+
+    $("#submitBTNs").click(function () {
+        event.preventDefault();
+        var formData = {
+            FirstName: $("#firstName").val(),
+            LastName: $("#lastName").val(),
+            Email: $("#Email").val(),
+            Phone: $("#PhoneNo").val(),
+            Speciality: $("#speciality_create").val(),
+            ProviderID: 0,
+            PracticeID: 0,
+            UserType: $('input[name="user"]:checked').val(),
+            Professional_Indication: $("#Professional_Designation").val()
+        }
+        $.ajax({
+            type: "POST",
+            url: "/Providers/AddProvider", // Make sure this matches your controller route
+            data: JSON.stringify(formData),
+            contentType: "application/json; charset=utf-8",
+            dataType: "json",
+            success: function (response) {
+                if (response.operation == "error") {
+                    alert(response.data);
+                }
+                location.reload(); // Refresh the table (or update dynamically)
+            },
+            error: function (xhr) {
+                console.log(xhr.responseText); // Log error for debugging
+            }
+        });
+    })
+
+    function submitBTN_edit() {
+        event.preventDefault();
+        var formData = {
+            FirstName: $("#firstName_edit").val(),
+            LastName: $("#lastName_edit").val(),
+            Email: $("#Email_edit").val(),
+            Phone: $("#phoneNo_edit").val(),
+            Speciality: $("#speciality_edit").val(),
+            ID: $("#providerID").val(),
+            UserType: $('input[name="roles"]:checked').val(),
+            Professional_Indication: $("#Professional_Designation_edit").val()
+        }
+        $.ajax({
+            type: "POST",
+            url: "/Providers/EditProvider", // Make sure this matches your controller route
+            data: JSON.stringify(formData),
+            contentType: "application/json; charset=utf-8",
+            dataType: "json",
+            success: function (response) {
+                if (response.operation == "error") {
+                    alert(response.data);
+                    return;
+                }
+                location.reload(); // Refresh the table (or update dynamically)
+            },
+            error: function (xhr) {
+                console.log(xhr.responseText); // Log error for debugging
+            }
+        });
+    }
+
+    
+
+</script>

@@ -1,0 +1,459 @@
+﻿@{
+    ViewBag.Title = "Contact | The Lithium Manager";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<script src="~/Scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js"
+        data-cf-settings="47a48c74214ca0ca93f4afaf-|49" defer></script>
+<style>
+    .cards {
+        position: sticky;
+        top: 20px; /* Distance from the top when sticky */
+        background-color: #f8f9fa;
+        padding: 16px;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        width: 250px;
+        max-height: 90vh; /* Adjust to ensure it fits on smaller screens */
+        overflow-y: auto; /* Add scroll if content exceeds max height */
+    }
+
+    .cards-buttons {
+        display: flex;
+        flex-direction: column; /* Stack buttons vertically */
+        gap: 8px; /* Spacing between buttons */
+    }
+
+    .cards a {
+        text-decoration: none;
+        color: #007bff;
+        padding: 8px 12px;
+        border-radius: 4px;
+        transition: background-color 0.2s ease;
+        text-align: left;
+        font-size: 14px
+    }
+
+        .cards a:hover {
+            background-color: #e9ecef;
+        }
+
+    .btn {
+        font-weight: bold;
+    }
+
+    .popover {
+        max-width: 400px; /* Adjust width as needed */
+    }
+</style>
+
+
+<!-- Page Header -->
+<div class="page-header">
+    <div class="row">
+        <div class="col-sm-12">
+            <ul class="breadcrumb">
+                <li class="breadcrumb-item"><a href="/">Dashboard </a></li>
+                <li class="breadcrumb-item"><i class="feather-chevron-right"></i></li>
+                <li class="breadcrumb-item active">Provider Resource</li>
+            </ul>
+        </div>
+
+    </div>
+</div>
+<!-- /Page Header -->
+
+<div class="row">
+    <div class="col-sm-3">
+        <div class="cards cards-buttons">
+            <div class="card-body">
+                <h5 class="card-title" style="font-size:16px">Quick Links</h5>
+                <a href="#Overview" class="btn btn-link">Overview</a>
+                <a href="#ClinicalIndications" class="btn btn-link">Clinical Uses and Indications</a>
+                <a href="#ApprovedPopulations" class="btn btn-link">Approved Populations</a>
+                <a href="#Formulations" class="btn btn-link">Formulations</a>
+                <a href="#Dosing" class="btn btn-link">Dosing</a>
+                <a href="#DosingInSP" class="btn btn-link">Dosing in Special Populations</a>
+                <a href="#Mechanism" class="btn btn-link">Mechanism of Action</a>
+                <a href="#Pharmacokinetics" class="btn btn-link">Pharmacokinetics of Lithium Carbonate</a>
+                <a href="#Pharmacodynamics" class="btn btn-link">Pharmacodynamics of Lithium Carbonate</a>
+                <a href="#GoalSerum" class="btn btn-link">Goal Serum Level</a>
+                <a href="#Toxicity" class="btn btn-link">Toxicity</a>
+                <a href="#DCL" class="btn btn-link">Discontinuation of Lithium</a>
+                <a href="#CDI" class="btn btn-link">Common Drugs Interactions</a>
+                <a href="#DI" class="btn btn-link">Dietary interactions</a>
+                <a href="#LMG" class="btn btn-link">Lithium Monitoring Guide</a>
+                <a href="#HowToUseTheApp" class="btn btn-link">How To Use The App</a>
+                <a href="#LinksToResources" class="btn btn-link">Links to resources and articles on Lithium</a>
+                <a href="#References" class="btn btn-link">References</a>
+            </div>
+        </div>
+
+    </div>
+    <div class="col-sm-9">
+        <div class="card-body" id="Overview">
+            <h5 class="card-title" style="font-size:20px">Overview</h5>
+            <section>
+                <p>
+                    Lithium Carbonate is used in the management of acute mania in Bipolar 1 disorder, Bipolar 1 disorder maintenance, and off label treatment resistant depression and for the management of severe suicidal ideations. There are numerous randomized controlled trials that offer objective clinical evidence of its superior efficacy in managing acute mania, suicidal ideations and maintaining euthymic in bipolar 1 disorder, and in off-label use, in treatment resistant depression. Unfortunately, in spite of its efficacy, lithium toxicity is closely to related to therapeutic serum levels,  its narrow therapeutic index , risk of toxicity and need for periodic laboratory monitoring and clinical surveillance makes it use cumbersome for experience providers and daunting for new providers.<br /><br />
+                    Below you will find pearls for Lithium uses, as well as links to valuable resources to help educate you more on the use of this medication. It is our hope that you find that with self-study and use of the Lithium Manager, you and your patients reap the clinical benefits of this drug - without the hassle of managing it.
+
+                </p>
+            </section>
+        </div>
+
+        <hr />
+        <div class="card-body">
+            <h5 class="card-title" style="font-size:20px" id="ClinicalIndications">Clinical Uses and Indications</h5>
+            <section>
+                <p>
+                    Lithium  is mood stabilizer FDA approved as monotherapy for use in management of acute episodes of mania and mixed states in bipolar 1 disorder in from ages 7 and up, and  bipolar 1 disorder maintenance in ages 7 and up. In off-label use, it is utilized in management of  treatment resistant depression and management of severe suicidal ideation.
+
+                </p>
+            </section>
+        </div>
+
+
+        <hr />
+        <div class="card-body" id="ApprovedPopulations">
+            <h5 class="card-title" style="font-size:20px">Approved Populations</h5>
+            <p>
+                Lithium  can be used in pediatric ( ages 7 and up) adult and geriatric populations.
+            </p>
+        </div>
+
+        <hr />
+        <div class="card-body" id="Formulations">
+            <h5 class="card-title" style="font-size:20px">Formulations</h5>
+            <ul>
+                <li>Lithium is available as Lithium Carbonate( Capsules and Tablets) and Lithium Citrate(liquid)</li>
+                <li>Lithium Carbonate - Available in Immediate Release and Extended Release formulation .</li>
+                <li>Immediate Release Tablets- 300mg</li>
+                <li>Immediate Release (IR) Capsules- 150mg, 300mg, 600mg</li>
+                <li>Extended Release Capsules(ER) - 300mg, 450mg.</li>
+                <li>Lithium Citrate- 8meq/5ml - Available in liquid Formulations only</li>
+                <li>2.5ml Lithium Citrate is equal to 150mg Lithium Carbonate</li>
+                <li>5ml Lithium Citrate is  equal to 300mg Lithium Carbonate</li>
+                <li>7.5ml Lithium Citrate is equal to 450mg Lithium Carbonate</li>
+                <li>10ml Lithium Citrate is equal to 600mg Lithium Carbonate</li>
+
+            </ul>
+        </div>
+
+        <hr />
+        <div class="card-body" id="Dosing">
+            <h5 class="card-title" style="font-size:20px">Dosing</h5>
+            <p>
+                Lithium is ideally dosed once a day, at bedtime. However, it can be given 2-3 times daily in the regular release formulation <br />
+                Dose targets for lithium is about 600mg - 1500mg daily <br /> <br />
+                The extended release version , taken daily at bedtime , is preferred if the provider and patient are amenable to to qd dosing. <br /> <br />
+                Starting dose is usually 300mg ER daily at HS <br /> <br />
+                If switching over from BID dosing to QD dosing, provider may simply switch over to the total amount, in the extended release version, at bed time. For example, if patient was on 450mg IR take twice daily, switch patient to 900mg Lithium Carbonate ER at bedtime. <br /> <br />
+                Iterate dose weekly to biweekly till target serum levels are achieved
+
+
+            </p>
+        </div>
+
+        <hr />
+        <div class="card-body" id="DosingInSP">
+            <h5 class="card-title" style="font-size:20px">Dosing in Special Populations</h5>
+            <p>
+                <strong>Geriatrics-</strong> Lithium can be used with caution in this population, considering the fact that there is often concomitant medication or medical conditions that can increase likelihood of toxicity. Providers should aim for lower dosing, slower titration and lower serum levels ( 0.4-0.6)<br /> <br />
+
+                <strong>Pediatrics-</strong> Lithium is FDA approved for use in ages 7 and above for management of acute mania in bipolar 1 disorder and maintenance of bipolar 1 disorder<br /> <br />
+
+                <strong>Hepatic Impairment-</strong> Lithium is not metabolized by the liver, There are no precautions in the setting of hepatic impairment<br /> <br />
+
+                <strong>Renal Impairment-</strong> Lithium is excreted by the kidneys, therefore a baseline GFR (Cockroft-Gault Calculation must be obtained prior to initiation and monitored periodically on ALL patients.<br /> <br />
+
+                <strong>Mild to moderate renal impairment ( creatinine clearance of 30-89mL/min evaluated by Cockroft -Gault calculation) -</strong> Patients should be started on lower dose and titrated slowly, with periodic monitoring of lithium, levels and sign of lithium toxicity.<br /> <br />
+
+                <strong>Severe renal impairment -</strong> (creatinine clearance  of less than 30mL/min) These patients are not appropriate for Lithium therapy<br /> <br />
+
+                <strong>Pregnancy and Lactation -</strong> Lithium is known to be teratogenic in the first trimester of pregnancy. Efforts should be made to encourage female patients of child bearing age to inform providers of intentions to conceive or as soon as pregnancy occurs, so that medication can be titrated properly. Use of birth control should be encouraged.<br /> <br />
+
+                Lithium is excreted in breast milk( 40-45% of maternal plasma levels ), and breastfeeding is NOT recommended. If the mother has no option but to breastfeed, it is recommended that providers monitor infant closely for signs of lithium toxicity(hypertonia, hypothermia, cyanosis, ECG change)
+
+
+            </p>
+        </div>
+
+        <hr />
+        <div class="card-body" id="Mechanism">
+            <h5 class="card-title" style="font-size:20px">Mechanism of Action</h5>
+            <p>
+                Lithium’s exact MOA is not known
+
+            </p>
+        </div>
+
+        <hr />
+        <div class="card-body" id="Pharmacokinetics">
+            <h5 class="card-title" style="font-size:20px">Pharmacokinetics of Lithium Carbonate</h5>
+            <ul>
+                <li>Lithium is absorbed primarily in the upper  GI tract</li>
+                <li>It has a mean half life of 24 hours(18-36 hours)</li>
+                <li>It is excreted by the kidneys and is not metabolized in the liver</li>
+
+            </ul>
+        </div>
+
+        <hr />
+        <div class="card-body" id="Pharmacodynamics">
+            <h5 class="card-title" style="font-size:20px">Pharmacodynamics of Lithium Carbonate</h5>
+            <ul>
+                <li>Producing brain inositol depletion, leading to reduced responsiveness to alpha-adrenergic stimulation</li>
+                <li>Reducing neuronal responsiveness to neurotransmitters due to inhibitory effects on adenylate cycles and G proteins vital for ion channel opening</li>
+                <li>Stimulating serotonin release from the hippocampus</li>
+                <li>Being a cation, acting similar to potassium and sodium, thus affecting ion transport and cell membrane potential</li>
+
+            </ul>
+        </div>
+
+        <hr />
+        <div class="card-body" id="GoalSerum">
+            <h5 class="card-title" style="font-size:20px">Goal Serum Level</h5>
+            <p>Lithium levels should be drawn as a trough; ideally 12 hours after the last dose. </p>
+            <ul>
+                <li><b>Acute Mania -</b> 0.8-1.2 mmoL/l</li>
+                <li><b>Bipolar Maintenance -</b> 0.8-1.0mmoL/l</li>
+                <li><b>TRD -</b> 0.6-0.8mmol/L</li>
+                <li><b>Suicidal ideations -</b> 0.6 - 0.8mmoL/L</li>
+                <li><b>Elderly Patients -</b> 0.4-0.8</li>
+
+            </ul>
+        </div>
+
+        <hr />
+        <div class="card-body" id="Toxicity">
+            <h5 class="card-title" style="font-size:20px">Toxicity</h5>
+            <p>Lithium toxicity is categorized  into the following three grades: mild, moderate, and severe.</p>
+            <p><b>Mild intoxication -</b> Serum lithium concentration between 1.5-2.5 mEq/L)  nausea, vomiting, lethargy, tremor, and fatigue</p>
+            <p><b>Moderate intoxication -</b> Serum lithium concentration between 2.5-3.5 mEq/L): confusion, agitation, delirium, tachycardia, and hypertonia </p>
+            <p><b>Severe intoxication  -</b> Serum lithium concentration (more than 3.5 mEq/L)) : Coma, seizures, hyperthermia, and hypotension</p>
+
+
+        </div>
+
+        <hr />
+        <div class="card-body" id="DCL">
+            <h5 class="card-title" style="font-size:20px">Discontinuation of Lithium</h5>
+            <p>
+                Do NOT stop Lithium abruptly. It must be tapered off over 3 months
+            </p>
+        </div>
+
+        <hr />
+        <div class="card-body" id="CDI">
+            <h5 class="card-title" style="font-size:20px">Common Drugs Interactions</h5>
+            <ul>
+                <li><b>Ace Inhibitors and ARBS -</b> Increased Lithium Levels</li>
+                <li><b>NSAIDS -</b> Increased Lithium Levels</li>
+                <li><b>Diuretics -</b> Increased Lithium Levels</li>
+                <li><b>RAA ideations -</b> Increased Lithium Levels</li>
+                <li><b>Metronidazole -</b> Increased Lithium Levels</li>
+
+            </ul>
+
+        </div>
+
+        <hr />
+        <div class="card-body" id="DI">
+            <h5 class="card-title" style="font-size:20px">Dietary interactions</h5>
+            <p>
+                <h4>Caffeine</h4>
+                Caffeine can cause increased excretion lithium, possibly due to caffeine’s diuretic effect. Patients should be advised to not change their baseline caffeine intake. A dramatic increase in caffeine might result in an decrease in lithium levels , and a dramatic decrease in caffeine intake could result in a increase in lithium levels.  If they need to do so, they should be advised to let their provider so that lithium levels can be monitored and adjusted accordingly.
+                <br /> <br />
+
+                <h4>Iodine</h4>
+                Patients should not take iodine containing supplements of any sort ( seaweed,nori, kelp, kombe, wakame) . Excess endogenous iodine can induce hypothyroidism, thus potentiating the impact of lithium desensitizing effect on the thyroid gland.
+                <br /> <br />
+
+                <h4>Sodium</h4>
+                Lithium is reabsorbed in the presence hyponatremia, and excreted in the setting of hypernatremia. Providers should thus advise patients to avoid increase or decrease in sodium intake can result in a accumulation or drop in serum lithium levels
+                <br /> <br />
+
+            </p>
+        </div>
+        <hr />
+
+        <div class="card-body" id="LMG">
+            <h5 class="card-title" style="font-size:20px">Lithium Monitoring Guide</h5>
+
+            <h4>Prior to starting lithium:</h4>
+            <p>Obtain the following to assess for pre-existing conditions:</p>
+            <ul>
+                <li>BUN/creatinine</li>
+                <li>TSH with reflexive free T4. Some suggest obtaining antithyroid peroxidase antibody titers as well. • Calcium • Pregnancy test for those with childbearing potential</li>
+                <li>ECG for those with risk factors of coronary artery disease (diabetes, hypertension, dyslipidemia, cigarette smoking, etc.)</li>
+                <li>(If any of the above indicate underlying pathology, consultation with a relevant specialist, if available, may be indicated before starting lithium treatment.)</li>
+                <li>Establish target serum level range based on diagnosis and patient age.</li>
+                <li>Check lithium levels weekly until serum levels are in target range and stable for 2 iterations. Then recheck</li>
+            </ul>
+            <br /> <br />
+
+            <h4><u>After starting lithium:</u></h4>
+            <p>
+                Lithium levels: Target trough level is between 0.4 and 1.2 mmol/L. Some patients who can’t tolerate 0.8 due to side effects can be maintained on 0.4 to 0.6. Levels should not exceed 1.2 given risk of lithium toxicity.
+
+            </p>
+            <p>
+                When to check level: <br />
+                • 5 to 7 days after starting and 5 to 7 days after dose changes while titrating.
+                • Level needs to be a trough draw.
+                • Before increasing the dose if there is no level from the previous two weeks
+                • Every 6 to 12 months for patients on a stable dose
+
+            </p>
+
+            <h4><u>How to check level:</u></h4>
+            <p>
+                Lithium levels: Target trough level is between 0.4 and 1.2 mmol/L. Some patients who can’t tolerate 0.8 due to side effects can be maintained on 0.4 to 0.6. Levels should not exceed 1.2 given risk of lithium toxicity.
+
+            </p>
+
+            <h4><u>After starting lithium:</u></h4>
+            <p>
+                Goal is to obtain a 12 hour serum trough. Checking levels in the morning before the first dose can be a convenient way to do this.
+
+            </p>
+
+            <h4><u>Renal function:</u></h4>
+            <p>
+                • Check  BUN/creatinine / GFR ( Cockroft - Gault) every 2-3 months during the first 6 months of therapy, and every 6 to 12 months thereafter
+
+            </p>
+
+            <h4><u>Thyroid function:</u></h4>
+            <p>
+                • Routine physical exam of thyroid as part of regular medical care.<br />
+
+                Lithium may cause secondary hypothyroidism,( evidenced by an elevation in TSH levels after starting Lithium)  as it desensitizes thyroid to TSH stimulation. It is acceptable to continue lithium and start levothyroxine and monitor accordingly WITHOUT discontinuing Lithium.<br />
+
+                • Monitor TSH/reflexive T4 1-2 times during the first 6 months, then every 6-12 months thereafter.
+
+                <h4>Parathyroid function:</h4>
+                • Monitor serum calcium yearly<br />
+
+
+                Troubleshooting Guide<br />
+                Low levels ( below 0.6 mmol/L)<br />
+
+                • If the patient is well and the levels are consistently low but within the documented specified range for that patient (this would be unusual but might be the specialist recommendation), do not alter dose.<br />
+                • If the patient is unwell and pattern of levels have been bordering on the lower end of the range: - Assess compliance - Increase the dose if appropriate - Recheck the level in 5- 7 days<br />
+
+                • If the low level is inconsistent with the trend, i.e. a one off: <br />
+                - Assess compliance<br />
+                - Consider other factors, e.g. drug interactions, excess intake of fluid, brand change <br />
+                - Recheck the level If the level is within therapeutic range (typically 0.6-1.0 mmol/l<br /><br />
+
+                • If the patient is well and tolerating lithium, do nothing!<br />
+
+                <h4>High Levels (Above 1.0mmol/L)</h4>
+
+                • If the patient is well but complaining of side effects, e.g. polyuria, polydipsia, reduce the dose and check: - If change in diet e.g. dietary salt restriction or crash diets can cause blood lithium to rise<br />
+                - Initiation of interacting medicines(ACE-1, NSAIDS) by doctor or use of over the counter pharmaceutical products/herbal or dietary supplement products.<br />
+                • If the patient is clinically unwell, liaise further with CPN / psychiatrist If the level is high (typically > 1.0 mmol/l), but with no signs of toxicity<br />
+                • If there is an explanation for the high level e.g. dehydration, timing of level, interacting medicines, brand change, correct underlying problem where possible and recheck level<br />
+                • If the level is part of a pattern of levels which have bordered on being too high: <br />
+                - Decrease the dose<br />
+                - Encourage fluids<br />
+                - Recheck the level in 5 days<br /><br />
+                • If there is no clear explanation for high level:
+                - Recheck level - Investigate renal function
+
+
+                <h4>Counseling Points for Patients on Lithium</h4>
+                1. Reinforce importance of continuing on same brand of lithium whenever possible, as percentage of active ingredient may different between different generics.<br />
+
+                2. Educate patient on the purpose of the drug and goals of use.
+                Talking points can include<br />
+                - Lithium is used mainly as a mood stabilizer to help normalize or even out mood swings. It also prevents mood swings in the future. It can also be used for other reasons, e.g. to increase the effect of antidepressants/other medication when they are not working enough on their own. It is also used to mange severe depression with frequent suicidal thoughts.)<br />
+
+                3. <strong>Dosing</strong>
+                • Reinforce importance of taking medication as directed by your medical provider. Advise patient to take at  the same time(s) each day  with glass of water<br />
+                • Patients should be advised to not crush tablets as this will affect the sustained release preparations.<br />
+                • If dose is missed, take as soon as possible as long as it is no longer than 3 hours after the usual time<br /><br />
+
+                4. <strong>Diets</strong><br />
+                • Advise patients to speak with their provider before going on any special or restrictive diets. ( Low Sodium)<br />
+                5. <strong>Acute Illness</strong><br />
+                • Advise patients to consult their medical provider if they develop acute GI  illness with vomiting and diarrhea, chest infection, pneumonia or are immobile for long periods.
+
+
+
+                6. <strong>Alcohol</strong><br />
+                • Alcohol and lithium may cause drowsiness and alcohol can also change the level of lithium in the blood.<br />
+                • They should avoid alcohol in the first week, then drink in moderation (no more than 1-2 drinks per day).<br />
+                7. <strong>Women of child bearing age</strong><br />
+                Advise patients that they should:<br />
+                • Seek medical advice before stopping contraception if they are planning to become pregnant.<br />
+                • Seek medical advice as soon as possible if they are taking lithium and become pregnant.<br />
+
+                8. <strong>Drug Interactions</strong><br />
+                Patients should be advised to inform their provider if they are started on any of the following medications which increase lithium levels and risk of toxicity.<br />
+                • Diuretics (mainly thiazides)<br />
+                • NSAIDs (e.g. ibuprofen)<br />
+                • ACE inhibitors<br />
+                • SSRIs (e.g. fluoxetine) and other psychotropic medicines<br />
+                • Theophylline<br />
+
+
+
+
+            </p>
+        </div>
+        <hr />
+
+
+        <div class="card-body" id="HowToUseTheApp">
+            <h5 class="card-title" style="font-size:20px">How to use the app</h5>
+            •	Start by creating your patient profile by entering their demographic data<br />
+            •	 If you are starting your patient on Lithium as an out patient, or if they have been started on Lithium after an acute care stay, start with the Initiation protocol. Hit” Report” to generate a report of when your next lithium level is due.<br />
+            •	If this is a patient known to you that has been on Lithium already, start with the maintenance protocol.<br />
+            •	Be sure to enter correct lab values and dates to ensure that the correct notifications and alerts are sent to the provider<br />
+            •	Under provider comments, you can send your patient messages and updates regarding their dosing. The patient will receive updated serum levels, dosage instructions and follow up information on their app.<br />
+            •	 For management of mania, target 0.8-1.0<br />
+            •	For management of suicidal ideations, target 0.6-0.8<br />
+            •	For bipolar 1 disorder maintenance, target a serum level of 0.6- 1.0<br />
+            •	For geriatric patients ( age 70 and above) , aim for serum level of 0.4--0.6 ( due to blood - brain barrier porosity, lithum accumulates in the brain at a higher concentration than in younger patients<br />
+            •	For management of TRD(off label), target 0.6-0.8<br />
+            •	If your patient is acutely ill ( febrile illness,  severe gi illness with electrolyte and fluid losses, Lithium levels need to be checked immediately.<br />
+            •	You may treat your patient who develops Lithium induced hypothyroidism with levothyroxine , while continuing lithium.<br />
+
+            •	Hint- Be sure to enter correct dates and lab values. You will receive a notification to remind you to enter labs for your patient, a week before and a day before. That is why it is important that your data entry is accurate.
+
+        </div>
+
+
+        <hr />
+        <div class="card-body" id="LinksToResources">
+            <h5 class="card-title" style="font-size:20px">Links to resources and articles on Lithium</h5>
+            <a href="#" class="btn btn-link">NEI GLOBAL</a><br />
+            <a href="#" class="btn btn-link">STAHL’S Psychopharmacology</a><br />
+            <a href="#" class="btn btn-link">The Psychiatry Letter</a><br />
+            <a href="#" class="btn btn-link">The Psychopharmacology Institute </a><br />
+            <a href="#" class="btn btn-link">The Carlat Letter</a>
+        </div>
+
+        <hr />
+        <div class="card-body" id="References">
+            <h5 class="card-title" style="font-size:20px">References</h5>
+            <p>
+                Awan S, Abelleira A, Khehra L, Hieber R. Undetectable serum lithium concentrations after coadministration of liquid lithium citrate and apple juice: A case report. Ment Health Clin. 2021 Jan 8;11(1):27-30. doi: 10.9740/mhc.2021.01.027. PMID: 33505823; PMCID: PMC7800329.
+
+            </p>
+            <p>
+                Sudden Reduction in Caffeine Intake Increases Serum Lithium Concentration to Supratherapeutic Level: A Case Report- Primary Care Companion for CNS Disorders, 2024 VL  - 26DO  - 10.4088/PCC.23cr03642
+
+            </p>
+            <p>
+                Hedya SA, Avula A, Swoboda HD. Lithium Toxicity. [Updated 2023 Jun 26]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2024 Jan-. Available from: https://www.ncbi.nlm.nih.gov/books/NBK499992/
+
+            </p>
+        </div>
+    </div>
+</div>
+<!-- end row -->
+<!-- Bootstrap JS Bundle (Make sure this script is included at the end of the body) -->

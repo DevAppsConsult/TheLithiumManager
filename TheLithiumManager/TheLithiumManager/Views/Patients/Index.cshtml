@@ -600,7 +600,7 @@
     function getAppointments(patientID) {
         $.ajax({
             type: "POST",
-            url: "/Maintenance/GetAppointments",
+            url: "/Maintenance/GetPatientsAppointments",
             data: JSON.stringify({ "ID": patientID }),
             contentType: "application/json; charset=utf-8",
             dataType: "json",
