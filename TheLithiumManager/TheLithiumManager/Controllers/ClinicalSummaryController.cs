@@ -33,7 +33,7 @@ namespace TheLithiumManager.Controllers
         [HttpPost]
         public JsonResult getPatientProtocol(int ID)
         {
-            Patients patient = usersDBContext.AllPatients.Where(x => x.ID == ID).FirstOrDefault();
+            Patients patient = usersDBContext.AllPatients.Where(x => x.PatientID == ID.ToString()).FirstOrDefault();
             Protocol meds = usersDBContext.Protocols.Where(x => x.PatientID == patient.PatientID).FirstOrDefault();
 
 
