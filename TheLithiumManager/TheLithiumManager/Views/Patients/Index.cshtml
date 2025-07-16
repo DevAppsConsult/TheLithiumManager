@@ -600,7 +600,7 @@
     function getAppointments(patientID) {
         $.ajax({
             type: "POST",
-            url: "/Maintenance/GetPatientsAppointments",
+            url: "/Maintenance/GetAppointments",
             data: JSON.stringify({ "ID": patientID }),
             contentType: "application/json; charset=utf-8",
             dataType: "json",
@@ -609,7 +609,12 @@
                     $("#appoinments").html(response.data.AppointmentDates); // Close modal after success
                     $("#appoinmentsTitle").html(response.data.stickerName); // Close modal after success
                 } else {
-                    alert("Error: user has no appointment set");
+                    Swal.fire({
+                        title: "Appointment",
+                        text: "Error: user has no appointment set",
+                        icon: "error",
+                        allowOutsideClick: false
+                    });
                     $("#appoinments").html("---");
                     $("#appoinmentsTitle").html("---");
                 }
@@ -621,7 +626,22 @@
     }
 
     function deleteItem(IDs) {
-        if (confirm("Deleting this patient record will also delete related protocol details")) {
+        if (
+            Swal.fire({
+                title: 'Deleting this patient record will also delete related protocol details',
+                showDenyButton: true,
+                showCancelButton: true,
+                confirmButtonText: 'Yes',
+                denyButtonText: 'No',
+                allowOutsideClick: false,
+                customClass: {
+                    actions: 'my-actions',
+                    cancelButton: 'order-1 right-gap',
+                    confirmButton: 'order-2',
+                    denyButton: 'order-3',
+                },
+            }))
+        {
             $.ajax({
                 type: "POST",
                 url: "/Patients/Del",
@@ -630,10 +650,21 @@
                 dataType: "json",
                 success: function (response) {
                     if (response.operation) {
-                        alert(response.data); // Close modal after success
+                        Swal.fire({
+                            title: "Success",
+                            text: response.data,
+                            icon: "success",
+                            allowOutsideClick: false
+                        }); // Close modal after success
 
                     } else {
-                        alert(response.data);
+
+                        Swal.fire({
+                            title: "Error",
+                            text: response.data,
+                            icon: "error",
+                            allowOutsideClick: false
+                        });
                     }
                     location.reload(); // Refresh the table (or update dynamically)
                 },
