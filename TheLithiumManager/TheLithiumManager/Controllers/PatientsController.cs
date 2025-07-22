@@ -139,9 +139,13 @@ namespace TheLithiumManager.Controllers
                         usersDBContext.SaveChanges();
                         return Json(responseListsFin, JsonRequestBehavior.AllowGet);
                     }
+                    else
+                    {
+                        return Json(responseLists, JsonRequestBehavior.AllowGet);
+                    }
 
 
-                    // return Json(responseLists, JsonRequestBehavior.AllowGet);
+                    
 
                 }
             }

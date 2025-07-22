@@ -86,24 +86,28 @@
 
             <ul class="nav user-menu float-end">
                 <li class="nav-item dropdown d-none d-md-block">
+                    <a href="/Contact/" class="nav-link" title="Contact">
+                        <img src="~/img/icons/call-icon-02.svg" alt="">
+                    </a>
+                </li>
+                <li class="nav-item dropdown d-none d-md-block">
+                    <a  href="#" data-bs-toggle="modal" data-bs-target="#reset-password-modal" class="nav-link" title="reset password">
+                        <img src="~/img/icons/passkey-icon.png" alt="">
+                    </a>
+                </li>
+                <li class="nav-item dropdown d-none d-md-block">
                     <a href="javascript:void(0);" id="open_msg_box" class="hasnotifications nav-link">
                         <img src="~/img/icons/note-icon-01.svg" alt=""><span class="pulse"></span>
                     </a>
                 </li>
                 <li class="nav-item dropdown has-arrow user-profile-list">
-                    <a href="#" class="dropdown-toggle nav-link user-link" data-bs-toggle="dropdown">
+                    <a href="/Profile/"" class="nav-link user-link">
 
                         <div class="user-names">
                             <h5>@providerName </h5>
                             <span>Provider</span>
                         </div>
                     </a>
-                    <div class="dropdown-menu">
-                        <a class="dropdown-item" href="/Profile/">My Profile</a>
-                        <a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#reset-password-modal">Reset password</a>
-                        <a class="dropdown-item" href="/Contact/">Contact</a>
-                        <a class="dropdown-item" href="~/Authentication/">Logout</a>
-                    </div>
                 </li>
             </ul>
             <div class="dropdown mobile-user-menu float-end">
@@ -132,15 +136,7 @@
                             </a>
 
                         </li>
-                        <li class="@(Context.Request.Path == "/ClinicalSummary/"? "active":"")">
-                            <a href="/ClinicalSummary/">
-                                <span class="menu-side">
-                                    <img src="~/img/icons/profile-user.svg"
-                                         alt="">
-                                </span>
-                                <span>Clinical Summary </span>
-                            </a>
-                        </li>
+
                         <li class="@(Context.Request.Path == "/Patients/"? "active":"")">
                             <a href="/Patients/">
                                 <span class="menu-side">
@@ -153,17 +149,10 @@
                         <li class="@(Context.Request.Path == "/Initiation/"? "active":"")">
                             <a href="/Initiation/">
                                 <span class="menu-side"> <img src="~/img/icons/drug-svgrepo-com.svg" alt=""></span>
-                                <span> Initiation Protocol </span>
+                                <span> Patient Protocol </span>
                             </a>
                         </li>
-                        <li class="@(Context.Request.Path == "/Maintenance/"? "active":"")">
-                            <a href="/Maintenance/">
-                                <span class="menu-side">
-                                    <img src="~/img/icons/drug-injection-svgrepo-com.svg" alt="">
-                                </span>
-                                <span> Maintenance Protocol </span>
-                            </a>
-                        </li>
+
                         <li class="@(Context.Request.Path == "/ProtocolHistory/"? "active":"")">
                             <a href="/ProtocolHistory/">
                                 <span class="menu-side">
@@ -180,14 +169,7 @@
                                 </span> <span> Providers</span>
                             </a>
                         </li>
-                        <li class="@(Context.Request.Path == "/Calendar/"? "active":"")">
-                            <a href="/Calendar/Index?PID=0">
-                                <span class="menu-side">
-                                    <img src="~/img/icons/users-2-svgrepo-com.svg"
-                                         alt="">
-                                </span> <span> Calendar</span>
-                            </a>
-                        </li>
+
                         <li class="@(Context.Request.Path == "/ProvidersResource/"? "active":"")">
                             <a href="/ProvidersResource/">
                                 <span class="menu-side">
@@ -213,254 +195,6 @@
         <div class="page-wrapper">
             <div class="content">
                 @RenderBody()
-                <div class="notification-box">
-                    <div class="msg-sidebar notifications msg-noti">
-                        <div class="topnav-dropdown-header">
-                            <span>Messages</span>
-                        </div>
-                        <div class="drop-scroll msg-list-scroll" id="msg_list">
-                            <ul class="list-box">
-                                <li>
-                                    <a href="chat.html">
-                                        <div class="list-item">
-                                            <div class="list-left">
-                                                <span class="avatar">R</span>
-                                            </div>
-                                            <div class="list-body">
-                                                <span class="message-author">Richard Miles </span>
-                                                <span class="message-time">12:28 AM</span>
-                                                <div class="clearfix"></div>
-                                                <span class="message-content">
-                                                    Lorem ipsum dolor sit amet, consectetur
-                                                    adipiscing
-                                                </span>
-                                            </div>
-                                        </div>
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="chat.html">
-                                        <div class="list-item new-message">
-                                            <div class="list-left">
-                                                <span class="avatar">J</span>
-                                            </div>
-                                            <div class="list-body">
-                                                <span class="message-author">John Doe</span>
-                                                <span class="message-time">1 Aug</span>
-                                                <div class="clearfix"></div>
-                                                <span class="message-content">
-                                                    Lorem ipsum dolor sit amet, consectetur
-                                                    adipiscing
-                                                </span>
-                                            </div>
-                                        </div>
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="chat.html">
-                                        <div class="list-item">
-                                            <div class="list-left">
-                                                <span class="avatar">T</span>
-                                            </div>
-                                            <div class="list-body">
-                                                <span class="message-author"> Tarah Shropshire </span>
-                                                <span class="message-time">12:28 AM</span>
-                                                <div class="clearfix"></div>
-                                                <span class="message-content">
-                                                    Lorem ipsum dolor sit amet, consectetur
-                                                    adipiscing
-                                                </span>
-                                            </div>
-                                        </div>
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="chat.html">
-                                        <div class="list-item">
-                                            <div class="list-left">
-                                                <span class="avatar">M</span>
-                                            </div>
-                                            <div class="list-body">
-                                                <span class="message-author">Mike Litorus</span>
-                                                <span class="message-time">12:28 AM</span>
-                                                <div class="clearfix"></div>
-                                                <span class="message-content">
-                                                    Lorem ipsum dolor sit amet, consectetur
-                                                    adipiscing
-                                                </span>
-                                            </div>
-                                        </div>
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="chat.html">
-                                        <div class="list-item">
-                                            <div class="list-left">
-                                                <span class="avatar">C</span>
-                                            </div>
-                                            <div class="list-body">
-                                                <span class="message-author"> Catherine Manseau </span>
-                                                <span class="message-time">12:28 AM</span>
-                                                <div class="clearfix"></div>
-                                                <span class="message-content">
-                                                    Lorem ipsum dolor sit amet, consectetur
-                                                    adipiscing
-                                                </span>
-                                            </div>
-                                        </div>
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="chat.html">
-                                        <div class="list-item">
-                                            <div class="list-left">
-                                                <span class="avatar">D</span>
-                                            </div>
-                                            <div class="list-body">
-                                                <span class="message-author"> Domenic Houston </span>
-                                                <span class="message-time">12:28 AM</span>
-                                                <div class="clearfix"></div>
-                                                <span class="message-content">
-                                                    Lorem ipsum dolor sit amet, consectetur
-                                                    adipiscing
-                                                </span>
-                                            </div>
-                                        </div>
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="chat.html">
-                                        <div class="list-item">
-                                            <div class="list-left">
-                                                <span class="avatar">B</span>
-                                            </div>
-                                            <div class="list-body">
-                                                <span class="message-author"> Buster Wigton </span>
-                                                <span class="message-time">12:28 AM</span>
-                                                <div class="clearfix"></div>
-                                                <span class="message-content">
-                                                    Lorem ipsum dolor sit amet, consectetur
-                                                    adipiscing
-                                                </span>
-                                            </div>
-                                        </div>
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="chat.html">
-                                        <div class="list-item">
-                                            <div class="list-left">
-                                                <span class="avatar">R</span>
-                                            </div>
-                                            <div class="list-body">
-                                                <span class="message-author"> Rolland Webber </span>
-                                                <span class="message-time">12:28 AM</span>
-                                                <div class="clearfix"></div>
-                                                <span class="message-content">
-                                                    Lorem ipsum dolor sit amet, consectetur
-                                                    adipiscing
-                                                </span>
-                                            </div>
-                                        </div>
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="chat.html">
-                                        <div class="list-item">
-                                            <div class="list-left">
-                                                <span class="avatar">C</span>
-                                            </div>
-                                            <div class="list-body">
-                                                <span class="message-author"> Claire Mapes </span>
-                                                <span class="message-time">12:28 AM</span>
-                                                <div class="clearfix"></div>
-                                                <span class="message-content">
-                                                    Lorem ipsum dolor sit amet, consectetur
-                                                    adipiscing
-                                                </span>
-                                            </div>
-                                        </div>
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="chat.html">
-                                        <div class="list-item">
-                                            <div class="list-left">
-                                                <span class="avatar">M</span>
-                                            </div>
-                                            <div class="list-body">
-                                                <span class="message-author">Melita Faucher</span>
-                                                <span class="message-time">12:28 AM</span>
-                                                <div class="clearfix"></div>
-                                                <span class="message-content">
-                                                    Lorem ipsum dolor sit amet, consectetur
-                                                    adipiscing
-                                                </span>
-                                            </div>
-                                        </div>
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="chat.html">
-                                        <div class="list-item">
-                                            <div class="list-left">
-                                                <span class="avatar">J</span>
-                                            </div>
-                                            <div class="list-body">
-                                                <span class="message-author">Jeffery Lalor</span>
-                                                <span class="message-time">12:28 AM</span>
-                                                <div class="clearfix"></div>
-                                                <span class="message-content">
-                                                    Lorem ipsum dolor sit amet, consectetur
-                                                    adipiscing
-                                                </span>
-                                            </div>
-                                        </div>
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="chat.html">
-                                        <div class="list-item">
-                                            <div class="list-left">
-                                                <span class="avatar">L</span>
-                                            </div>
-                                            <div class="list-body">
-                                                <span class="message-author">Loren Gatlin</span>
-                                                <span class="message-time">12:28 AM</span>
-                                                <div class="clearfix"></div>
-                                                <span class="message-content">
-                                                    Lorem ipsum dolor sit amet, consectetur
-                                                    adipiscing
-                                                </span>
-                                            </div>
-                                        </div>
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="chat.html">
-                                        <div class="list-item">
-                                            <div class="list-left">
-                                                <span class="avatar">T</span>
-                                            </div>
-                                            <div class="list-body">
-                                                <span class="message-author">Tarah Shropshire</span>
-                                                <span class="message-time">12:28 AM</span>
-                                                <div class="clearfix"></div>
-                                                <span class="message-content">
-                                                    Lorem ipsum dolor sit amet, consectetur
-                                                    adipiscing
-                                                </span>
-                                            </div>
-                                        </div>
-                                    </a>
-                                </li>
-                            </ul>
-                        </div>
-                        <div class="topnav-dropdown-footer">
-                            <a href="chat.html">See all messages</a>
-                        </div>
-                    </div>
-                </div>
             </div>
 
         </div>
@@ -521,7 +255,7 @@
     </div><!-- /.modal -->
     <!-- jQuery -->
     <script src="~/Scripts/jquery-3.7.1.min.js" type="47a48c74214ca0ca93f4afaf-text/javascript"></script>
-
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.3/umd/popper.min.js" integrity="sha384-vFJXuSJphROIrBnz7yo7oB41mKfc8JzQZiCq4NCceLEaO4IHwicKwpJf9c9IpFgh" crossorigin="anonymous"></script>
     <!-- Bootstrap Core JS -->
     <script src="~/Scripts/bootstrap.bundle.min.js" type="47a48c74214ca0ca93f4afaf-text/javascript"></script>
@@ -596,45 +330,110 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/js/bootstrap.bundle.min.js"></script>
     <script>
 
-    $("#sync").click(function () {
-        alert("Data syncing started");
+        $("#sync").click(function () {
+            Swal.fire({
+                title: "Data syncing started",
+                text: "This Will Not take long :)",
+                showCancelButton: false,
+                showConfirmButton: false
+            });
         $.ajax({
             url: "@Url.Action("SyncPatients", "Patients")",
             type: "POST",
             data: { id: 1},
             dataType: 'json',
             cache: false,
-            error: function(XMLHttpRequest, textStatus, errorThrown)  {
+            error: function (XMLHttpRequest, textStatus, errorThrown) {
+                Swal.fire({
+                    title: "Data syncing failed",
+                    text: "Sorry, Kindly check connection",
+                    icon: "error",
+                    allowOutsideClick: false
+                });
                 alert("Error" + errorThrown)
+                //alert("Error" + errorThrown)
             },
             success: function(data){
                 //Do nothing
-                alert("Success: " + "Syncing completed " + data.length + " patients added");
-                location.reload()
+                Swal.fire({
+                    title: "success",
+                    text: "Syncing completed " + data.length + " patients added",
+                    icon: "success",
+                    allowOutsideClick: false
+                });
+                //alert("Success: " + "Syncing completed " + data.length + " patients added");
+                setTimeout(() => { location.reload() },5000)
             }
         });
     });
 
-     $("#deleteAll").click(function () {
-         //alert("ok");
-         if (confirm("Use this with caution!\nAll saved records will be deleted.")){
-             $.ajax({
-                 url: "/Patients/Del_All",
-                 type: "POST",
-                 dataType: 'json',
-                 cache: false,
-                 error: function (XMLHttpRequest, textStatus, errorThrown) {
-                     alert("Error" + errorThrown)
-                 },
-                 success: function (data) {
-                     //Do nothing
-                     alert("Success" + JSON.stringify(data))
-                     location.reload()
-                 }
-             });
-         }
+        $("#deleteAll").click(function () {
+            //alert("ok");
+            Swal.fire({
+                title: 'Use this with caution!',
+                text: "All saved records will be deleted",
+                icon: "warning",
+                showDenyButton: true,
+                showCancelButton: true,
+                confirmButtonText: 'Yes',
+                denyButtonText: 'No',
+                closeOnConfirm: false,
+                allowOutsideClick: false
+            }).then((result) => {
+                $.ajax({
+                    url: "/Patients/Del_All",
+                    type: "POST",
+                    dataType: 'json',
+                    cache: false,
+                    error: function (XMLHttpRequest, result, errorThrown) {
 
- });
+                        if (result.isDenied) {
+                            Swal.fire({
+                                title: "error",
+                                text: "Deletion failed " + errorThrown,
+                                icon: "error",
+                                allowOutsideClick: false
+                            });
+                        }
+
+                        //alert("Error" + errorThrown)
+                    },
+                    success: function (result) {
+                        //Do nothing
+                        if (result.isConfirmed) {
+                            Swal.fire({
+                                title: "success",
+                                text: "Deletion completed",
+                                icon: "success",
+                                allowOutsideClick: false
+                            });
+                        }
+
+
+                        //alert("Success" + JSON.stringify(data))
+                        location.reload()
+                    }
+                });
+                if (result.isConfirmed) {
+                    Swal.fire({
+                        title: "success",
+                        text: "Deletion completed",
+                        icon: "success",
+                        allowOutsideClick: false
+                    });
+                } else if (result.isDenied) {
+                    Swal.fire({
+                        title: "error",
+                        text: "Deletion failed ",
+                        icon: "error",
+                        allowOutsideClick: false
+                    });
+                }
+            })
+
+
+            //confirm("Use this with caution!\nAll saved records will be deleted.")
+        });
 
     </script>
 

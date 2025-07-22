@@ -34,35 +34,9 @@
         </div>
     </div>
 </div>
-<div class="card-box profile-header">
+<div class="profile-header" style="margin-top:50px">
     <div class="row">
-        <div class="col-md-12">
-            <div class="profile-view" style="margin-top:20px; margin-bottom:80px">
-                <div class="profile-basic">
-                    <div class="row">
-                        <div class="col-md-5">
-                            <div class="profile-info-left" style="margin-top:40px">
-                                <h1 class="user-name m-t-0 mb-0" id="P_Name">-----</h1>
-                                <h4 class="text-muted">----</h4>
-                            </div>
-                        </div>
-                        <div class="col-md-7">
-                            <div class="card wallet-widget">
-                                <div class="circle-bar circle-bar2">
-                                    <div class="circle-graph2" data-percent="66">
-                                        <b><img src="~/img/icons/timer.svg" width="70" height="70" alt=""></b>
-                                    </div>
-                                </div>
-                                <div class="main-limit">
-                                    <p id="appoinmentsTitle">--</p>
-                                    <p>Next Appointment on</p>
-                                    <h5 id="appoinments">---</h5>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+        <div class="card-box col-md-6">
 
             <div class="card-body">
                 @using (Html.BeginForm("EditProtocol", "Maintenance", FormMethod.Post, new { @class = "ProtocolForm" }))
@@ -287,7 +261,6 @@
         </div>
     </div>
 </div>
-    </div>
 
 <script>
     $("#submitBTN").prop("disabled", true);

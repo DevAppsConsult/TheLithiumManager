@@ -350,6 +350,7 @@
                     icon: "error",
                     allowOutsideClick: false
                 });
+                alert("Error" + errorThrown)
                 //alert("Error" + errorThrown)
             },
             success: function(data){
@@ -361,7 +362,7 @@
                     allowOutsideClick: false
                 });
                 //alert("Success: " + "Syncing completed " + data.length + " patients added");
-                location.reload()
+                setTimeout(() => { location.reload() },5000)
             }
         });
     });

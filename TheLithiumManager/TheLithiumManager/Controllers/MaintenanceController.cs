@@ -49,8 +49,8 @@ namespace TheLithiumManager.Controllers
         }
 
         [HttpPost]
-        public ActionResult GetAppointments(string ID) {
-            var user = usersDBContext.AllPatients.Where(x => x.PatientID == ID).FirstOrDefault();
+        public ActionResult GetAppointments(int ID) {
+            var user = usersDBContext.AllPatients.Where(x => x.ID == ID).FirstOrDefault();
             var userProtocol = usersDBContext.Appointments.Where(x=>x.PatientID == user.PatientID).ToArray();
             Appointments userAppointment;
             if (userProtocol != null) {
