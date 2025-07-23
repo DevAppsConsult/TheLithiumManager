@@ -183,7 +183,7 @@
                                                 <label class="gen-label">
                                                     Age<span class="login-danger">*</span>
                                                 </label>
-                                                <input class="form-control" type="number" placeholder="" id="Add_Age" />
+                                                <input class="form-control" type="number" placeholder="" id="Add_Age" disabled/>
                                             </div>
                                         </div>
                                         <div class="col-12 col-sm-12">
@@ -193,16 +193,21 @@
                                             </div>
                                         </div>
                                         <div class="col-6">
-                                            <div class="input-block local-top-form">
-                                                <label class="local-top">
-                                                    Avatar <span class="login-danger">*</span>
+                                            <div class="input-block select-gender">
+                                                <label class="gen-label">
+                                                    Protocol type<span class="login-danger">*</span>
                                                 </label>
-                                                <div class="settings-btn upload-files-avator">
-                                                    <input type="file" accept="image/*" name="image" id="file"
-                                                           onchange="if (!window.__cfRLUnblockHandlers) return false; loadFile(event)"
-                                                           class="hide-input"
-                                                           data-cf-modified-bb0b16c8e4c216c337be3d19-="">
-                                                    <label for="file" class="upload">Choose File</label>
+                                                <div class="form-check-inline">
+                                                    <label class="form-check-label">
+                                                        <input type="radio" name="gender"
+                                                               class="form-check-input" value="M">Maintenance
+                                                    </label>
+                                                </div>
+                                                <div class="form-check-inline">
+                                                    <label class="form-check-label">
+                                                        <input type="radio" name="gender" value="F"
+                                                               class="form-check-input">Initiation
+                                                    </label>
                                                 </div>
                                             </div>
                                         </div>
@@ -352,6 +357,7 @@
                                             </div>
                                         </div>
                                         <div class="col-6">
+                                            
                                             <div class="input-block local-top-form">
                                                 <label class="local-top">
                                                     Avatar <span class="login-danger">*</span>
@@ -600,7 +606,7 @@
     function getAppointments(patientID) {
         $.ajax({
             type: "POST",
-            url: "/Maintenance/GetPatientsAppointments",
+            url: "/Maintenance/GetAppointments",
             data: JSON.stringify({ "ID": patientID }),
             contentType: "application/json; charset=utf-8",
             dataType: "json",

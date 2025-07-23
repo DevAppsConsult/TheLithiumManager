@@ -8,7 +8,7 @@ using TheLithiumManager.Models;
 
 namespace TheLithiumManager.Controllers
 {
-    public class InitiationController : Controller
+    public class PatientProtocolController : Controller
     {
         UsersDBContext usersDBContext = new UsersDBContext();
         // GET: Initiation
@@ -110,7 +110,7 @@ namespace TheLithiumManager.Controllers
 
             TempData["userData"] = protocol.PatientID;
             TempData["patientNamed"] = protocol.PatientName;
-            return RedirectToAction("Index", "Initiation");
+            return RedirectToAction("Index", "PatientProtocol");
         }
 
         public ActionResult EditProtocol(Protocol protocol)
@@ -328,7 +328,7 @@ namespace TheLithiumManager.Controllers
 
                 TempData["userData"] = userProtocol.PatientID;
                 TempData["patientNamed"] = userProtocol.PatientName;
-                return RedirectToAction("Index","Initiation");
+                return RedirectToAction("Index", "PatientProtocol");
             }
             return View(protocol);
         }
