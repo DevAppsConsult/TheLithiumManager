@@ -4,7 +4,14 @@
     Layout = "~/Views/Shared/_Layout.cshtml";
 }
 
+<style>
+   
 
+    .muted {
+        color: #6b7280;
+        font-size: .9rem;
+    }
+</style>
 
 
 <div class="row">
@@ -14,7 +21,7 @@
                 <option> Select Patient</option>
                 @foreach (var data in Model.Patients)
                 {
-                    <option value="@($"{data.PatientID + "," +data.FirstName + " " +data.LastName+","+data.Email}")">@($"{data.FirstName} {data.LastName}")</option>
+                    <option value="@($"{data.PatientID + "," +data.FirstName + " " +data.LastName+","+data.Email+","+data.DOB}")">@($"{data.FirstName} {data.LastName}")</option>
 
                 }
 
@@ -23,7 +30,7 @@
 
         <div style="float: right;">
             <h2 class="user-name m-t-0 mb-0" id="P_Name">Patient Name</h2>
-            <span>date of birth</span>
+            <span id="dateBirth">date of birth</span>
         </div>
     </div>
     <!--<div class="col-md-4">
@@ -44,7 +51,7 @@
                             <div style="float: right;">
                                 <button type="button" class="btn btn-primary btn-lg ms-2" data-bs-toggle="modal"
                                         data-bs-target="#edit-allergy-modal">
-                                    Update Details <i class="feather-plus"></i>
+                                    Read Allergies <i class="feather-plus"></i>
                                 </button>
                             </div>
                             <div class="tab-content-set">
@@ -78,7 +85,6 @@
                     </div>
                 </div>
             </div>
-
             <div class="col-lg-12">
                 <div class="doctor-personals-grp">
                     <div class="card">
@@ -208,6 +214,20 @@
                 </div>
             </div>
         </div>
+    </div>
+</div>
+<div class="row profile-header" style="margin-top:50px;">
+    <div class="col-md-12">
+        <!-- Single toggle button to switch forms. Default is Initiation. -->
+        <button id="modeToggle"
+                type="button"
+                class="btn btn-outline-primary"
+                aria-pressed="false"
+                aria-controls="initiationForm maintenanceForm"
+                title="Switch between Initiation and Maintenance forms">
+            Switch to Maintenance
+        </button>
+        <p class="muted" id="formHint" style="margin-top:10px;">Currently showing: <strong>Initiation</strong></p>
     </div>
 </div>
 <div class="profile-header" style="margin-top:50px;">
@@ -392,7 +412,7 @@
                 </div>
             </div>
         </div>
-        <div class="card-box col-md-12" id="minitProtcol">
+        <div class="card-box col-md-12" id="minitProtcol" hidden>
 
             <div class="card-body">
                 @using (Html.BeginForm("EditProtocol", "PatientProtocol", FormMethod.Post, new { @class = "ProtocolForm" }))
@@ -759,89 +779,73 @@
 
         /* initialize the calendar
         -----------------------------------------------------------------*/
+        var calendarEl = document.getElementById('calendar');
 
-        var calendar = $('#calendar').fullCalendar({
-            header: {
-                left: 'title',
-                center: 'agendaDay,agendaWeek,month',
-                right: 'prev,next today'
-            },
-            editable: true,
-            firstDay: 1, //  1(Monday) this can be changed to 0(Sunday) for the USA system
+        var calendar = new FullCalendar.Calendar(calendarEl, {
+            initialView: 'dayGridMonth',
+            firstDay: 1, // Monday; change to 0 for Sunday
             selectable: true,
-            defaultView: 'month',
-
-            axisFormat: 'h:mm',
-            columnFormat: {
-                month: 'ddd',    // Mon
-                week: 'ddd d', // Mon 7
-                day: 'dddd M/d',  // Monday 9/7
-                agendaDay: 'dddd d'
-            },
-            titleFormat: {
-                month: 'MMMM yyyy', // September 2009
-                week: "MMMM yyyy", // September 2009
-                day: 'MMMM yyyy'                  // Tuesday, Sep 8, 2009
-            },
+            editable: true,
             allDaySlot: false,
-            selectHelper: true,
-            droppable: false, // this allows things to be dropped onto the calendar !!!
             eventColor: '#E1C16E',
-            eventTextColor: "black",
-            eventTextAlign: "left"
+            eventTextColor: 'black',
+            events: [], // initially empty
         });
+
+        calendar.render();
+
+        // Handle patient selection change
+        // Handle patient selection change
         $('#patientLists').change(function () {
-            var val = $(this).val();
-            $('#calendar').fullCalendar('removeEvents');
+            var val = this.value;
+            var parts = val.split(",");
+            var pid = parts[0];
+            var dob = parts[parts.length - 1]; // Assuming this is in YYYY-MM-DD or similar format
 
-            $.ajax({
-                type: "POST",
-                url: "/Calendar/GetEventsAll",
-                data: JSON.stringify({ PID: val.split(",")[0] }),
-                contentType: "application/json; charset=utf-8",
-                dataType: "json",
-                success: function (response) {
-                    let tempData = [];
-                    for (var i = 0; i < response.length; i++) {
-                        tempData.push({ id: i, title: response[i].title, start: response[i].start })
-                    }
-                    console.log(calendar);
+            // Convert DOB to American format (MM/DD/YYYY)
+            var formattedDOB = new Date(dob).toLocaleDateString("en-US");
 
-                    $.each(tempData, function (index, event) {
-                        $('#calendar').fullCalendar('renderEvent', event, true);
-                    });
+            // Clear events
+            calendar.removeAllEvents();
+            $("#dateBirth").html(formattedDOB);
 
-                },
-                error: function (xhr) {
-                    console.log(xhr.responseText);
-                }
-            });
-        })
+            // Fetch events from backend
+            fetch('/Calendar/GetEventsAll', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ PID: pid })
+            })
+                .then(res => res.json())
+                .then(data => {
+                    let events = data.map((item, i) => ({
+                        id: i,
+                        title: item.title,
+                        start: item.start
+                    }));
+                    calendar.addEventSource(events);
+                })
+                .catch(err => console.error(err));
+        });
+
     });
 
+    // Standalone function to get events for a given PID
     function getCalendarEvents(pID) {
-        $.ajax({
-            type: "POST",
-            url: "/Calendar/GetEventsAll",
-            data: JSON.stringify({ PID: pID }),
-            contentType: "application/json; charset=utf-8",
-            dataType: "json",
-            success: function (response) {
-                let tempData = [];
-                for (var i = 0; i < response.length; i++) {
-                    tempData.push({ id: i, title: response[i].title, start: response[i].start })
-                }
-                console.log(calendar);
-
-                $.each(tempData, function (index, event) {
-                    $('#calendar').fullCalendar('renderEvent', event, true);
-                });
-
-            },
-            error: function (xhr) {
-                console.log(xhr.responseText);
-            }
-        });
+        fetch('/Calendar/GetEventsAll', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ PID: pID })
+        })
+            .then(res => res.json())
+            .then(data => {
+                let events = data.map((item, i) => ({
+                    id: i,
+                    title: item.title,
+                    start: item.start
+                }));
+                calendar.addEventSource(events);
+            })
+            .catch(err => console.error(err));
     }
 
 </script>
@@ -852,14 +856,14 @@
 
         var formData = {
             Allergies: $("#Allergy").val(),
-            PID: $("#PId2").val()
+            PID: $("#PId2").val(),
         };
-
+        alert(formData.PID)
         $.ajax({
             type: "POST",
-            url: "/PatientProtocol/AddAllergy", // Make sure this matches your controller route
+            url: "/ClinicalSummary/AddAllergy", // Make sure this matches your controller route
             data: formData,
-
+            
             success: function (response) {
                 if (response.success) {
                     $("#edit-allergy-modal").modal("hide"); // Close modal after success
@@ -868,6 +872,7 @@
                     getClinicalSummary(formData.PID)
                     getCalendarEvents(formData.PID)
                     loadProtocol(formData.PID)
+                    
                 } else {
                     Swal.fire({
                         title: "Error",
@@ -887,14 +892,15 @@
 
 </script>
 <script>
-    $("#submitBTN1").prop("disabled", true);
-    $("#submitBTN2").prop("disabled", true);
+    //$("#submitBTN1").prop("disabled", true);
+    //$("#submitBTN2").prop("disabled", true);
     $('#patientLists').change(function () {
         var val = $(this).val();
         var pData = val.split(",")
-        $("#submitBTN").prop("disabled", false);
-        getAppointments(pData[0]);
+        //$("#submitBTN").prop("disabled", false);
         getClinicalSummary(pData[0])
+        getAppointments(pData[0]);
+
         $.ajax({
             type: "POST",
             url: "/Maintenance/GetProtocol",
@@ -911,8 +917,8 @@
                         allowOutsideClick: false
                     });
                     $("#submitBTN1").prop("disabled", false);
-                    $('#initProtcol').show(400);
-                    $('#minitProtcol').hide(400);
+                    $('#initProtcol').show();
+                    $('#minitProtcol').hide();
                     $("#PId").val(pData[0]);
                     $("#PName").val(pData[1])
                     $("#emails").val(pData[2])
@@ -928,8 +934,8 @@
                         allowOutsideClick: false
                     });
                     $("#submitBTN2").prop("disabled", false);
-                    $('#initProtcol').hide(400);
-                    $('#minitProtcol').show(400);
+                    $('#initProtcol').hide();
+                    $('#minitProtcol').show();
                     $("#mintProto").html("Maintenance Protocol(Patient Details- " + response.data['PatientName'] + ")")
                     $("#PId2").val(response.data['PatientID']);
                     $("#P_Name2").html(response.data['PatientName'])
@@ -953,8 +959,7 @@
                     $('#drugIndications2').val(JSON.parse(response.data['Potential_Drug_Indication']));
                     $('#drugIndications2').trigger('change');
                 } else {
-                    $('#initProtcol').show(400);
-                    $('#minitProtcol').hide(400);
+                    
                 }
             },
             error: function (xhr) {
@@ -982,7 +987,6 @@
                         icon: "error",
                         allowOutsideClick: false
                     });
-                    $("#submitBTN").prop("disabled", true);
                     return;
                 }
                 if (response.success == true) {
@@ -992,9 +996,6 @@
                         icon: "success",
                         allowOutsideClick: false
                     });
-                    $("#submitBTN2").prop("disabled", false);
-                    $('#initProtcol').hide(400);
-                    $('#minitProtcol').show(400);
 
                     $("#PId2").val(response.data['PatientID']);
                     $("#P_Name2").html(response.data['PatientName'])
@@ -1017,8 +1018,7 @@
                     $('#drugIndications2').val(JSON.parse(response.data['Potential_Drug_Indication']));
                     $('#drugIndications2').trigger('change');
                 } else {
-                    $('#initProtcol').show(400);
-                    $('#minitProtcol').hide(400);
+                    
                 }
             },
             error: function (xhr) {
@@ -1041,6 +1041,7 @@
                     var protocol = response.protocol_Data;
                     var indicators = protocol.Potential_Drug_Indication != undefined ? JSON.parse(protocol.Potential_Drug_Indication) : "";
                     $("#patientName").html(patientData.FirstName + " " + patientData.LastName);
+                    $("#patientName2").html(patientData.FirstName + " " + patientData.LastName);
                     $("#Age").html(patientData.Age);
                     $("#Diagnosis").html(protocol.PatientDiagnosis);
                     $("#Allergies").html(protocol.Allergies);
@@ -1280,3 +1281,47 @@
         addNextButtonListener();
     });
 </script>-->
+
+<script>
+    // Minimal, efficient, accessible toggling logic
+    (function () {
+        const forms = {
+            initiation: document.getElementById('initProtcol'),
+            maintenance: document.getElementById('minitProtcol')
+        };
+        const toggleBtn = document.getElementById('modeToggle');
+        const hint = document.getElementById('formHint');
+
+        let mode = 'initiation'; // default
+
+        function updateUI() {
+            const showingMaintenance = mode === 'maintenance';
+            forms.initiation.hidden = showingMaintenance;
+            forms.maintenance.hidden = !showingMaintenance;
+
+            // Button reflects the *action* it will perform
+            toggleBtn.textContent = showingMaintenance ? 'Switch to Initiation' : 'Switch to Maintenance';
+            // aria-pressed conveys on/off (we treat "on" as maintenance mode)
+            toggleBtn.setAttribute('aria-pressed', String(showingMaintenance));
+            hint.innerHTML = 'Currently showing: <strong>' + (showingMaintenance ? 'Maintenance' : 'Initiation') + '</strong>';
+        }
+
+        function toggleMode() {
+            mode = (mode === 'initiation') ? 'maintenance' : 'initiation';
+            updateUI();
+        }
+
+        toggleBtn.addEventListener('click', toggleMode);
+
+        // Optional: allow quick switch via keyboard shortcut Alt+M
+        document.addEventListener('keydown', (e) => {
+            if (e.altKey && (e.key === 'm' || e.key === 'M')) {
+                e.preventDefault();
+                toggleMode();
+            }
+        });
+
+        updateUI(); // ensure UI is in sync on load
+    })();
+</script>
+

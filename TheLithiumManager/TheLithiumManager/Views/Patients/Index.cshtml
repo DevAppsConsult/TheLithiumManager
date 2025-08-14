@@ -68,12 +68,13 @@
                 <table id="myTable" class="display nowrap">
                     <thead>
                         <tr>
-                            <th>PatientID</th>
+                            <th>ID</th>
                             <th>First Name</th>
                             <th>Last Name</th>
                             <th>Email Address</th>
                             <th>Date of Birth</th>
                             <th>Age</th>
+                            <th>PatientID</th>
                             <th>Action</th>
                         </tr>
                     </thead>
@@ -104,33 +105,38 @@
                     <div class="col-sm-12">
                         <div class="card">
                             <div class="card-body">
-                                <form>
+                                <form id="patientForm" onsubmit="return addData(event)">
                                     <div class="row">
                                         <div class="col-12">
                                             <div class="form-heading">
                                                 <h4>Patient Details</h4>
                                             </div>
                                         </div>
+
+                                        <!-- First Name -->
                                         <div class="col-12 col-md-6 col-xl-6">
                                             <div class="input-block local-forms">
                                                 <label>First Name <span class="login-danger">*</span></label>
-                                                <input class="form-control" type="text" placeholder="" id="Add_FirstName" />
+                                                <input class="form-control" type="text" id="Add_FirstName" required />
                                                 <span class="profile-views feather-user"></span>
                                             </div>
                                         </div>
+
+                                        <!-- Last Name -->
                                         <div class="col-12 col-md-6 col-xl-6">
                                             <div class="input-block local-forms">
                                                 <label>Last Name <span class="login-danger">*</span></label>
-                                                <input class="form-control" type="text" placeholder="" id="Add_LastName" />
+                                                <input class="form-control" type="text" id="Add_LastName" required />
                                                 <span class="profile-views feather-user"></span>
                                             </div>
                                         </div>
+
+                                        <!-- Clinical Indication -->
                                         <div class="col-12 col-md-6 col-xl-6">
                                             <div class="input-block local-forms">
-                                                <label>
-                                                    Applicable Clinical Indication <span class="login-danger">*</span>
-                                                </label>
-                                                <select class="form-control add-patient" id="Add_clinicals">
+                                                <label>Applicable Clinical Indication <span class="login-danger">*</span></label>
+                                                <select class="form-control add-patient" id="Add_clinicals" required>
+                                                    <option value="" disabled selected>Select clinical indication</option>
                                                     <option value="Bipolar Disorder Type 1- Mania">Bipolar Disorder Type 1- Mania</option>
                                                     <option value="Bipolar disorder - Unspecified">Bipolar disorder - Unspecified</option>
                                                     <option value="Treatment resistant depression">Treatment resistant depression</option>
@@ -139,90 +145,97 @@
                                                 </select>
                                             </div>
                                         </div>
+
+                                        <!-- Phone -->
                                         <div class="col-12 col-md-6 col-xl-6">
                                             <div class="input-block local-forms">
                                                 <label>Phone Number <span class="login-danger">*</span></label>
-                                                <input class="form-control" type="text" placeholder="" id="Add_Phone" />
+                                                <input class="form-control" type="tel" id="Add_Phone" required />
                                                 <span class="profile-views feather-phone"></span>
                                             </div>
                                         </div>
+
+                                        <!-- Email -->
                                         <div class="col-12 col-md-6 col-xl-6">
                                             <div class="input-block local-forms">
                                                 <label>Email <span class="login-danger">*</span></label>
-                                                <input class="form-control" type="email" placeholder="" id="Add_Email" />
+                                                <input class="form-control" type="email" id="Add_Email" required />
                                                 <span class="profile-views feather-mail"></span>
                                             </div>
                                         </div>
+
+                                        <!-- Date of Birth -->
                                         <div class="col-12 col-md-6 col-xl-6">
                                             <div class="input-block local-forms">
                                                 <label>Date Of Birth <span class="login-danger">*</span></label>
-                                                <input class=" form-control date-of-birth" type="date" placeholder="" id="Add_DoB" />
+                                                <input class="form-control date-of-birth" type="date" id="Add_DoB" required />
                                             </div>
                                         </div>
+
+                                        <!-- Gender -->
                                         <div class="col-12 col-md-6 col-xl-6">
                                             <div class="input-block select-gender">
-                                                <label class="gen-label">
-                                                    Gender<span class="login-danger">*</span>
-                                                </label>
+                                                <label class="gen-label">Gender <span class="login-danger">*</span></label>
                                                 <div class="form-check-inline">
                                                     <label class="form-check-label">
-                                                        <input type="radio" name="gender"
-                                                               class="form-check-input" value="M">Male
+                                                        <input type="radio" name="gender" value="M" class="form-check-input" required> Male
                                                     </label>
                                                 </div>
                                                 <div class="form-check-inline">
                                                     <label class="form-check-label">
-                                                        <input type="radio" name="gender"
-                                                               class="form-check-input" value="F">Female
+                                                        <input type="radio" name="gender" value="F" class="form-check-input" required> Female
                                                     </label>
                                                 </div>
                                             </div>
                                         </div>
+
+                                        <!-- Age (readonly instead of disabled) -->
                                         <div class="col-12 col-md-6 col-xl-6">
                                             <div class="input-block select-gender">
-                                                <label class="gen-label">
-                                                    Age<span class="login-danger">*</span>
-                                                </label>
-                                                <input class="form-control" type="number" placeholder="" id="Add_Age" disabled/>
+                                                <label class="gen-label">Age <span class="login-danger">*</span></label>
+                                                <input class="form-control" type="number" id="Add_Age" readonly required />
                                             </div>
                                         </div>
+
+                                        <!-- Address -->
                                         <div class="col-12 col-sm-12">
                                             <div class="input-block local-forms">
                                                 <label>Address <span class="login-danger">*</span></label>
-                                                <textarea class="form-control" rows="3" cols="30" id="Add_Address"></textarea>
+                                                <textarea class="form-control" rows="3" id="Add_Address" required></textarea>
                                             </div>
                                         </div>
+
+                                        <!-- Protocol Type -->
                                         <div class="col-6">
                                             <div class="input-block select-gender">
-                                                <label class="gen-label">
-                                                    Protocol type<span class="login-danger">*</span>
-                                                </label>
+                                                <label class="gen-label">Protocol type <span class="login-danger">*</span></label>
                                                 <div class="form-check-inline">
                                                     <label class="form-check-label">
-                                                        <input type="radio" name="gender"
-                                                               class="form-check-input" value="M">Maintenance
+                                                        <input type="radio" name="protocolType" value="Maintenance" class="form-check-input" required> Maintenance
                                                     </label>
                                                 </div>
                                                 <div class="form-check-inline">
                                                     <label class="form-check-label">
-                                                        <input type="radio" name="gender" value="F"
-                                                               class="form-check-input">Initiation
+                                                        <input type="radio" name="protocolType" value="Initiation" class="form-check-input" required> Initiation
                                                     </label>
                                                 </div>
                                             </div>
                                         </div>
+
+                                        <!-- Submit -->
                                         <div class="col-6">
                                             <div class="doctor-submit text-end">
-                                                <button class="btn btn-primary submit-form me-2" onclick="addData()">
+                                                <button type="submit" class="btn btn-primary submit-form me-2">
                                                     Submit
                                                 </button>
-                                                <button class="btn btn-primary cancel-form">
+                                                <button type="reset" class="btn btn-primary cancel-form">
                                                     Cancel
                                                 </button>
                                             </div>
                                         </div>
                                     </div>
                                 </form>
+
                             </div>
                         </div>
                     </div>
@@ -442,8 +455,9 @@
     $(document).ready(function () {
 
         var table = $('#myTable').DataTable({
-            ajax: '/Patients/getPatients',
-            dom: "<'row'<'col-sm-10'l><'col-sm-2'f>>" +
+            ajax: '/Patients/filterLitTable',
+            dom:
+                "<'row'<'col-sm-10'l><'col-sm-2'f>>" +
                 "<'row'<'col-sm-12'B>>" +
                 "<'row'<'col-sm-12'tr>>" +
                 "<'row'<'col-sm-4'i><'col-sm-4'p>>",
@@ -456,19 +470,40 @@
                 { data: 'FirstName' },
                 { data: 'LastName' },
                 { data: 'Email' },
-                { data: 'DOB' },
-                { data: 'Age' },
                 {
-                    "data": null,
-                    "sortable": false,
-                    "render": function (data, type, row) {
-                        return '<a href="#" class="btn"  data-bs-toggle="modal" data-bs-target="#edit-patient-modal" onclick="editModal(' + row.ID + ')" ><i class="feather-edit"></i><a /><a href="#" class="btn" data-bs-toggle="modal" data-bs-target="#patient-calendar-modal" onclick="getAppointments(' + row.ID + ')"><i class="feather-calendar"></i><a/><a href="#" class="btn" id="confirm-text"><i class="feather-trash" onclick="deleteItem(' + row.ID + ')"></i><a />';
+                    data: 'DOB',
+                    render: function (data, type, row) {
+                        if (!data) return '';
+                        var dateObj = new Date(data);
+                        var day = String(dateObj.getDate()).padStart(2, '0');
+                        var month = String(dateObj.getMonth() + 1).padStart(2, '0');
+                        var year = dateObj.getFullYear();
+                        return `${day}/${month}/${year}`;
                     }
                 },
-            ],
-
+                { data: 'Age' },
+                { data: 'PatientID', visible: false },
+                {
+                    data: null,
+                    sortable: false,
+                    render: function (data, type, row) {
+                        return `
+                    <a href="#" class="btn" data-bs-toggle="modal" data-bs-target="#edit-patient-modal" onclick="editModal('${row.PatientID}')">
+                        <i class="feather-edit"></i>
+                    </a>
+                    <a href="#" class="btn" data-bs-toggle="modal" data-bs-target="#patient-calendar-modal" onclick="getAppointments('${row.PatientID}')">
+                        <i class="feather-calendar"></i>
+                    </a>
+                    <a href="#" class="btn" id="confirm-text" onclick="deleteItem('${row.ID}')">
+                        <i class="feather-trash"></i>
+                    </a>
+                `;
+                    }
+                }
+            ]
         });
 
+        $("#ProtocolHistoryPatientList").val("Lithium Patients");
         $('#ProtocolHistoryPatientList').change(function () {
             var val = $(this).val();
             $.ajax({
@@ -487,7 +522,8 @@
                             "LastName": response.data[i].LastName,
                             "Email": response.data[i].Email,
                             "DOB": response.data[i].DOB,
-                            "Age": response.data[i].Age
+                            "Age": response.data[i].Age,
+                            "PatientID": response.data[i].PatientID.toString()
                         })
                     }
                     table.clear().rows.add(tempData).draw();
@@ -567,40 +603,42 @@
     }
 
 
-    function addData() {
+    function addData(event) {
         event.preventDefault(); // Prevent default form submission
 
         var formData = {
-            FirstName: $("#Add_FirstName").val(),
-            LastName: $("#Add_LastName").val(),
-            Phone: $("#Add_Phone").val(),
-            DoB: $("#Add_DoB").val(),
-            Address: $("#Add_Address").val(),
-            Gender: $("input[name=gender]").val(),
-            Email: $("#Add_Email").val(),
-            Age: $("#Add_Age").val(),
-            ClinicalIndication: $("#Add_clinicals").val()
+            FirstName: $("#Add_FirstName").val().trim(),
+            LastName: $("#Add_LastName").val().trim(),
+            Phone: $("#Add_Phone").val().trim(),
+            DOB: $("#Add_DoB").val().trim(), // ✅ Matches C# model property
+            Address: $("#Add_Address").val().trim(),
+            Gender: $("input[name='gender']:checked").val(), // ✅ Gets selected radio button
+            Email: $("#Add_Email").val().trim(),
+            Age: $("#Add_Age").val().trim(),
+            ClinicalIndication: $("#Add_clinicals").val().trim(),
+            ProtocolType: $("input[name='protocolType']:checked").val() // ✅ Gets selected protocol type
         };
 
         $.ajax({
             type: "POST",
-            url: "/Patients/AddPatient", // Make sure this matches your controller route
+            url: "/Patients/AddPatient", // Controller route
             data: JSON.stringify(formData),
             contentType: "application/json; charset=utf-8",
             dataType: "json",
             success: function (response) {
                 if (response.success) {
                     $("#patientModal").modal("hide"); // Close modal after success
-                    location.reload(); // Refresh the table (or update dynamically)
+                    location.reload(); // Refresh table or update dynamically
                 } else {
-                    alert("Error: " + response.message);
+                    alert("Error: " + (response.message || "Unable to save patient."));
                 }
             },
             error: function (xhr) {
-                console.log(xhr.responseText); // Log error for debugging
+                console.error("Error saving patient:", xhr.responseText);
             }
         });
     }
+
 
 
     function getAppointments(patientID) {
@@ -682,4 +720,26 @@
 
     }
 
+    $("#Add_DoB").change(function () {
+        const selectedDate = new Date($("#Add_DoB").val());
+        const today = new Date();
+
+        if (isNaN(selectedDate)) {
+            alert("Please select a valid date.");
+            return;
+        }
+
+        let years = today.getFullYear() - selectedDate.getFullYear();
+
+        // Adjust if the selected month/day hasn't occurred yet this year
+        const m1 = today.getMonth();
+        const d1 = today.getDate();
+        const m2 = selectedDate.getMonth();
+        const d2 = selectedDate.getDate();
+
+        if (m1 < m2 || (m1 === m2 && d1 < d2)) {
+            years--;
+        }
+        $("#Add_Age").val(years)
+    }) 
 </script>

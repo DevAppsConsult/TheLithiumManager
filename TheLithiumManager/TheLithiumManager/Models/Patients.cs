@@ -25,6 +25,8 @@ namespace TheLithiumManager.Models
         public string PatientID { get; set; }
         public string ClinicalIndication { get; set; }
         public string Hashing { get; set; }
+        [NotMapped]
+        public string protocolType { get; set; }
 
     }
 }

@@ -31,9 +31,9 @@ namespace TheLithiumManager.Controllers
             return View(clinical);
         }
         [HttpPost]
-        public JsonResult getPatientProtocol(int ID)
+        public JsonResult getPatientProtocol(string ID)
         {
-            Patients patient = usersDBContext.AllPatients.Where(x => x.PatientID == ID.ToString()).FirstOrDefault();
+            Patients patient = usersDBContext.AllPatients.Where(x => x.PatientID == ID).FirstOrDefault();
             Protocol meds = usersDBContext.Protocols.Where(x => x.PatientID == patient.PatientID).FirstOrDefault();
 
 
@@ -47,7 +47,7 @@ namespace TheLithiumManager.Controllers
         [HttpPost]
         public ActionResult AddAllergy(string Allergies, int pID)
         {
-            Patients patient = usersDBContext.AllPatients.Where(x => x.ID == pID).FirstOrDefault();
+            Patients patient = usersDBContext.AllPatients.Where(x => x.PatientID == pID.ToString()).FirstOrDefault();
             if (patient != null)
             {
                 Protocol meds = usersDBContext.Protocols.Where(x => x.PatientID == patient.PatientID).FirstOrDefault();

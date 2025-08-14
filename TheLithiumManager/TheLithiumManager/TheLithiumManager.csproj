@@ -175,7 +175,7 @@
     <Compile Include="Controllers\ClinicalSummaryController.cs" />
     <Compile Include="Controllers\ContactController.cs" />
     <Compile Include="Controllers\HomeController.cs" />
-    <Compile Include="Controllers\InitiationController.cs" />
+    <Compile Include="Controllers\PatientProtocolController.cs" />
     <Compile Include="Controllers\MaintenanceController.cs" />
     <Compile Include="Controllers\PatientsController.cs" />
     <Compile Include="Controllers\ProfileController.cs" />
@@ -218,6 +218,8 @@
     <Content Include="Content\fullcalendar.css" />
     <Content Include="Content\fullcalendar.min.css" />
     <Content Include="Content\fullcalendar.print.css" />
+    <Content Include="Content\index.global.js" />
+    <Content Include="Content\index.global.min.js" />
     <Content Include="Content\select2.min.css" />
     <Content Include="Content\style.css" />
     <Content Include="Content\tagsinput.css" />
@@ -273,6 +275,7 @@
     <Content Include="img\icons\call-received.svg" />
     <Content Include="img\icons\call-remove.svg" />
     <Content Include="img\icons\camera-icon.svg" />
+    <Content Include="img\icons\change-password-icon.svg" />
     <Content Include="img\icons\chat-foot-icon-01.svg" />
     <Content Include="img\icons\chat-foot-icon-02.svg" />
     <Content Include="img\icons\chat-foot-icon-03.svg" />
@@ -343,6 +346,8 @@
     <Content Include="img\icons\menu-icon-16.svg" />
     <Content Include="img\icons\note-icon-01.svg" />
     <Content Include="img\icons\note-icon-02.svg" />
+    <Content Include="img\icons\passkey-icon.png" />
+    <Content Include="img\icons\passkey-icon.svg" />
     <Content Include="img\icons\pdf-icon-01.svg" />
     <Content Include="img\icons\pdf-icon-02.svg" />
     <Content Include="img\icons\pdf-icon-03.svg" />
@@ -894,7 +899,9 @@
     <Content Include="Scripts\moment.min.js" />
     <Content Include="Scripts\select2.min.js" />
     <Content Include="Scripts\tagsinput.js" />
-    <Content Include="Web.config" />
+    <Content Include="Web.config">
+      <SubType>Designer</SubType>
+    </Content>
     <Content Include="Web.Debug.config">
       <DependentUpon>Web.config</DependentUpon>
     </Content>
@@ -1023,7 +1030,7 @@
     <Content Include="Views\Authentication\Register.cshtml" />
     <Content Include="Views\Authentication\ForgotPassword.cshtml" />
     <Content Include="Views\Patients\Index.cshtml" />
-    <Content Include="Views\Initiation\Index.cshtml" />
+    <Content Include="Views\PatientProtocol\Index.cshtml" />
     <Content Include="Views\Maintenance\Index.cshtml" />
     <Content Include="Views\Profile\Index.cshtml" />
     <Content Include="Views\Calendar\Index.cshtml" />

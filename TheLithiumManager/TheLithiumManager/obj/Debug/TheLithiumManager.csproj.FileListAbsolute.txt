@@ -330,103 +330,303 @@ C:\Users\robee\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumMa
 C:\Users\robee\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\obj\Debug\TheLithi.6720E799.Up2Date
 C:\Users\robee\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\obj\Debug\TheLithiumManager.dll
 C:\Users\robee\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\obj\Debug\TheLithiumManager.pdb
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\TheLithiumManager.dll.config
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\TheLithiumManager.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\TheLithiumManager.pdb
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\csc.exe
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\csc.exe.config
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\csc.rsp
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\csi.exe
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\csi.exe.config
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\csi.rsp
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\Microsoft.CodeAnalysis.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\Microsoft.CSharp.Core.targets
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\Microsoft.Managed.Core.targets
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\Microsoft.VisualBasic.Core.targets
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.AppContext.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Collections.Immutable.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Console.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Diagnostics.StackTrace.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.IO.Compression.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.IO.FileSystem.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.IO.FileSystem.Primitives.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.IO.Pipes.AccessControl.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.IO.Pipes.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Reflection.Metadata.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Security.AccessControl.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Security.Claims.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Security.Cryptography.Algorithms.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Security.Cryptography.Encoding.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Security.Cryptography.Primitives.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Security.Principal.Windows.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Text.Encoding.CodePages.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.ValueTuple.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Xml.ReaderWriter.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Xml.XmlDocument.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Xml.XPath.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Xml.XPath.XDocument.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\vbc.exe
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\vbc.exe.config
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\vbc.rsp
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\VBCSCompiler.exe
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\VBCSCompiler.exe.config
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\Antlr3.Runtime.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\EntityFramework.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\EntityFramework.SqlServer.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\Microsoft.Bcl.AsyncInterfaces.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\Microsoft.Web.Infrastructure.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\Newtonsoft.Json.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Buffers.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.IO.Pipelines.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Memory.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Numerics.Vectors.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Runtime.CompilerServices.Unsafe.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Text.Encodings.Web.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Text.Json.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Threading.Tasks.Extensions.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.ValueTuple.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.Helpers.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.Mvc.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.Optimization.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.Razor.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.WebPages.Deployment.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.WebPages.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.WebPages.Razor.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\WebGrease.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\EntityFramework.xml
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\EntityFramework.SqlServer.xml
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\Microsoft.Bcl.AsyncInterfaces.xml
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Buffers.xml
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.IO.Pipelines.xml
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Memory.xml
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Numerics.Vectors.xml
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Runtime.CompilerServices.Unsafe.xml
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Text.Encodings.Web.xml
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Text.Json.xml
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Threading.Tasks.Extensions.xml
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.ValueTuple.xml
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.Helpers.xml
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.Mvc.xml
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.Optimization.xml
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.Razor.xml
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.WebPages.xml
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.WebPages.Deployment.xml
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.WebPages.Razor.xml
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\Newtonsoft.Json.xml
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\Antlr3.Runtime.pdb
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\obj\Debug\TheLithiumManager.csprojAssemblyReference.cache
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\obj\Debug\TheLithiumManager.csproj.CoreCompileInputs.cache
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\obj\Debug\TheLithiumManager.csproj.CopyComplete
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\obj\Debug\TheLithiumManager.dll
-C:\Users\BANK\Documents\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\obj\Debug\TheLithiumManager.pdb
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\TheLithiumManager.dll.config
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\TheLithiumManager.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\TheLithiumManager.pdb
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\csc.exe
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\csc.exe.config
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\csc.rsp
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\csi.exe
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\csi.exe.config
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\csi.rsp
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\Microsoft.CodeAnalysis.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\Microsoft.CSharp.Core.targets
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\Microsoft.Managed.Core.targets
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\Microsoft.VisualBasic.Core.targets
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.AppContext.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Collections.Immutable.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Console.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Diagnostics.StackTrace.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.IO.Compression.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.IO.FileSystem.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.IO.FileSystem.Primitives.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.IO.Pipes.AccessControl.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.IO.Pipes.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Reflection.Metadata.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Security.AccessControl.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Security.Claims.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Security.Cryptography.Encoding.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Security.Cryptography.Primitives.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Security.Principal.Windows.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Text.Encoding.CodePages.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.ValueTuple.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Xml.ReaderWriter.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Xml.XmlDocument.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Xml.XPath.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Xml.XPath.XDocument.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\vbc.exe
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\vbc.exe.config
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\vbc.rsp
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\VBCSCompiler.exe
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\VBCSCompiler.exe.config
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\Antlr3.Runtime.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\EntityFramework.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\EntityFramework.SqlServer.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\Microsoft.Bcl.AsyncInterfaces.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\Microsoft.Web.Infrastructure.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\Newtonsoft.Json.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Buffers.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.IO.Pipelines.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Memory.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Numerics.Vectors.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Runtime.CompilerServices.Unsafe.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Text.Encodings.Web.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Text.Json.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Threading.Tasks.Extensions.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.ValueTuple.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.Helpers.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.Mvc.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.Optimization.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.Razor.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.WebPages.Deployment.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.WebPages.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.WebPages.Razor.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\WebGrease.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\EntityFramework.xml
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\EntityFramework.SqlServer.xml
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\Microsoft.Bcl.AsyncInterfaces.xml
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Buffers.xml
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.IO.Pipelines.xml
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Memory.xml
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Numerics.Vectors.xml
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Runtime.CompilerServices.Unsafe.xml
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Text.Encodings.Web.xml
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Text.Json.xml
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Threading.Tasks.Extensions.xml
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.ValueTuple.xml
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.Helpers.xml
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.Mvc.xml
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.Optimization.xml
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.Razor.xml
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.WebPages.xml
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.WebPages.Deployment.xml
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.WebPages.Razor.xml
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\Newtonsoft.Json.xml
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\Antlr3.Runtime.pdb
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\obj\Debug\TheLithiumManager.csproj.CoreCompileInputs.cache
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\obj\Debug\TheLithiumManager.dll
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\obj\Debug\TheLithiumManager.pdb
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\obj\Debug\TheLithiumManager.csproj.AssemblyReference.cache
+E:\Work\WebApps\New\Mood App\Mood App\Front-end\web\GitHub\TheLithiumManager\TheLithiumManager\TheLithiumManager\obj\Debug\TheLithi.6720E799.Up2Date
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\TheLithiumManager.dll.config
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\TheLithiumManager.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\TheLithiumManager.pdb
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\csc.exe
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\csc.exe.config
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\csc.rsp
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\csi.exe
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\csi.exe.config
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\csi.rsp
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.AppContext.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Console.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.IO.Compression.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.IO.Pipes.AccessControl.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.IO.Pipes.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Security.AccessControl.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Security.Claims.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Security.Principal.Windows.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.ValueTuple.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Xml.XPath.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\vbc.exe
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\vbc.exe.config
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\vbc.rsp
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\VBCSCompiler.exe
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\Antlr3.Runtime.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\EntityFramework.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\EntityFramework.SqlServer.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\Newtonsoft.Json.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Buffers.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.IO.Pipelines.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Memory.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Numerics.Vectors.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Text.Encodings.Web.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Text.Json.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Threading.Tasks.Extensions.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.ValueTuple.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.Helpers.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.Mvc.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.Optimization.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.Razor.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.WebPages.Deployment.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.WebPages.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.WebPages.Razor.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\WebGrease.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\EntityFramework.xml
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\EntityFramework.SqlServer.xml
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Buffers.xml
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.IO.Pipelines.xml
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Memory.xml
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Numerics.Vectors.xml
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Text.Encodings.Web.xml
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Text.Json.xml
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Threading.Tasks.Extensions.xml
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.ValueTuple.xml
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.Helpers.xml
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.Mvc.xml
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.Optimization.xml
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.Razor.xml
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.WebPages.xml
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.WebPages.Deployment.xml
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.WebPages.Razor.xml
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\Newtonsoft.Json.xml
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\Antlr3.Runtime.pdb
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\obj\Debug\TheLithiumManager.csproj.AssemblyReference.cache
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\obj\Debug\TheLithiumManager.csproj.CoreCompileInputs.cache
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\obj\Debug\TheLithi.6720E799.Up2Date
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\obj\Debug\TheLithiumManager.dll
+C:\Users\robee\Downloads\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\obj\Debug\TheLithiumManager.pdb
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\TheLithiumManager.dll.config
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\TheLithiumManager.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\TheLithiumManager.pdb
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\csc.exe
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\csc.exe.config
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\csc.rsp
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\csi.exe
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\csi.exe.config
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\csi.rsp
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\Microsoft.CodeAnalysis.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\Microsoft.CSharp.Core.targets
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\Microsoft.Managed.Core.targets
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\Microsoft.VisualBasic.Core.targets
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.AppContext.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Collections.Immutable.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Console.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Diagnostics.StackTrace.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.IO.Compression.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.IO.FileSystem.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.IO.FileSystem.Primitives.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.IO.Pipes.AccessControl.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.IO.Pipes.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Reflection.Metadata.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Security.AccessControl.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Security.Claims.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Security.Cryptography.Encoding.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Security.Cryptography.Primitives.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Security.Principal.Windows.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Text.Encoding.CodePages.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.ValueTuple.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Xml.ReaderWriter.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Xml.XmlDocument.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Xml.XPath.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\System.Xml.XPath.XDocument.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\vbc.exe
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\vbc.exe.config
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\vbc.rsp
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\VBCSCompiler.exe
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\roslyn\VBCSCompiler.exe.config
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\Antlr3.Runtime.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\EntityFramework.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\EntityFramework.SqlServer.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\Microsoft.Bcl.AsyncInterfaces.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\Microsoft.Web.Infrastructure.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\Newtonsoft.Json.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Buffers.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.IO.Pipelines.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Memory.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Numerics.Vectors.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Runtime.CompilerServices.Unsafe.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Text.Encodings.Web.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Text.Json.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Threading.Tasks.Extensions.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.ValueTuple.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.Helpers.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.Mvc.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.Optimization.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.Razor.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.WebPages.Deployment.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.WebPages.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.WebPages.Razor.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\WebGrease.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\EntityFramework.xml
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\EntityFramework.SqlServer.xml
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\Microsoft.Bcl.AsyncInterfaces.xml
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Buffers.xml
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.IO.Pipelines.xml
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Memory.xml
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Numerics.Vectors.xml
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Runtime.CompilerServices.Unsafe.xml
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Text.Encodings.Web.xml
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Text.Json.xml
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Threading.Tasks.Extensions.xml
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.ValueTuple.xml
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.Helpers.xml
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.Mvc.xml
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.Optimization.xml
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.Razor.xml
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.WebPages.xml
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.WebPages.Deployment.xml
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\System.Web.WebPages.Razor.xml
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\Newtonsoft.Json.xml
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\Antlr3.Runtime.pdb
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\obj\Debug\TheLithiumManager.csproj.AssemblyReference.cache
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\obj\Debug\TheLithiumManager.csproj.CoreCompileInputs.cache
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\obj\Debug\TheLithi.6720E799.Up2Date
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\obj\Debug\TheLithiumManager.dll
+E:\Work\WebApps\New\Mood App\TheLithiumManager\TheLithiumManager\TheLithiumManager\TheLithiumManager\obj\Debug\TheLithiumManager.pdb

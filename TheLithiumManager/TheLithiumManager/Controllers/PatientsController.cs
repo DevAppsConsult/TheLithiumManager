@@ -49,9 +49,9 @@ namespace TheLithiumManager.Controllers
             return Json(new { data = patientRecords }, JsonRequestBehavior.AllowGet);
         }
 
-        public JsonResult getPatient(int PID)
+        public JsonResult getPatient(string PID)
         {
-            var patientRecords = usersDBContext.AllPatients.Where(data => data.ID == PID).FirstOrDefault();
+            var patientRecords = usersDBContext.AllPatients.Where(data => data.PatientID == PID).FirstOrDefault();
             return Json(patientRecords, JsonRequestBehavior.AllowGet);
         }
 
@@ -194,17 +194,54 @@ namespace TheLithiumManager.Controllers
             if (ModelState.IsValid)
             {
                 string name = $"{patient.FirstName}-{patient.LastName}".ToLower();
-                DateTime date = DateTime.ParseExact(patient.DOB, "yyyy-MM-dd", CultureInfo.InvariantCulture);
-                string email = patient.Email.ToLower();
+                string email = patient.Email?.ToLower() ?? string.Empty;
+
+                // Safe DOB parsing with null and format checks
+                DateTime date;
+                if (!string.IsNullOrWhiteSpace(patient.DOB))
+                {
+                    string[] formats = { "dd/MM/yyyy", "yyyy-MM-dd", "MM/dd/yyyy" }; // support multiple formats if needed
+                    if (!DateTime.TryParseExact(patient.DOB, formats, CultureInfo.InvariantCulture, DateTimeStyles.None, out date))
+                    {
+                        // If parsing fails, return error or set a default
+                        return Json(new { success = false, message = "Invalid date format for DOB." });
+                    }
+                }
+                else
+                {
+                    return Json(new { success = false, message = "DOB is required." });
+                }
+
+                // Generate PatientID hash
                 string hash = ComputeSha256Hash(name, date, email);
                 patient.PatientID = hash;
+
+                // Optional: Ensure phone is preserved
+                patient.Phone = patient.Phone;
+
+                // Save patient
                 usersDBContext.AllPatients.Add(patient);
+
+                // If protocol is Initiation or Maintenance, create protocol entry
+                if (patient.protocolType == "Initiation" || patient.protocolType == "Maintenance")
+                {
+                    Protocol userProtocol = new Protocol
+                    {
+                        PatientID = patient.PatientID,
+                        PatientName = name,
+                        PatientMail = email,
+                        PatientDiagnosis = patient.ClinicalIndication
+                    };
+                    usersDBContext.Protocols.Add(userProtocol);
+                }
+
                 usersDBContext.SaveChanges();
                 return Json(new { success = true });
             }
-            return Json(new { success = false });
 
+            return Json(new { success = false, message = "Invalid model state." });
         }
+
 
         public ActionResult Del(int ID)
         {
@@ -267,10 +304,33 @@ namespace TheLithiumManager.Controllers
             }
             if (filters == "All Patients")
             {
-                return Json(new { data = patientRecords }, JsonRequestBehavior.AllowGet);
+                List<Patients> allUsers = usersDBContext.AllPatients.Where(x =>x.PatientID != null).ToList();
+                return Json(new { data = allUsers }, JsonRequestBehavior.AllowGet);
             }
             return Json(new { data = selected }, JsonRequestBehavior.AllowGet);
         }
+
+       
+        public JsonResult filterLitTable()
+        {
+            List<dynamic> selected = new List<dynamic>();
+            List<Protocol> getList = usersDBContext.Protocols.Where(x => x.LithiumDrug != null && x.PatientID != null).ToList();
+            var patientRecords = usersDBContext.AllPatients.ToArray();
+            for (int i = 0; i < getList.Count; i++)
+            {
+                for (int j = 0; j < patientRecords.Length; j++)
+                {
+                    if (getList[i].PatientID == patientRecords[j].PatientID)
+                    {
+                        selected.Add(patientRecords[j]);
+                    }
+                }
+
+            }
+            
+            return Json(new { data = selected }, JsonRequestBehavior.AllowGet);
+        }
+
         public static string ComputeSha256Hash(string name, DateTime dob, string email)
         {
             // Combine all input variables into a single string with a delimiter

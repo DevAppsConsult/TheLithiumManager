@@ -68,12 +68,13 @@
                 <table id="myTable" class="display nowrap">
                     <thead>
                         <tr>
-                            <th>PatientID</th>
+                            <th>ID</th>
                             <th>First Name</th>
                             <th>Last Name</th>
                             <th>Email Address</th>
                             <th>Date of Birth</th>
                             <th>Age</th>
+                            <th>PatientID</th>
                             <th>Action</th>
                         </tr>
                     </thead>
@@ -183,7 +184,7 @@
                                                 <label class="gen-label">
                                                     Age<span class="login-danger">*</span>
                                                 </label>
-                                                <input class="form-control" type="number" placeholder="" id="Add_Age" />
+                                                <input class="form-control" type="number" placeholder="" id="Add_Age" disabled/>
                                             </div>
                                         </div>
                                         <div class="col-12 col-sm-12">
@@ -193,16 +194,21 @@
                                             </div>
                                         </div>
                                         <div class="col-6">
-                                            <div class="input-block local-top-form">
-                                                <label class="local-top">
-                                                    Avatar <span class="login-danger">*</span>
+                                            <div class="input-block select-gender">
+                                                <label class="gen-label">
+                                                    Protocol type<span class="login-danger">*</span>
                                                 </label>
-                                                <div class="settings-btn upload-files-avator">
-                                                    <input type="file" accept="image/*" name="image" id="file"
-                                                           onchange="if (!window.__cfRLUnblockHandlers) return false; loadFile(event)"
-                                                           class="hide-input"
-                                                           data-cf-modified-bb0b16c8e4c216c337be3d19-="">
-                                                    <label for="file" class="upload">Choose File</label>
+                                                <div class="form-check-inline">
+                                                    <label class="form-check-label">
+                                                        <input type="radio" name="protocolType"
+                                                               class="form-check-input" value="Maintenance">Maintenance
+                                                    </label>
+                                                </div>
+                                                <div class="form-check-inline">
+                                                    <label class="form-check-label">
+                                                        <input type="radio" name="protocolType" value="Initiation"
+                                                               class="form-check-input">Initiation
+                                                    </label>
                                                 </div>
                                             </div>
                                         </div>
@@ -352,6 +358,7 @@
                                             </div>
                                         </div>
                                         <div class="col-6">
+                                            
                                             <div class="input-block local-top-form">
                                                 <label class="local-top">
                                                     Avatar <span class="login-danger">*</span>
@@ -436,7 +443,7 @@
     $(document).ready(function () {
 
         var table = $('#myTable').DataTable({
-            ajax: '/Patients/getPatients',
+            ajax: '/Patients/filterLitTable',
             dom: "<'row'<'col-sm-10'l><'col-sm-2'f>>" +
                 "<'row'<'col-sm-12'B>>" +
                 "<'row'<'col-sm-12'tr>>" +
@@ -452,17 +459,18 @@
                 { data: 'Email' },
                 { data: 'DOB' },
                 { data: 'Age' },
+                { data: 'PatientID', visible: false },
                 {
                     "data": null,
                     "sortable": false,
                     "render": function (data, type, row) {
-                        return '<a href="#" class="btn"  data-bs-toggle="modal" data-bs-target="#edit-patient-modal" onclick="editModal(' + row.ID + ')" ><i class="feather-edit"></i><a /><a href="#" class="btn" data-bs-toggle="modal" data-bs-target="#patient-calendar-modal" onclick="getAppointments(' + row.ID + ')"><i class="feather-calendar"></i><a/><a href="#" class="btn" id="confirm-text"><i class="feather-trash" onclick="deleteItem(' + row.ID + ')"></i><a />';
+                        return `<a href="#" class="btn"  data-bs-toggle="modal" data-bs-target="#edit-patient-modal" onclick="editModal('${row.PatientID}')" ><i class="feather-edit"></i><a /><a href="#" class="btn" data-bs-toggle="modal" data-bs-target="#patient-calendar-modal" onclick="getAppointments('${row.PatientID}')"><i class="feather-calendar"></i><a/><a href="#" class="btn" id="confirm-text"><i class="feather-trash" onclick="deleteItem('${row.ID}')"></i><a />`;
                     }
                 },
             ],
 
         });
-
+        $("#ProtocolHistoryPatientList").val("Lithium Patients");
         $('#ProtocolHistoryPatientList').change(function () {
             var val = $(this).val();
             $.ajax({
@@ -481,7 +489,8 @@
                             "LastName": response.data[i].LastName,
                             "Email": response.data[i].Email,
                             "DOB": response.data[i].DOB,
-                            "Age": response.data[i].Age
+                            "Age": response.data[i].Age,
+                            "PatientID": response.data[i].PatientID.toString()
                         })
                     }
                     table.clear().rows.add(tempData).draw();
@@ -573,7 +582,8 @@
             Gender: $("input[name=gender]").val(),
             Email: $("#Add_Email").val(),
             Age: $("#Add_Age").val(),
-            ClinicalIndication: $("#Add_clinicals").val()
+            ClinicalIndication: $("#Add_clinicals").val(),
+            ProtocolType: $("input[name=protocolType]").val(), 
         };
 
         $.ajax({
@@ -600,7 +610,7 @@
     function getAppointments(patientID) {
         $.ajax({
             type: "POST",
-            url: "/Maintenance/GetPatientsAppointments",
+            url: "/Maintenance/GetAppointments",
             data: JSON.stringify({ "ID": patientID }),
             contentType: "application/json; charset=utf-8",
             dataType: "json",
@@ -676,4 +686,26 @@
 
     }
 
+    $("#Add_DoB").change(function () {
+        const selectedDate = new Date($("#Add_DoB").val());
+        const today = new Date();
+
+        if (isNaN(selectedDate)) {
+            alert("Please select a valid date.");
+            return;
+        }
+
+        let years = today.getFullYear() - selectedDate.getFullYear();
+
+        // Adjust if the selected month/day hasn't occurred yet this year
+        const m1 = today.getMonth();
+        const d1 = today.getDate();
+        const m2 = selectedDate.getMonth();
+        const d2 = selectedDate.getDate();
+
+        if (m1 < m2 || (m1 === m2 && d1 < d2)) {
+            years--;
+        }
+        $("#Add_Age").val(years)
+    }) 
 </script>

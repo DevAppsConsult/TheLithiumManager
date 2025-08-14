@@ -1,0 +1,1283 @@
+﻿@model TheLithiumManager.Models.Protocol
+@{
+    ViewBag.Title = "Patient Protocol | The Lithium Manager";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+
+
+
+<div class="row">
+    <div class="col-sm-12">
+        <div style="float: left;">
+            <select class="form-control select-patient" id="patientLists" width="">
+                <option> Select Patient</option>
+                @foreach (var data in Model.Patients)
+                {
+                    <option value="@($"{data.PatientID + "," +data.FirstName + " " +data.LastName+","+data.Email+","+data.DOB}")">@($"{data.FirstName} {data.LastName}")</option>
+
+                }
+
+            </select>
+        </div>
+
+        <div style="float: right;">
+            <h2 class="user-name m-t-0 mb-0" id="P_Name">Patient Name</h2>
+            <span id="dateBirth">date of birth</span>
+        </div>
+    </div>
+    <!--<div class="col-md-4">
+        <div class="popover-list">
+            <a id="popover-trigger" class="example-popover" tabindex="0" role="button" data-bs-toggle="popover" data-bs-placement="bottom" data-bs-trigger="manual" title="Popover title" data-bs-content="Initial content"></a>
+        </div>
+    </div>-->
+</div>
+<div class="row" style="margin-top:50px;">
+    <div class="col-sm-6" style="height:500px; overflow-y:scroll;">
+        <div class="row">
+            <div class="col-lg-12">
+                <div class="doctor-personals-grp">
+                    <div class="card">
+                        <h4 style="margin-left:18px; margin-top:10px">Clinical Summary</h4>
+                        <div class="card-body">
+
+                            <div style="float: right;">
+                                <button type="button" class="btn btn-primary btn-lg ms-2" data-bs-toggle="modal"
+                                        data-bs-target="#edit-allergy-modal">
+                                    Update Details <i class="feather-plus"></i>
+                                </button>
+                            </div>
+                            <div class="tab-content-set">
+                                <ul class="nav">
+                                    <li>
+                                        <a href="#" class="active">Patient Details</a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="about-me-list">
+                                <ul class="list-space">
+                                    <li>
+                                        <h4>Patient Name</h4>
+                                        <span style="font-size:18px; color:black" id="patientName">--</span>
+                                    </li>
+                                    <li>
+                                        <h4>Age</h4>
+                                        <span style="font-size:18px; color:black" id="Age">--</span>
+                                    </li>
+                                    <li>
+                                        <h4>Diagnosis</h4>
+                                        <span style="font-size:18px; color:black" id="Diagnosis"> --</span>
+                                    </li>
+                                    <li>
+                                        <h4>Allergies</h4>
+                                        <span style="font-size:18px; color:black" id="Allergies">--</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-12">
+                <div class="doctor-personals-grp">
+                    <div class="card">
+                        <div class="card-body">
+                            <div class="tab-content-set">
+                                <ul class="nav">
+                                    <li>
+                                        <a href="#" class="active">
+                                            Medication Details
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="about-me-list">
+                                <ul class="list-space">
+                                    <li>
+                                        <h4>Current Lithium Dose</h4>
+                                        <span style="font-size:18px; color:black" id="LithiumDose">--</span>
+                                    </li>
+                                    <li>
+                                        <h4>Current Lithium Level</h4>
+                                        <span style="font-size:18px; color:black" id="LithiumLevel">--</span>
+                                    </li>
+                                    <li>
+                                        <h4>Last Drawn</h4>
+                                        <span style="font-size:18px; color:black" id="LastDrawn">--</span>
+                                    </li>
+                                    <li>
+                                        <h4>Target Lithium Range</h4>
+                                        <span style="font-size:18px; color:black" id="TargetLithiumRange">--</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-12">
+                <div class="doctor-personals-grp">
+                    <div class="card">
+                        <div class="card-body">
+                            <div class="tab-content-set">
+                                <ul class="nav">
+                                    <li>
+                                        <a href="#" class="active">
+                                            Lab Results
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="about-me-list">
+                                <ul class="list-space">
+                                    <li>
+                                        <h4>Current TSH Level</h4>
+                                        <span style="font-size:18px; color:black" id="TSHLevel">--</span>
+                                    </li>
+                                    <li>
+                                        <h4>Last Drawn TSH</h4>
+                                        <span style="font-size:18px; color:black" id="TSHDate">--</span>
+                                    </li>
+                                    <li>
+                                        <h4>Current GFR</h4>
+                                        <span style="font-size:18px; color:black" id="GFR">--</span>
+                                    </li>
+                                    <li>
+                                        <h4>Last Draw GFR</h4>
+                                        <span style="font-size:18px; color:black" id="DrawGFR">--</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-12">
+                <div class="doctor-personals-grp">
+                    <div class="card">
+                        <div class="card-body">
+                            <div class="tab-content-set">
+                                <ul class="nav">
+                                    <li>
+                                        <a href="#" class="active">
+                                            Potential Drug Interactions
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="about-me-list">
+                                <p id="Interactions">
+
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-12">
+                <div class="doctor-personals-grp">
+                    <div class="card">
+                        <div class="card-body">
+                            <div class="tab-content-set">
+                                <ul class="nav">
+                                    <li>
+                                        <a href="#" class="active">Provider Comments</a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="hello-park">
+                                <p id="providersComments">
+
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="col-lg-6" style="height:500px; overflow-y:scroll; overflow-x:scroll;">
+
+        <div class="card-box mb-0">
+            <div class="row">
+                <div class="col-md-12">
+                    <h4>Patient Calendar</h4>
+                    <div id="calendar"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="profile-header" style="margin-top:50px;">
+    <div class="row">
+        <div class="card-box col-md-12" id="initProtcol">
+            <div class="card">
+                <div class="card-body">
+                    @using (Html.BeginForm("AddProtocol", "PatientProtocol", FormMethod.Post, new { @class = "ProtocolForm" }))
+                    {
+                        <form>
+                            <div class="row">
+                                <div class="col-12">
+                                    <div class="form-heading">
+                                        <h4 id="initProto">Initiation Protocol (Patient Details)</h4>
+                                    </div>
+                                    <input type="hidden" value="@Model.PatientID" id="pIDs" />
+                                    @Html.TextBoxFor(model => model.PatientID, new { @class = "form-control", type = "hidden", id = "PId" })
+                                    @Html.TextBoxFor(model => model.PatientName, new { @class = "form-control", type = "hidden", id = "PName" })
+                                    @Html.TextBoxFor(model => model.PatientMail, new { @class = "form-control", type = "hidden", id = "emails" })
+                                </div>
+
+
+                                <div class="col-6">
+                                    <div class="input-block local-forms">
+                                        <label>clinical indication <span class="login-danger">*</span></label>
+
+
+                                        @Html.DropDownListFor(model => model.PatientDiagnosis, new List<SelectListItem>
+                                        {
+                                           new SelectListItem { Text = "Bipolar disorder 1- Maintenance", Value = "Bipolar disorder 1- Maintenance" },
+                                           new SelectListItem { Text = "Bipolar disorder- Acute Mania", Value = "Bipolar disorder- Acute Mania" },
+                                           new SelectListItem { Text = "Bipolar disorder - Depression", Value = "Bipolar disorder - Depression" },
+                                           new SelectListItem { Text = "Treatment Resistant Depression", Value = "Treatment Resistant Depression" },
+                                           new SelectListItem { Text = "Affective Mood Disorder with Suicidal Ideations", Value = "Affective Mood Disorder with Suicidal Ideations" },
+
+                                        }, "clinical indication", new { @class = "form-control select" })
+                                    </div>
+                                </div>
+
+                                <div class="col-12 col-md-6 col-xl-6">
+                                    <div class="input-block local-forms">
+                                        <label>Dosing Frequency<span class="login-danger">*</span></label>
+
+                                        @Html.DropDownListFor(model => model.DosingFreq, new List<SelectListItem>
+                                        {
+                                           new SelectListItem { Text = "Once daily at bedtime (recommended dosing for ER formulation) ", Value = "Once daily at bedtime (recommended dosing for ER formulation) " },
+                                           new SelectListItem { Text = "Twice daily", Value = "Twice daily" },
+                                           new SelectListItem { Text = "Three times daily", Value = "Three times daily" }
+                                        }, "Dosing", new { @class = "form-control select" })
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="input-block local-forms">
+                                        <label>Starting Lithium Formulation <span class="login-danger">*</span></label>
+
+                                        @Html.DropDownListFor(model => model.LithiumDrug, new List<SelectListItem>
+                                        {
+                                           new SelectListItem { Text = "Lithium Carbonate", Value = "Lithium Carbonate" },
+                                           new SelectListItem { Text = "Lithium Carbonate Extended Release", Value = "Lithium Carbonate Extended Release" },
+                                           new SelectListItem { Text = "Lithium Citrate 8mg/5ml ", Value = "Lithium Citrate 8mg/5ml " },
+                                           new SelectListItem { Text = "Lithium Citrate 150mg/2.5ml ", Value = "Lithium Citrate 150mg/2.5ml " },
+                                           new SelectListItem { Text = "Lithium Citrate 300mg/5ml ", Value = "Lithium Citrate 300mg/5ml " },
+                                           new SelectListItem { Text = "Lithium Citrate 600mg/10ml ", Value = "Lithium Citrate 600mg/10ml " },
+
+                                        }, "Select Lithium Formulation", new { @class = "form-control select" })
+                                    </div>
+                                </div>
+                                <div class="col-12 col-md-6 col-xl-6">
+                                    <div class="input-block local-forms">
+                                        <label>Starting Lithium Dose <span class="login-danger">*</span></label>
+
+                                        @Html.DropDownListFor(model => model.LithiumDose, new List<SelectListItem>
+                                        {
+                                           new SelectListItem { Text = "150mg", Value = "150mg" },
+                                           new SelectListItem { Text = "300mg", Value = "300mg" },
+                                           new SelectListItem { Text = "450mg", Value = "450mg" },
+                                           new SelectListItem { Text = "600mg", Value = "600mg" },
+                                           new SelectListItem { Text = "900mg", Value = "900mg" },
+                                           new SelectListItem { Text = "1200mg", Value = "1200mg" },
+                                        }, "Select Starting Lithium Dose", new { @class = "form-control select" })
+                                    </div>
+                                </div>
+
+                                <div class="col-6">
+                                    <div class="input-block local-forms">
+                                        <label>Frequency of blood draws (Lithium) <span class="login-danger">*</span></label>
+
+                                        @Html.DropDownListFor(model => model.FrequencyBloodDraws, new List<SelectListItem>
+                                        {
+                                           new SelectListItem { Text = "Weekly", Value = "Weekly" },
+                                           new SelectListItem { Text = "Every 2 Weeks", Value = "Every 2 Weeks" }
+
+                                        }, "Select Frequency of blood draws", new { @class = "form-control select" })
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="input-block local-forms">
+                                        <label>Blood draws Iterations<span class="login-danger">*</span></label>
+
+                                        @Html.TextBoxFor(model => model.Times, new { @class = "form-control", type = "number", id = "NumTimes" })
+
+                                    </div>
+                                </div>
+                                <div class="col-12 col-md-6 col-xl-6">
+                                    <div class="input-block local-forms">
+                                        <label>Target Lithium Range <span class="login-danger">*</span></label>
+                                        @Html.DropDownListFor(model => model.TargetLithiumRange, new List<SelectListItem>
+                                        {
+                                           new SelectListItem { Text = "0.4-0.6mmol/L", Value = "0.4-0.6mmol/L" },
+                                           new SelectListItem { Text = "0.6-0.8 mmol/L", Value = "0.6-0.8 mmol/L" },
+                                           new SelectListItem { Text = "0.8-1.0mmol/L", Value = "0.8-1.0mmol/L" },
+                                           new SelectListItem { Text = "1.0- 1.2", Value = "1.0- 1.2" }
+                                        }, "Select Target Lithium Range", new { @class = "form-control select" })
+                                    </div>
+                                </div>
+
+                                <div class="col-12 col-md-6 col-xl-6">
+                                    <div class="input-block local-forms">
+                                        <label>Most recent GFR Level <span class="login-danger">*</span></label>
+                                        @Html.TextBoxFor(model => model.GFRLevel, new { @class = "form-control", type = "number", id = "GFRLevel", min = "66", max = "116" })
+
+                                        <span class="profile-views">XX ml/min</span>
+                                    </div>
+                                </div>
+
+                                <div class="col-12 col-md-6 col-xl-6">
+                                    <div class="input-block local-forms">
+                                        <label>GFR Date <span class="login-danger">*</span></label>
+                                        @Html.TextBoxFor(model => model.GFRDate, new { @class = "form-control", type = "date", id = "GFRDate" })
+
+                                    </div>
+                                </div>
+
+                                <div class="col-12 col-md-6 col-xl-6">
+                                    <div class="input-block local-forms">
+                                        <label>Most recent TSH level <span class="login-danger">*</span></label>
+                                        @Html.TextBoxFor(model => model.TSHLevel, new { @class = "form-control", type = "number", id = "TSHLevel", min = "0.40", max = "4.50", step = "0.01" })
+                                        <span class="profile-views">X.Xx mU/L</span>
+                                    </div>
+                                </div>
+
+                                <div class="col-12 col-md-6 col-xl-6">
+                                    <div class="input-block local-forms">
+                                        <label>TSH Date <span class="login-danger">*</span></label>
+                                        @Html.TextBoxFor(model => model.TSHDate, new { @class = "form-control", type = "date", id = "TSHDate" })
+
+                                    </div>
+                                </div>
+                                <div class="col-12 col-md-6 col-xl-6">
+                                    <div class="input-block local-forms">
+                                        <label>Potential Drug Interactions <span class="login-danger">*</span></label>
+                                        @Html.DropDownListFor(model => model.SelectedItems, new List<SelectListItem>
+                                          {
+                                             new SelectListItem { Text = "ACE-I/ ARB", Value = "ACE-I/ ARB" },
+                                             new SelectListItem { Text = "NSAID", Value = "NSAID’s" },
+                                             new SelectListItem { Text = "SSRI", Value = "SSRI’s" },
+                                             new SelectListItem { Text = "Antipsychotics", Value = "Antipsychotics" },
+                                             new SelectListItem { Text = "MAOI", Value = "MAOI's" },
+                                             new SelectListItem { Text = "Diuretics", Value = "Diuretics" }
+                                          }, "None of the above", new { @class = "form-control select", multiple = "multiple", id = "drugIndications" })
+                                    </div>
+                                </div>
+
+                                <div class="col-12 col-md-6 col-xl-12">
+                                    <div class="input-block local-forms">
+                                        <label>Provider Comments <span class="login-danger">*</span></label>
+                                        @Html.TextAreaFor(model => model.ProviderComments, new { @class = "form-control", type = "text" })
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="doctor-submit text-end">
+                                        <button type="submit"
+                                                class="btn btn-primary btn-block btn-lg submit-form me-2" id="submitBTN1">
+                                            Generate Calendar
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </form>
+                    }
+
+                </div>
+            </div>
+        </div>
+        <div class="card-box col-md-12" id="minitProtcol">
+
+            <div class="card-body">
+                @using (Html.BeginForm("EditProtocol", "PatientProtocol", FormMethod.Post, new { @class = "ProtocolForm" }))
+                {
+                    <form onsubmit="return validateInput()">
+                        <div class="row">
+                            <div class="col-12">
+                                <div class="form-heading">
+                                    <h4 id="mintProto">Maintenance Protocol (Patient Details)</h4>
+                                </div>
+                                @Html.TextBoxFor(model => model.PatientID, new { @class = "form-control", type = "hidden", id = "PId2" })
+                                @Html.TextBoxFor(model => model.PatientName, new { @class = "form-control", type = "hidden", id = "PName2" })
+                                @Html.TextBoxFor(model => model.PatientMail, new { @class = "form-control", type = "hidden", id = "emails2" })
+                            </div>
+
+                            <div class="col-6">
+                                <div class="input-block local-forms">
+                                    <label>clinical indication <span class="login-danger">*</span></label>
+
+
+                                    @Html.DropDownListFor(model => model.PatientDiagnosis, new List<SelectListItem>
+                                    {
+                                       new SelectListItem { Text = "Bipolar disorder 1- Maintenance", Value = "Bipolar disorder 1- Maintenance" },
+                                       new SelectListItem { Text = "Bipolar disorder- Acute Mania", Value = "Bipolar disorder- Acute Mania" },
+                                       new SelectListItem { Text = "Bipolar disorder - Depression", Value = "Bipolar disorder - Depression" },
+                                       new SelectListItem { Text = "Treatment Resistant Depression", Value = "Treatment Resistant Depression" },
+                                       new SelectListItem { Text = "Affective Mood Disorder with Suicidal Ideations", Value = "Affective Mood Disorder with Suicidal Ideations" },
+
+                                    }, "clinical indication", new { @class = "form-control select", id = "PatientDiagnosis2" })
+                                </div>
+                            </div>
+
+                            <div class="col-12 col-md-6 col-xl-6">
+                                <div class="input-block local-forms">
+                                    <label>Dosing Frequency<span class="login-danger">*</span></label>
+
+                                    @Html.DropDownListFor(model => model.DosingFreq, new List<SelectListItem>
+                                    {
+                                       new SelectListItem { Text = "Once daily at bedtime (recommended dosing for ER formulation) ", Value = "Once daily at bedtime (recommended dosing for ER formulation) " },
+                                       new SelectListItem { Text = "Twice daily", Value = "Twice daily" },
+                                       new SelectListItem { Text = "Three times daily", Value = "Three times daily" }
+                                    }, "Dosing", new { @class = "form-control select", id = "DosingFreq2" })
+                                </div>
+                            </div>
+                            <div class="col-6">
+                                <div class="input-block local-forms">
+                                    <label>Current Lithium Formulation <span class="login-danger">*</span></label>
+
+                                    @Html.DropDownListFor(model => model.LithiumDrug, new List<SelectListItem>
+                                     {
+                                        new SelectListItem { Text = "Lithium Carbonate", Value = "Lithium Carbonate" },
+                                        new SelectListItem { Text = "Lithium Carbonate Extended Release", Value = "Lithium Carbonate Extended Release" },
+                                        new SelectListItem { Text = "Lithium Citrate 8mg/5ml ", Value = "Lithium Citrate 8mg/5ml " },
+                                        new SelectListItem { Text = "Lithium Citrate 150mg/2.5ml ", Value = "Lithium Citrate 150mg/2.5ml " },
+                                        new SelectListItem { Text = "Lithium Citrate 300mg/5ml ", Value = "Lithium Citrate 300mg/5ml " },
+                                        new SelectListItem { Text = "Lithium Citrate 600mg/10ml ", Value = "Lithium Citrate 600mg/10ml " },
+
+                                     }, "Select Lithium Formulation", new { @class = "form-control select", id = "LithiumDrug2" })
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6 col-xl-6">
+                                <div class="input-block local-forms">
+                                    <label>Current Lithium Dose <span class="login-danger">*</span></label>
+
+                                    @Html.DropDownListFor(model => model.LithiumDose, new List<SelectListItem>
+                                    {
+                                       new SelectListItem { Text = "150mg", Value = "150mg" },
+                                       new SelectListItem { Text = "300mg", Value = "300mg" },
+                                       new SelectListItem { Text = "450mg", Value = "450mg" },
+                                       new SelectListItem { Text = "600mg", Value = "600mg" },
+                                       new SelectListItem { Text = "900mg", Value = "900mg" },
+                                       new SelectListItem { Text = "1200mg", Value = "1200mg" },
+                                    }, "Select Starting Lithium Dose", new { @class = "form-control select", id = "LithiumDose2" })
+                                </div>
+                            </div>
+
+                            <div class="col-12 col-md-6 col-xl-6">
+                                <div class="input-block local-forms">
+                                    <label>Most recent Lithium Level  <span class="login-danger">*</span></label>
+                                    @Html.TextBoxFor(model => model.LithiumLevel, new { @class = "form-control", type = "number", id = "lithiumLevel2", min = "0.6", max = "1.2", step = "0.01" })
+                                    <span class="profile-views">X.Xmmol/L</span>
+                                </div>
+                                <span id="errorMsg" style="color: red; display: none;"></span><br><br>
+                            </div>
+
+                            <div class="col-12 col-md-6 col-xl-6">
+                                <div class="input-block local-forms">
+                                    <label>Date of Most recent Lithium Level  <span class="login-danger">*</span></label>
+                                    @Html.TextBoxFor(model => model.LithiumLevelDate, new { @class = "form-control", type = "date", id = "LithiumLevelDate2" })
+
+                                </div>
+                            </div>
+
+                            <div class="col-6">
+                                <div class="input-block local-forms">
+                                    <label>Frequency of blood draws (Lithium) <span class="login-danger">*</span></label>
+
+                                    @Html.DropDownListFor(model => model.FrequencyBloodDraws, new List<SelectListItem>
+                                    {
+                                       new SelectListItem { Text = "Weekly", Value = "Weekly" },
+                                       new SelectListItem { Text = "Every 2 Weeks", Value = "Every 2 Weeks" },
+                                       new SelectListItem { Text = "Every 2 Months", Value = "Every 2 Months" },
+                                       new SelectListItem { Text = "Every 3 Months ", Value = "Every 3 Months" },
+                                       new SelectListItem { Text = "Every 6 Months ", Value = "Every 6 Months" },
+
+                                    }, "Select Frequency of blood draws", new { @class = "form-control select", id = "FrequencyBloodDraws2" })
+                                </div>
+                            </div>
+
+                            <div class="col-12 col-md-6 col-xl-6">
+                                <div class="input-block local-forms">
+                                    <label>Target Lithium Range <span class="login-danger">*</span></label>
+                                    @Html.DropDownListFor(model => model.TargetLithiumRange, new List<SelectListItem>
+                                    {
+                                       new SelectListItem { Text = "0.4-0.6mmol/L", Value = "0.4-0.6mmol/L" },
+                                       new SelectListItem { Text = "0.6-0.8 mmol/L", Value = "0.6-0.8 mmol/L" },
+                                       new SelectListItem { Text = "0.8-1.0mmol/L", Value = "0.8-1.0mmol/L" },
+                                       new SelectListItem { Text = "1.0- 1.2", Value = "1.0- 1.2" }
+                                    }, "Select Target Lithium Range", new { @class = "form-control select", id = "TargetLithiumRange2" })
+                                </div>
+                            </div>
+
+                            <div class="col-12 col-md-6 col-xl-6">
+                                <div class="input-block local-forms">
+                                    <label>Most recent GFR Level <span class="login-danger">*</span></label>
+
+                                    @Html.TextBoxFor(model => model.GFRLevel, new { @class = "form-control", type = "number", id = "GFRLevel2", min = "66", max = "116" })
+
+                                    <span class="profile-views">XX ml/min</span>
+                                </div>
+                            </div>
+
+                            <div class="col-12 col-md-6 col-xl-6">
+                                <div class="input-block local-forms">
+                                    <label>GFR Date <span class="login-danger">*</span></label>
+                                    @Html.TextBoxFor(model => model.GFRDate, new { @class = "form-control", type = "date", id = "GFRDate2" })
+
+                                </div>
+                            </div>
+                            <div class="col-6">
+                                <div class="input-block local-forms">
+                                    <label>Frequency of blood draws (GFR) <span class="login-danger">*</span></label>
+
+                                    @Html.DropDownListFor(model => model.FrequencyBloodDraws_GFR, new List<SelectListItem>
+                                    {
+                                       new SelectListItem { Text = "Every 3 Months", Value = "Every 3 Months" },
+                                       new SelectListItem { Text = "Every 6 Months ", Value = "Every 6 Months" },
+
+                                    }, "Select Frequency of blood draws", new { @class = "form-control select", id = "FrequencyBloodDraws_GFR2" })
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6 col-xl-6">
+                                <div class="input-block local-forms">
+                                    <label>Most recent TSH level <span class="login-danger">*</span></label>
+
+                                    @Html.TextBoxFor(model => model.TSHLevel, new { @class = "form-control", type = "number", id = "TSHLevel2", min = "0.40", max = "4.50", step = "0.01" })
+
+                                    <span class="profile-views">X.Xx mU/L</span>
+                                </div>
+                            </div>
+
+                            <div class="col-12 col-md-6 col-xl-6">
+                                <div class="input-block local-forms">
+                                    <label>TSH Date <span class="login-danger">*</span></label>
+                                    @Html.TextBoxFor(model => model.TSHDate, new { @class = "form-control", type = "date", id = "TSHDate2" })
+                                </div>
+                            </div>
+                            <div class="col-6">
+                                <div class="input-block local-forms">
+                                    <label>Frequency of blood draws (TSH) <span class="login-danger">*</span></label>
+
+                                    @Html.DropDownListFor(model => model.FrequencyBloodDraws_TSH, new List<SelectListItem>
+                                    {
+                                       new SelectListItem { Text = "Every 6 Weeks", Value = "Every 6 Weeks" },
+                                       new SelectListItem { Text = "Every 3 Months", Value = "Every 3 Months" },
+                                       new SelectListItem { Text = "Every 6 Months", Value = "Every 6 Months" }
+
+                                    }, "Select Frequency of blood draws", new { @class = "form-control select", id = "FrequencyBloodDraws_TSH2" })
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-6">
+                                <div class="input-block local-forms">
+                                    <label>Blood draws Iterations<span class="login-danger">*</span></label>
+
+                                    @Html.TextBoxFor(model => model.Times, new { @class = "form-control", type = "number", id = "NumTimes2", min = "1", value = "1" })
+
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-6 col-xl-6">
+                                <div class="input-block local-forms">
+                                    <label>Potential Drug Interactions <span class="login-danger">*</span></label>
+                                    @Html.DropDownListFor(model => model.SelectedItems, new List<SelectListItem>
+                                     {
+                                        new SelectListItem { Text = "ACE-I/ ARB", Value = "ACE-I/ ARB" },
+                                        new SelectListItem { Text = "NSAID", Value = "NSAID’s" },
+                                        new SelectListItem { Text = "SSRI", Value = "SSRI’s" },
+                                        new SelectListItem { Text = "Antipsychotics", Value = "Antipsychotics" },
+                                        new SelectListItem { Text = "MAOI", Value = "MAOI's" },
+                                        new SelectListItem { Text = "Diuretics", Value = "Diuretics" }
+                                     }, "None of the above", new { @class = "form-control select", multiple = "multiple", id = "drugIndications2" })
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6 col-xl-12">
+                                <div class="input-block local-forms">
+                                    <label>Provider Comments <span class="login-danger">*</span></label>
+                                    @Html.TextAreaFor(model => model.ProviderComments, new { @class = "form-control", type = "text", id = "providerComments2" })
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="doctor-submit text-end">
+                                    <button type="submit"
+                                            class="btn btn-primary btn-block btn-lg submit-form me-2" id="submitBTN2">
+                                        Generate Calendar
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                }
+
+            </div>
+        </div>
+
+
+    </div>
+    <div class="row">
+        <div class="col-sm-12">
+
+            <div class="card card-table show-entire">
+                <div class="card-body">
+
+                    <!-- Table Header -->
+                    <div class="page-table-header mb-2">
+                        <div class="row align-items-center">
+                            <div class="col">
+                                <div class="doctor-table-blk">
+                                    <h3>Patient Protocol History</h3>
+                                    <div class="doctor-search-blk">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- /Table Header -->
+                    <div class="table-responsive">
+                        <table id="mainTables" class="display nowrap">
+                            <thead>
+                                <tr>
+                                    <th>Provider</th>
+                                    <th>PatientName</th>
+                                    <th>Target Lithium Range</th>
+                                    <th>Frequency Blood Draws</th>
+                                    <th>Lithium Drug</th>
+                                    <th>Lithium Dose</th>
+                                    <th>Dosing Freq</th>
+                                    <th>Lithium Level</th>
+                                    <th>Lithium Level Date</th>
+                                    <th>GFR Level</th>
+                                    <th>GFR Date</th>
+                                    <th>TSH Level</th>
+                                    <th>TSH Date</th>
+                                    <th>TSH Target Range</th>
+                                    <th>Patient Diagnosis</th>
+                                    <th>Frequency Blood Draws_TSH</th>
+                                    <th>Frequency Blood Draws_GFR</th>
+                                </tr>
+                            </thead>
+                            <tbody class="" id="tBody"></tbody>
+                        </table>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="edit-allergy-modal" tabindex="-1" role="dialog" aria-labelledby="myLargeModalLabel"
+     aria-hidden="true">
+    <div class="modal-dialog modal-md">
+        <div class="modal-content" style="background-color:#B3C5F3">
+            <div class="modal-header">
+                <h4 class="modal-title" id="myLargeModalLabel">
+                    <i class="feather-user-plus"></i> Update Patient
+                    Allergies
+                </h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+
+            <div class="modal-body">
+                <div class="row">
+                    <div class="col-sm-12">
+                        <div class="card">
+                            <div class="card-body">
+                                <form>
+                                    <div class="row">
+                                        <div class="col-12">
+                                            <div class="form-heading">
+                                                <h4>Update Details</h4>
+                                            </div>
+                                        </div>
+                                        <div class="col-12 col-md-12 col-xl-12">
+                                            <div class="input-block local-forms">
+                                                <label>Allergies <span class="login-danger">*</span></label>
+                                                <input class="form-control" type="hidden" placeholder="" value="@TempData["userData"]" id="ppIDs" />
+                                                <input class="form-control" type="text" placeholder="" id="Allergy" />
+                                                <span class="profile-views feather-droplet"></span>
+                                            </div>
+                                        </div>
+                                        <div class="col-12">
+                                            <div class="doctor-submit text-end">
+                                                <button class="btn btn-primary submit-form me-2" onclick="addAllergy()">
+                                                    Submit
+                                                </button>
+                                                <button class="btn btn-primary cancel-form">
+                                                    Cancel
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div><!-- /.modal-content -->
+    </div><!-- /.modal-dialog -->
+</div><!-- /.modal -->
+
+<script>
+    $(document).ready(function () {
+
+
+        /* initialize the external events
+        -----------------------------------------------------------------*/
+        var ppID = $("#ppIDs").val();
+        if (ppID.length > 0) {
+            getAppointments(ppID);
+            getClinicalSummary(ppID)
+            getCalendarEvents(ppID)
+            loadProtocol(ppID)
+        }
+        $('#external-events div.external-event').each(function () {
+
+            // create an Event Object (http://arshaw.com/fullcalendar/docs/event_data/Event_Object/)
+            // it doesn't need to have a start or end
+            var eventObject = {
+                title: $.trim($(this).text()) // use the element's text as the event title
+            };
+
+            // store the Event Object in the DOM element so we can get to it later
+            $(this).data('eventObject', eventObject);
+
+            // make the event draggable using jQuery UI
+            $(this).draggable({
+                zIndex: 999,
+                revert: true,      // will cause the event to go back to its
+                revertDuration: 0  //  original position after the drag
+            });
+
+        });
+
+
+        /* initialize the calendar
+        -----------------------------------------------------------------*/
+
+        var calendar = $('#calendar').fullCalendar({
+            header: {
+                left: 'title',
+                center: 'agendaDay,agendaWeek,month',
+                right: 'prev,next today'
+            },
+            editable: true,
+            firstDay: 1, //  1(Monday) this can be changed to 0(Sunday) for the USA system
+            selectable: true,
+            defaultView: 'month',
+
+            axisFormat: 'h:mm',
+            columnFormat: {
+                month: 'ddd',    // Mon
+                week: 'ddd d', // Mon 7
+                day: 'dddd M/d',  // Monday 9/7
+                agendaDay: 'dddd d'
+            },
+            titleFormat: {
+                month: 'MMMM yyyy', // September 2009
+                week: "MMMM yyyy", // September 2009
+                day: 'MMMM yyyy'                  // Tuesday, Sep 8, 2009
+            },
+            allDaySlot: false,
+            selectHelper: true,
+            droppable: false, // this allows things to be dropped onto the calendar !!!
+            eventColor: '#E1C16E',
+            eventTextColor: "black",
+            eventTextAlign: "left"
+        });
+        $('#patientLists').change(function () {
+            var val = $(this).val();
+            $('#calendar').fullCalendar('removeEvents');
+            $("#dateBirth").html("D.O.B: "+val.split(",")[val.split(",").length-1])
+            $.ajax({
+                type: "POST",
+                url: "/Calendar/GetEventsAll",
+                data: JSON.stringify({ PID: val.split(",")[0] }),
+                contentType: "application/json; charset=utf-8",
+                dataType: "json",
+                success: function (response) {
+                    let tempData = [];
+                    for (var i = 0; i < response.length; i++) {
+                        tempData.push({ id: i, title: response[i].title, start: response[i].start })
+                    }
+                    console.log(calendar);
+
+                    $.each(tempData, function (index, event) {
+                        $('#calendar').fullCalendar('renderEvent', event, true);
+                    });
+
+                },
+                error: function (xhr) {
+                    console.log(xhr.responseText);
+                }
+            });
+        })
+    });
+
+    function getCalendarEvents(pID) {
+        $.ajax({
+            type: "POST",
+            url: "/Calendar/GetEventsAll",
+            data: JSON.stringify({ PID: pID }),
+            contentType: "application/json; charset=utf-8",
+            dataType: "json",
+            success: function (response) {
+                let tempData = [];
+                for (var i = 0; i < response.length; i++) {
+                    tempData.push({ id: i, title: response[i].title, start: response[i].start })
+                }
+                console.log(calendar);
+
+                $.each(tempData, function (index, event) {
+                    $('#calendar').fullCalendar('renderEvent', event, true);
+                });
+
+            },
+            error: function (xhr) {
+                console.log(xhr.responseText);
+            }
+        });
+    }
+
+</script>
+
+<script>
+    function addAllergy() {
+        event.preventDefault(); // Prevent default form submission
+
+        var formData = {
+            Allergies: $("#Allergy").val(),
+            PID: $("#PId2").val()
+        };
+
+        $.ajax({
+            type: "POST",
+            url: "/PatientProtocol/AddAllergy", // Make sure this matches your controller route
+            data: formData,
+
+            success: function (response) {
+                if (response.success) {
+                    $("#edit-allergy-modal").modal("hide"); // Close modal after success
+                    //location.reload(); // Refresh the table (or update dynamically)
+                    getAppointments(formData.PID);
+                    getClinicalSummary(formData.PID)
+                    getCalendarEvents(formData.PID)
+                    loadProtocol(formData.PID)
+                } else {
+                    Swal.fire({
+                        title: "Error",
+                        text: response.message,
+                        icon: "error",
+                        allowOutsideClick: false
+                    });
+                }
+            },
+            error: function (xhr) {
+                console.log(xhr.responseText); // Log error for debugging
+            }
+        });
+    }
+</script>
+<script>
+
+</script>
+<script>
+    $("#submitBTN1").prop("disabled", true);
+    $("#submitBTN2").prop("disabled", true);
+    $('#patientLists').change(function () {
+        var val = $(this).val();
+        var pData = val.split(",")
+        $("#submitBTN").prop("disabled", false);
+        getClinicalSummary(pData[0])
+        getAppointments(pData[0]);
+       
+        $.ajax({
+            type: "POST",
+            url: "/Maintenance/GetProtocol",
+            data: JSON.stringify({ id: pData[0] }),
+            contentType: "application/json; charset=utf-8",
+            dataType: "json",
+            success: function (response) {
+
+                if (response.success == false) {
+                    Swal.fire({
+                        title: "Error",
+                        text: response.errorMsg,
+                        icon: "error",
+                        allowOutsideClick: false
+                    });
+                    $("#submitBTN1").prop("disabled", false);
+                    $('#initProtcol').show(400);
+                    $('#minitProtcol').hide(400);
+                    $("#PId").val(pData[0]);
+                    $("#PName").val(pData[1])
+                    $("#emails").val(pData[2])
+                    $("#P_Name").html(pData[1])
+                    $("#initProto").html("Patient Protocol(Patient Details- " + pData[1] + ")")
+                    return;
+                }
+                if (response.success == true) {
+                    Swal.fire({
+                        title: "Patient's Protocol",
+                        text: "Loaded successfully!",
+                        icon: "success",
+                        allowOutsideClick: false
+                    });
+                    $("#submitBTN2").prop("disabled", false);
+                    $('#initProtcol').hide(400);
+                    $('#minitProtcol').show(400);
+                    $("#mintProto").html("Maintenance Protocol(Patient Details- " + response.data['PatientName'] + ")")
+                    $("#PId2").val(response.data['PatientID']);
+                    $("#P_Name2").html(response.data['PatientName'])
+                    $("#P_Name").html(response.data['PatientName'])
+                    $("#PatientDiagnosis2").val(response.data['PatientDiagnosis']).trigger('change');
+                    $("#LithiumDrug2").val(response.data['LithiumDrug']).trigger('change');
+                    $("#LithiumDose2").val(response.data['LithiumDose']).trigger('change');
+                    $("#DosingFreq2").val(response.data['DosingFreq']).trigger('change');
+                    $("#lithiumLevel2").val(response.data['LithiumLevel']);
+                    $("#LithiumLevelDate2").val(response.data['LithiumLevelDate']);
+                    $("#GFRLevel2").val(response.data['GFRLevel']);
+                    $("#TargetLithiumRange2").val(response.data['TargetLithiumRange']).trigger('change');
+                    $("#GFRDate2").val(response.data['GFRDate']);
+                    $("#FrequencyBloodDraws2").val(response.data['FrequencyBloodDraws']).trigger('change');
+                    $("#TSHLevel2").val(response.data['TSHLevel']);
+                    $("#TSHDate2").val(response.data['TSHDate']);
+                    $("#TSHTargetRange2").val(response.data['TSHTargetRange']);
+                    $("#FrequencyBloodDraws_TSH2").val(response.data['FrequencyBloodDraws_TSH']).trigger('change');
+                    $("#FrequencyBloodDraws_GFR2").val(response.data['FrequencyBloodDraws_GFR']).trigger('change');
+                    $("#providerComments2").val(response.data['ProviderComments']);
+                    $('#drugIndications2').val(JSON.parse(response.data['Potential_Drug_Indication']));
+                    $('#drugIndications2').trigger('change');
+                } else {
+                    $('#initProtcol').show(400);
+                    $('#minitProtcol').hide(400);
+                }
+            },
+            error: function (xhr) {
+                console.log(xhr.responseText);
+            }
+        });
+
+
+
+
+    })
+
+    function loadProtocol(pID) {
+        $.ajax({
+            type: "POST",
+            url: "/Maintenance/GetProtocol",
+            data: JSON.stringify({ id: pID }),
+            contentType: "application/json; charset=utf-8",
+            dataType: "json",
+            success: function (response) {
+                if (response.success == false) {
+                    Swal.fire({
+                        title: "Error",
+                        text: response.errorMsg,
+                        icon: "error",
+                        allowOutsideClick: false
+                    });
+                    $("#submitBTN").prop("disabled", true);
+                    return;
+                }
+                if (response.success == true) {
+                    Swal.fire({
+                        title: "Patient's Protocol",
+                        text: "Loaded successfully!",
+                        icon: "success",
+                        allowOutsideClick: false
+                    });
+                    $("#submitBTN2").prop("disabled", false);
+                    $('#initProtcol').hide(400);
+                    $('#minitProtcol').show(400);
+
+                    $("#PId2").val(response.data['PatientID']);
+                    $("#P_Name2").html(response.data['PatientName'])
+                    $("#PatientDiagnosis2").val(response.data['PatientDiagnosis']).trigger('change');
+                    $("#LithiumDrug2").val(response.data['LithiumDrug']).trigger('change');
+                    $("#LithiumDose2").val(response.data['LithiumDose']).trigger('change');
+                    $("#DosingFreq2").val(response.data['DosingFreq']).trigger('change');
+                    $("#lithiumLevel2").val(response.data['LithiumLevel']);
+                    $("#LithiumLevelDate2").val(response.data['LithiumLevelDate']);
+                    $("#GFRLevel2").val(response.data['GFRLevel']);
+                    $("#TargetLithiumRange2").val(response.data['TargetLithiumRange']).trigger('change');
+                    $("#GFRDate2").val(response.data['GFRDate']);
+                    $("#FrequencyBloodDraws2").val(response.data['FrequencyBloodDraws']).trigger('change');
+                    $("#TSHLevel2").val(response.data['TSHLevel']);
+                    $("#TSHDate2").val(response.data['TSHDate']);
+                    $("#TSHTargetRange2").val(response.data['TSHTargetRange']);
+                    $("#FrequencyBloodDraws_TSH2").val(response.data['FrequencyBloodDraws_TSH']).trigger('change');
+                    $("#FrequencyBloodDraws_GFR2").val(response.data['FrequencyBloodDraws_GFR']).trigger('change');
+                    $("#providerComments2").val(response.data['ProviderComments']);
+                    $('#drugIndications2').val(JSON.parse(response.data['Potential_Drug_Indication']));
+                    $('#drugIndications2').trigger('change');
+                } else {
+                    $('#initProtcol').show(400);
+                    $('#minitProtcol').hide(400);
+                }
+            },
+            error: function (xhr) {
+                console.log(xhr.responseText);
+            }
+        });
+
+    }
+
+    function getClinicalSummary(pID) {
+        $.ajax({
+            type: "POST",
+            url: "/ClinicalSummary/getPatientProtocol",
+            data: JSON.stringify({ ID: pID }),
+            contentType: "application/json; charset=utf-8",
+            dataType: "json",
+            success: function (response) {
+                if (response.operations == "success") {
+                    var patientData = response.patient_Data;
+                    var protocol = response.protocol_Data;
+                    var indicators = protocol.Potential_Drug_Indication != undefined ? JSON.parse(protocol.Potential_Drug_Indication) : "";
+                    $("#patientName").html(patientData.FirstName + " " + patientData.LastName);
+                    $("#Age").html(patientData.Age);
+                    $("#Diagnosis").html(protocol.PatientDiagnosis);
+                    $("#Allergies").html(protocol.Allergies);
+                    $("#LithiumDose").html(protocol.LithiumDose);
+                    $("#LithiumLevel").html(protocol.LithiumLevel);
+                    $("#LastDrawn").html(protocol.TSHDate);
+                    $("#TargetLithiumRange").html(protocol.TargetLithiumRange);
+                    $("#TSHLevel").html(protocol.TSHLevel);
+                    $("#TSHDate").html(protocol.TSHDate);
+                    $("#GFR").html(protocol.GFRLevel);
+                    $("#DrawGFR").html(protocol.GFRDate);
+                    $("#providersComments").html(protocol.ProviderComments);
+                    $("#PIDs").val(patientData.ID)
+                    $("#Interactions").html(indicators.join(","));
+
+                } else {
+                    Swal.fire({
+                        title: "Error",
+                        text: response.data,
+                        icon: "error",
+                        allowOutsideClick: false
+                    });
+                    $("#patientName").html("--");
+                    $("#Age").html("--");
+                    $("#Diagnosis").html("--");
+                    $("#Allergies").html("--");
+                    $("#LithiumDose").html("--");
+                    $("#LithiumLevel").html("--");
+                    $("#LastDrawn").html("--");
+                    $("#TargetLithiumRange").html("--");
+                    $("#TSHLevel").html("--");
+                    $("#TSHDate").html("--");
+                    $("#GFR").html("--");
+                    $("#DrawGFR").html("--");
+                    $("#providersComments").html("--");
+                    $("#Interactions").html("--");
+                }
+            },
+            error: function (xhr) {
+                console.log(xhr.responseText);
+            }
+        });
+    }
+    function getAppointments(patientID) {
+        $.ajax({
+            type: "POST",
+            url: "/Maintenance/GetAppointments",
+            data: JSON.stringify({ "ID": patientID }),
+            contentType: "application/json; charset=utf-8",
+            dataType: "json",
+            success: function (response) {
+                if (response.success) {
+                    $("#appoinments").html(response.data.AppointmentDates); // Close modal after success
+                    $("#appoinmentsTitle").html(response.data.stickerName); // Close modal after success
+                } else {
+
+                    Swal.fire({
+                        title: "Error",
+                        text: "User has no appointment set",
+                        icon: "error",
+                        allowOutsideClick: false
+                    });
+                    $("#appoinments").html("---");
+                    $("#appoinmentsTitle").html("---");
+                }
+            },
+            error: function (xhr) {
+                console.log(xhr.responseText); // Log error for debugging
+            }
+        })
+    }
+</script>
+<script>
+    $(document).ready(function () {
+        var table = $('#mainTables').DataTable({
+            dom:
+                "<'row'<'col-sm-12'B>>" +
+                "<'row'<'col-sm-12'tr>>" +
+                "<'row'<'col-sm-4'i><'col-sm-4'p>>",
+            buttons: ['copy', 'csv', 'excel', 'pdf', 'print'],
+            pageLength: 10,
+            lengthMenu: [5, 10, 25, 50, 100],
+            responsive: true,
+            columns: [
+                { data: "Provider" },
+                { data: "PatientName" },
+                { data: "TargetLithiumRange" },
+                { data: "FrequencyBloodDraws" },
+                { data: "LithiumDrug" },
+                { data: "LithiumDose" },
+                { data: "DosingFreq" },
+                { data: "LithiumLevel" },
+                { data: "LithiumLevelDate" },
+                { data: "GFRLevel" },
+                { data: "GFRDate" },
+                { data: "TSHLevel" },
+                { data: "TSHDate" },
+                { data: "TSHTargetRange" },
+                { data: "PatientDiagnosis" },
+                { data: "FrequencyBloodDraws_TSH" },
+                { data: "FrequencyBloodDraws_GFR" }
+            ]
+        });
+        $('#patientLists').change(function () {
+            var val = $(this).val();
+            var pData = val.split(",")
+
+            $.ajax({
+                type: "POST",
+                url: "/ProtocolHistory/GetProtocols",
+                data: JSON.stringify({ id: pData[0] }),
+                contentType: "application/json; charset=utf-8",
+                dataType: "json",
+                success: function (response) {
+                    console.log(response);
+                    let tempData = [];
+                    for (var i = 0; i < response.data.length; i++) {
+                        tempData.push({
+                            "Provider": response.data[i].Provider,
+                            "PatientName": response.data[i].PatientName,
+                            "TargetLithiumRange": response.data[i].TargetLithiumRange,
+                            "FrequencyBloodDraws": response.data[i].FrequencyBloodDraws,
+                            "LithiumDrug": response.data[i].LithiumDrug,
+                            "LithiumDose": response.data[i].LithiumDose,
+                            "DosingFreq": response.data[i].DosingFreq,
+                            "LithiumLevel": response.data[i].LithiumLevel,
+                            "LithiumLevelDate": response.data[i].LithiumLevelDate,
+                            "GFRLevel": response.data[i].GFRLevel,
+                            "GFRDate": response.data[i].GFRDate,
+                            "TSHLevel": response.data[i].TSHLevel,
+                            "TSHDate": response.data[i].TSHDate,
+                            "TSHTargetRange": response.data[i].TSHTargetRange,
+                            "PatientDiagnosis": response.data[i].PatientDiagnosis,
+                            "FrequencyBloodDraws_TSH": response.data[i].FrequencyBloodDraws_TSH,
+                            "FrequencyBloodDraws_GFR": response.data[i].FrequencyBloodDraws_GFR
+                        })
+                    }
+                    table.clear().rows.add(tempData).draw();
+
+                },
+                error: function (xhr) {
+                    console.log(xhr.responseText);
+                }
+            });
+        })
+    });
+</script>
+
+<!-- Custom Script
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const tips = [
+            {
+                title: "LiM Tip 1",
+                content: "Using extended release Lithium is preferred over regular release. It allows for a more steady serum level and is better tolerated."
+            },
+            {
+                title: "LiM Tip 2",
+                content: "To limit GI distress, have your patient take Lithium with a high carb/high fat snack."
+            },
+            {
+                title: "LiM Tip 3",
+                content: "Dosing Lithium ER once daily, at bedtime allows for lesser renal impact, increased compliance and trough levels that are more reflective of serum concentration levels."
+            },
+            {
+                title: "LiM Tip 4",
+                content: "Lithium ER can safely be started at 150mg to 300mg at bedtime, and titrated up weekly or every 2 weeks till serum target is attained, based on diagnosis."
+            },
+            {
+                title: "LiM Tip 5",
+                content: "Have your patients get Lithium Levels done in the morning, to obtain a true 12 hour trough, if it is dosed at bedtime."
+            },
+            {
+                title: "LiM Tip 6",
+                content: "Track renal function in Lithium patients using calculated GFR (Cockcroft -Gault), not creatinine levels."
+            }
+        ];
+
+        let currentTipIndex = 0;
+
+        const popoverTrigger = document.getElementById('popover-trigger');
+        const popover = new bootstrap.Popover(popoverTrigger, {
+            trigger: 'manual',
+            html: true,
+            content: getPopoverContent(tips[currentTipIndex]),
+            title: tips[currentTipIndex].title,
+        });
+
+        // Show the first popover on page load
+        popover.show();
+
+        // Function to generate popover content with a Next button
+        function getPopoverContent(tip) {
+            return `
+                                                            <div>
+                                                                <p>${tip.content}</p>
+                                                                <div class="text-end mt-2">
+                                                                    <a href="javascript:void(0);" id="close-popover" class="btn btn-sm btn-secondary">Close</a>
+                                                                    <a href="javascript:void(0);" id="next-btn" class="btn btn-sm btn-primary">Next</a>
+                                                                </div>
+                                                            </div>
+                                                        `;
+        }
+
+        // Add close functionality
+        document.body.addEventListener('click', (event) => {
+            if (event.target.id === 'close-popover') {
+                popover.hide();
+            }
+        });
+
+
+
+        // Function to handle next button click
+        function addNextButtonListener() {
+
+            const nextButton = document.getElementById('next-btn');
+            if (nextButton) {
+
+
+                nextButton.addEventListener('click', function () {
+                    if (currentTipIndex < tips.length - 1) {
+                        Swal.fire(currentTipIndex);
+                        currentTipIndex++;
+                        popover.setContent(getPopoverContent(tips[currentTipIndex]));
+                        popover.setTitle(tips[currentTipIndex].title);
+                        popover.show(); // Re-show the popover after updating
+                        addNextButtonListener(); // Re-attach the event listener
+                    } else {
+                        popover.hide(); // Hide popover when the last tip is reached
+                    }
+                });
+            }
+        }
+
+        // Initial call to add event listener to the first popover's "Next" button
+        addNextButtonListener();
+    });
+</script>-->

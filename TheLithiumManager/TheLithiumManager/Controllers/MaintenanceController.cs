@@ -49,8 +49,8 @@ namespace TheLithiumManager.Controllers
         }
 
         [HttpPost]
-        public ActionResult GetAppointments(int ID) {
-            var user = usersDBContext.AllPatients.Where(x => x.ID == ID).FirstOrDefault();
+        public ActionResult GetAppointments(string ID) {
+            var user = usersDBContext.AllPatients.Where(x => x.PatientID == ID).FirstOrDefault();
             var userProtocol = usersDBContext.Appointments.Where(x=>x.PatientID == user.PatientID).ToArray();
             Appointments userAppointment;
             if (userProtocol != null) {
@@ -79,41 +79,6 @@ namespace TheLithiumManager.Controllers
 
             return Json(new { success = false,errorMsg="User has no maintenance record" }, JsonRequestBehavior.AllowGet);
            
-        }
-
-        [HttpPost]
-        public ActionResult GetPatientsAppointments(int ID)
-        {
-            var user = usersDBContext.AllPatients.Where(x => x.ID == ID).FirstOrDefault();
-            var userProtocol = usersDBContext.Appointments.Where(x => x.PatientID == user.PatientID).ToArray();
-            Appointments userAppointment;
-            if (userProtocol != null)
-            {
-                DateTime inputDate;
-
-                for (int i = 0; i < userProtocol.Length; i++)
-                {
-                    if (DateTime.TryParse(userProtocol[i].AppointmentDates, out inputDate))
-                    {
-                        // Compare only the date parts
-                        if (inputDate.Date >= DateTime.Today)
-                        {
-                            userAppointment = userProtocol[i];
-                            return Json(new { success = true, data = userAppointment });
-
-                        }
-                        else
-                        {
-                            Console.WriteLine("The date is today or in the past.");
-                        }
-                    }
-                }
-
-
-            }
-
-            return Json(new { success = false, errorMsg = "User has no maintenance record" }, JsonRequestBehavior.AllowGet);
-
         }
 
         public ActionResult EditProtocol(Protocol protocol)

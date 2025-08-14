@@ -52,14 +52,6 @@
 
                                 </li>
                                 <li>
-                                    <i class="feather-calendar" style="font-size:30px; color:#5858F9; margin-left:50px"></i>
-                                    <span style="margin-left:50px">
-                                        Date of Birth<br />
-                                        <span style="font-size:14px; color:black">20 March 1985</span>
-                                    </span>
-
-                                </li>
-                                <li>
                                     <i class="feather-map-pin" style="font-size:30px; color:#5858F9; margin-left:50px"></i>
                                     <span style="margin-left:50px">
                                         Address<br />
@@ -102,39 +94,32 @@
                                             </div>
                                             <div class="col-md-6">
                                                 <div class="input-block local-forms">
-                                                    <label>Email Address <span class="login-danger">*</span></label>
+                                                    <label>Email Address </label>
                                                     @Html.TextBoxFor(model => model.userEmail, new { @class = "form-control", type = "email", id = "userEmail" })
                                                     <span class="profile-views feather-mail"></span>
                                                 </div>
                                             </div>
                                             <div class="col-md-6">
                                                 <div class="input-block local-forms">
-                                                    <label>Birth Date <span class="login-danger">*</span></label>
-                                                    @Html.TextBoxFor(model => model.DoB, new { @class = "form-control", type = "date", id = "DoB" })
-
-                                                </div>
-                                            </div>
-                                            <div class="col-md-6">
-                                                <div class="input-block local-forms">
-                                                    <label>Phone Number  <span class="login-danger">*</span></label>
+                                                    <label>Phone Number  </label>
                                                     @Html.TextBoxFor(model => model.phone_num, new { @class = "form-control", type = "text", id = "phone_num" })
                                                     <span class="profile-views feather-phone"></span>
                                                 </div>
                                             </div>
+
                                             <div class="col-md-6">
-
                                                 <div class="input-block local-forms">
-                                                    <label>Address  <span class="login-danger">*</span></label>
-                                                    @Html.TextBoxFor(model => model.Address, new { @class = "form-control", type = "text", id = "Address" })
+                                                    <label>Specialization  </label>
+                                                    @Html.TextBoxFor(model => model.Specialization, new { @class = "form-control", type = "text", id = "Specialization" })
 
-                                                    <span class="profile-views feather-map-pin"></span>
+                                                    <span class="profile-views feather-activity"></span>
                                                 </div>
                                             </div>
+                                            <div class="col-md-12">
 
-                                            <div class="col-md-6">
                                                 <div class="input-block local-forms">
-                                                    <label>Specialization  <span class="login-danger">*</span></label>
-                                                    @Html.TextBoxFor(model => model.Specialization, new { @class = "form-control", type = "text", id = "Specialization" })
+                                                    <label>Address  </label>
+                                                    @Html.TextBoxFor(model => model.Address, new { @class = "form-control", type = "text", id = "Address" })
 
                                                     <span class="profile-views feather-map-pin"></span>
                                                 </div>
